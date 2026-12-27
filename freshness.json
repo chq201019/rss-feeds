@@ -1,0 +1,7 @@
+{
+  "default_days": 30,
+  "overrides": {
+    "paulgraham-articles": 0
+  },
+  "note": "Routes with latest_entry older than default_days (or override) are flagged stale; override 0 disables age-based staleness (e.g. undated Paul Graham essays). A failed fetch that keeps the previous file is always flagged frozen."
+}

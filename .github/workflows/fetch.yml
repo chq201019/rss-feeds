@@ -1,5 +1,6 @@
 name: Fetch RSSHub feeds
 
+# Only scheduled + manual runs. No pull_request / push / fork triggers.
 on:
   schedule:
     # Every 30 minutes (UTC). GitHub may delay scheduled runs under load.
@@ -15,8 +16,9 @@ on:
         required: false
         default: "90"
 
+# Default read-only; only the commit job below gets contents: write.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: rss-feeds-fetch
@@ -26,12 +28,15 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - name: Start RSSHub container
+      - name: Start RSSHub container (pinned digest)
         run: |
+          # Pinned manifest digest of diygod/rsshub:latest (local RepoDigests) so runner and rollback use the same image.
           docker run -d --name rsshub \
             -p 127.0.0.1:1200:1200 \
             -e TZ=Asia/Hong_Kong \
@@ -39,7 +44,7 @@ jobs:
             -e CACHE_TYPE=memory \
             -e CACHE_EXPIRE=3600 \
             -e REQUEST_TIMEOUT=60000 \
-            diygod/rsshub:latest
+            diygod/rsshub@sha256:54dc35b1c7f9cf08ad4089bb1a78daf8fea2e15e194b356daec2850ef2f625a9
           ok=0
           for i in $(seq 1 60); do
             if curl -fsS -o /dev/null --max-time 5 http://127.0.0.1:1200/; then ok=1; break; fi
@@ -60,6 +65,7 @@ jobs:
           python3 scripts/fetch_feeds.py \
             --mapping mapping.json \
             --out-dir . \
+            --freshness-config freshness.json \
             --base-url http://127.0.0.1:1200 \
             --workers 4 \
             --batch-size 10 \
@@ -67,21 +73,48 @@ jobs:
             --only "${ONLY:-}" \
             --run-url "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
 
-      - name: Upload run report
-        if: always()
-        uses: actions/upload-artifact@v4
+      - name: Upload feed bundle and run report
+        if: success()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: run-report-${{ github.run_id }}
+          name: feed-bundle
           path: |
-            run-report.json
-            SUMMARY.md
+            feeds/
             status.json
-          if-no-files-found: ignore
+            SUMMARY.md
+            run-report.json
+          if-no-files-found: error
           retention-days: 14
 
+      - name: Stop RSSHub container
+        if: always()
+        run: docker rm -f rsshub || true
+
+  commit:
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Download feed bundle
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: feed-bundle
+          path: .incoming
+
       - name: Commit changes (only when something changed)
-        if: success()
         run: |
+          cp -a .incoming/feeds/. feeds/
+          cp .incoming/status.json status.json
+          cp .incoming/SUMMARY.md SUMMARY.md
+          rm -rf .incoming
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add feeds status.json SUMMARY.md
@@ -91,7 +124,3 @@ jobs:
             git commit -m "Update static feeds ($(date -u +%Y-%m-%dT%H:%MZ))"
             git push
           fi
-
-      - name: Stop RSSHub container
-        if: always()
-        run: docker rm -f rsshub || true

@@ -21,6 +21,9 @@ SLUG_OVERRIDES = {
     "/21caijing/channel/%E7%83%AD%E7%82%B9": "21caijing-channel-redian",
 }
 
+# Routes replaced by direct feeds in Miniflux on 2026-12-27 (runner HTTP 503).
+REPLACED_PATHS = {"/deeplearning/the-batch", "/freebuf/articles/web", "/pconline/focus"}
+
 
 def slugify(path):
     raw = path if path.startswith("/") else "/" + path
@@ -66,18 +69,34 @@ def fetch_miniflux(base, credentials):
     return rows
 
 
+def fetch_url_map(path):
+    data = json.load(open(path, encoding="utf-8"))
+    rows = []
+    for f in data:
+        url = f.get("feed_url", "")
+        if url.startswith("http://rsshub:1200"):
+            rows.append({"path": url[len("http://rsshub:1200"):], "title": f.get("title", ""), "category": f.get("category_title", "")})
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--miniflux-url", default="http://127.0.0.1:8787")
     ap.add_argument("--credentials", default="")
     ap.add_argument("--routes-txt", default="", help="alternative: one RSSHub path per line")
+    ap.add_argument("--url-map", default="", help="saved Miniflux url_map.before.json (offline, no credentials needed)")
+    ap.add_argument("--include-replaced", action="store_true", help="also include the 3 routes replaced by direct feeds")
     ap.add_argument("--out", default="mapping.json")
     args = ap.parse_args()
 
     if args.routes_txt:
         rows = [{"path": line.strip(), "title": "", "category": ""} for line in open(args.routes_txt, encoding="utf-8") if line.strip() and not line.startswith("#")]
+    elif args.url_map:
+        rows = fetch_url_map(args.url_map)
     else:
         rows = fetch_miniflux(args.miniflux_url, args.credentials)
+    if not args.include_replaced:
+        rows = [r for r in rows if r["path"] not in REPLACED_PATHS]
 
     # Deduplicate by exact path, keep deterministic order (slug sorted).
     seen = {}

@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "description": "RSSHub route path -> stable static feed file mapping",
+  "description": "RSSHub route path -> stable static feed file mapping (3 former routes replaced by direct feeds in Miniflux: The Batch, FreeBuf, 软餐)",
   "base_url_note": "Upstream RSSHub base URL used only during generation (local container or GitHub Actions)",
-  "count": 57,
+  "count": 54,
   "feeds": [
     {
       "slug": "10jqka-realtimenews",
@@ -125,14 +125,6 @@
       "category": "财经·中文"
     },
     {
-      "slug": "deeplearning-the-batch",
-      "path": "/deeplearning/the-batch",
-      "path_decoded": "/deeplearning/the-batch",
-      "file": "feeds/deeplearning-the-batch.xml",
-      "title": "The Batch | DeepLearning.AI | AI News & Insights",
-      "category": "科技·海外"
-    },
-    {
       "slug": "eastmoney-report-strategyreport",
       "path": "/eastmoney/report/strategyreport",
       "path_decoded": "/eastmoney/report/strategyreport",
@@ -155,14 +147,6 @@
       "file": "feeds/fortunechina.xml",
       "title": "财富中文网",
       "category": "财经·中文"
-    },
-    {
-      "slug": "freebuf-articles-web",
-      "path": "/freebuf/articles/web",
-      "path_decoded": "/freebuf/articles/web",
-      "file": "feeds/freebuf-articles-web.xml",
-      "title": "Freebuf web",
-      "category": "科技·中文"
     },
     {
       "slug": "geekpark",
@@ -299,14 +283,6 @@
       "file": "feeds/paulgraham-articles.xml",
       "title": "Paul Graham - Essays",
       "category": "财经·海外"
-    },
-    {
-      "slug": "pconline-focus",
-      "path": "/pconline/focus",
-      "path_decoded": "/pconline/focus",
-      "file": "feeds/pconline-focus.xml",
-      "title": "太平洋科技-全部",
-      "category": "科技·中文"
     },
     {
       "slug": "pingwest-status",

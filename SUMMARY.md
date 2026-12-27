@@ -1,7 +1,7 @@
 # RSSHub static feeds status
 
-- Generated at: `2026-12-27T15:19:00Z`
-- Workflow run: https://github.com/chq201019/rss-feeds/actions/runs/52128619303
+- Generated at: `2026-12-27T15:20:10Z`
+- Workflow run: https://github.com/chq201019/rss-feeds/actions/runs/52129151032
 - Routes: **57** total, **54** ok, **3** failed
 - Note: a failed route keeps the last good XML file; `kept_previous` shows whether a previous file exists.
 
@@ -22,11 +22,11 @@
 | `cls-hot` | `feeds/cls-hot.xml` | yes | 200 | 13 | 2026-12-27T08:01:21Z | 10.2s | 2026-12-27T15:19:00Z | - |
 | `cls-telegraph` | `feeds/cls-telegraph.xml` | yes | 200 | 20 | 2026-12-27T15:16:04Z | 2.5s | 2026-12-27T15:19:00Z | - |
 | `cyzone` | `feeds/cyzone.xml` | yes | 200 | 5 | 2026-12-27T11:36:26Z | 13.3s | 2026-12-27T15:19:00Z | - |
-| `deeplearning-the-batch` | `feeds/deeplearning-the-batch.xml` | NO | 503 | 0 | - | 3.2s | 2026-12-27T15:14:28Z | HTTP 503 |
+| `deeplearning-the-batch` | `feeds/deeplearning-the-batch.xml` | NO | 503 | 0 | - | 0.2s | 2026-12-27T15:14:28Z | HTTP 503 |
 | `eastmoney-report-strategyreport` | `feeds/eastmoney-report-strategyreport.xml` | yes | 200 | 50 | 2026-12-26T16:00:00Z | 12.9s | 2026-12-27T15:19:00Z | - |
 | `eeo-kuaixun` | `feeds/eeo-kuaixun.xml` | yes | 200 | 50 | 2026-12-23T08:17:12Z | 25.2s | 2026-12-27T15:19:00Z | - |
 | `fortunechina` | `feeds/fortunechina.xml` | yes | 200 | 15 | 2026-12-27T00:00:00Z | 11.2s | 2026-12-27T15:19:00Z | - |
-| `freebuf-articles-web` | `feeds/freebuf-articles-web.xml` | NO | 503 | 0 | - | 2.2s | 2026-12-27T15:14:28Z | HTTP 503 |
+| `freebuf-articles-web` | `feeds/freebuf-articles-web.xml` | NO | 503 | 0 | - | 1.2s | 2026-12-27T15:14:28Z | HTTP 503 |
 | `geekpark` | `feeds/geekpark.xml` | yes | 200 | 20 | 2026-12-27T13:25:44Z | 18.9s | 2026-12-27T15:19:00Z | - |
 | `gelonghui-home` | `feeds/gelonghui-home.xml` | yes | 200 | 12 | 2026-12-27T13:37:16Z | 4.8s | 2026-12-27T15:19:00Z | - |
 | `gelonghui-hot-article` | `feeds/gelonghui-hot-article.xml` | yes | 200 | 10 | 2026-12-27T10:16:58Z | 2.8s | 2026-12-27T15:19:00Z | - |
@@ -44,7 +44,7 @@
 | `nbd` | `feeds/nbd.xml` | yes | 200 | 50 | 2026-12-27T15:00:37Z | 39.9s | 2026-12-27T15:19:00Z | - |
 | `nbd-332` | `feeds/nbd-332.xml` | yes | 200 | 20 | 2026-12-27T15:14:42Z | 16.4s | 2026-12-27T15:19:00Z | - |
 | `paulgraham-articles` | `feeds/paulgraham-articles.xml` | yes | 200 | 30 | - | 6.6s | 2026-12-27T15:19:00Z | - |
-| `pconline-focus` | `feeds/pconline-focus.xml` | NO | 503 | 0 | - | 13.7s | 2026-12-27T15:14:28Z | HTTP 503 |
+| `pconline-focus` | `feeds/pconline-focus.xml` | NO | 503 | 0 | - | 5.4s | 2026-12-27T15:14:28Z | HTTP 503 |
 | `pingwest-status` | `feeds/pingwest-status.xml` | yes | 200 | 31 | 2026-12-26T02:27:24Z | 1.4s | 2026-12-27T15:19:00Z | - |
 | `sina-finance-china` | `feeds/sina-finance-china.xml` | yes | 200 | 50 | 2026-12-27T15:15:45Z | 14.7s | 2026-12-27T15:19:00Z | - |
 | `sina-finance-rollnews` | `feeds/sina-finance-rollnews.xml` | yes | 200 | 50 | 2026-12-27T15:17:48Z | 21.4s | 2026-12-27T15:19:00Z | - |

@@ -1,25 +1,23 @@
 # RSSHub static feeds status
 
-- Generated at: `2026-12-27T16:08:36Z`
-- Workflow run: https://github.com/chq201019/rss-feeds/actions/runs/52134756334
-- Routes: **54** total, **53** ok, **1** failed, **1** frozen, **1** stale-by-age (threshold default 30 days; see freshness.json)
+- Generated at: `2026-12-27T16:10:21Z`
+- Workflow run: https://github.com/chq201019/rss-feeds/actions/runs/52135389104
+- Routes: **54** total, **54** ok, **0** failed, **0** frozen, **1** stale-by-age (threshold default 30 days; see freshness.json)
 - A failed route keeps the last good XML file; that file is **frozen**, never counted as a normal success.
 
 ## ⚠️ Alerts (frozen / stale)
 
-- **FROZEN (fetch failed, retained previous file):** `10jqka-realtimenews`
 - **STALE (latest entry older than threshold):** `meta-ai-blog`
 
 | Type | Slug | File | Latest entry | Age (days) | Limit | Detail |
 |---|---|---|---|---|---|---|
-| FROZEN | `10jqka-realtimenews` | `feeds/10jqka-realtimenews.xml` | 2026-12-27T14:44:01Z | 0.1 | 30 | fetch failed: HTTP 503; frozen: fetch failed (HTTP 503), previous file retained |
 | STALE | `meta-ai-blog` | `feeds/meta-ai-blog.xml` | 2026-07-27T00:00:00Z | 153.7 | 30 | latest entry is 153.7 days old (> 30 days) |
 
 ## All routes
 
 | Slug | File | OK | HTTP | Items | Latest entry | Age (d) | Frozen | Stale | Duration | Last success | Error |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `10jqka-realtimenews` | `feeds/10jqka-realtimenews.xml` | NO | 503 | 20 | 2026-12-27T14:44:01Z | 0.1 | YES | YES | 1.2s | 2026-12-27T15:19:00Z | HTTP 503 |
+| `10jqka-realtimenews` | `feeds/10jqka-realtimenews.xml` | yes | 200 | 20 | 2026-12-27T14:44:01Z | 0.1 | no | no | 2.1s | 2026-12-27T16:10:21Z | - |
 | `21caijing-channel-redian` | `feeds/21caijing-channel-redian.xml` | yes | 200 | 20 | 2026-12-27T15:35:18Z | 0.0 | no | no | 33.7s | 2026-12-27T16:08:36Z | - |
 | `36kr-hot-list` | `feeds/36kr-hot-list.xml` | yes | 200 | 8 | 2026-12-27T08:40:46Z | 0.3 | no | no | 17.8s | 2026-12-27T16:08:36Z | - |
 | `36kr-newsflashes` | `feeds/36kr-newsflashes.xml` | yes | 200 | 20 | 2026-12-27T10:17:20Z | 0.2 | no | no | 4.8s | 2026-12-27T16:08:36Z | - |

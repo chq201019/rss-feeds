@@ -1,0 +1,97 @@
+name: Fetch RSSHub feeds
+
+on:
+  schedule:
+    # Every 30 minutes (UTC). GitHub may delay scheduled runs under load.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated slugs to refresh (empty = all)"
+        required: false
+        default: ""
+      timeout:
+        description: "Per-route timeout in seconds"
+        required: false
+        default: "90"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rss-feeds-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Start RSSHub container
+        run: |
+          docker run -d --name rsshub \
+            -p 127.0.0.1:1200:1200 \
+            -e TZ=Asia/Hong_Kong \
+            -e NODE_ENV=production \
+            -e CACHE_TYPE=memory \
+            -e CACHE_EXPIRE=3600 \
+            -e REQUEST_TIMEOUT=60000 \
+            diygod/rsshub:latest
+          ok=0
+          for i in $(seq 1 60); do
+            if curl -fsS -o /dev/null --max-time 5 http://127.0.0.1:1200/; then ok=1; break; fi
+            sleep 2
+          done
+          if [ "$ok" != "1" ]; then
+            echo "RSSHub did not become ready"
+            docker logs --tail 100 rsshub || true
+            exit 1
+          fi
+          docker ps --filter name=rsshub --format '{{.Image}} {{.Status}} {{.Ports}}'
+
+      - name: Fetch all routes into feeds/*.xml
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+          TIMEOUT: ${{ github.event.inputs.timeout }}
+        run: |
+          python3 scripts/fetch_feeds.py \
+            --mapping mapping.json \
+            --out-dir . \
+            --base-url http://127.0.0.1:1200 \
+            --workers 4 \
+            --batch-size 10 \
+            --timeout "${TIMEOUT:-90}" \
+            --only "${ONLY:-}" \
+            --run-url "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+
+      - name: Upload run report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-report-${{ github.run_id }}
+          path: |
+            run-report.json
+            SUMMARY.md
+            status.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Commit changes (only when something changed)
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feeds status.json SUMMARY.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update static feeds ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push
+          fi
+
+      - name: Stop RSSHub container
+        if: always()
+        run: docker rm -f rsshub || true

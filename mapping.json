@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "description": "RSSHub route path -> stable static feed file mapping",
+  "base_url_note": "Upstream RSSHub base URL used only during generation (local container or GitHub Actions)",
+  "count": 57,
+  "feeds": [
+    {
+      "slug": "10jqka-realtimenews",
+      "path": "/10jqka/realtimenews",
+      "path_decoded": "/10jqka/realtimenews",
+      "file": "feeds/10jqka-realtimenews.xml",
+      "title": "7*24小时全球财经直播_同花顺财经",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "21caijing-channel-redian",
+      "path": "/21caijing/channel/%E7%83%AD%E7%82%B9",
+      "path_decoded": "/21caijing/channel/热点",
+      "file": "feeds/21caijing-channel-redian.xml",
+      "title": "21财经 - 热点",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "36kr-hot-list",
+      "path": "/36kr/hot-list",
+      "path_decoded": "/36kr/hot-list",
+      "file": "feeds/36kr-hot-list.xml",
+      "title": "36氪 - 24小时热榜",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "36kr-newsflashes",
+      "path": "/36kr/newsflashes",
+      "path_decoded": "/36kr/newsflashes",
+      "file": "feeds/36kr-newsflashes.xml",
+      "title": "36氪 - 快讯",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "anthropic-news",
+      "path": "/anthropic/news",
+      "path_decoded": "/anthropic/news",
+      "file": "feeds/anthropic-news.xml",
+      "title": "Anthropic News",
+      "category": "科技·海外"
+    },
+    {
+      "slug": "barronschina",
+      "path": "/barronschina",
+      "path_decoded": "/barronschina",
+      "file": "feeds/barronschina.xml",
+      "title": "巴伦中文网 - 快报",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "caixin-database",
+      "path": "/caixin/database",
+      "path_decoded": "/caixin/database",
+      "file": "feeds/caixin-database.xml",
+      "title": "财新数据通 - 专享资讯",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "caixin-latest",
+      "path": "/caixin/latest",
+      "path_decoded": "/caixin/latest",
+      "file": "feeds/caixin-latest.xml",
+      "title": "财新网 - 最新文章",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "caixin-weekly",
+      "path": "/caixin/weekly",
+      "path_decoded": "/caixin/weekly",
+      "file": "feeds/caixin-weekly.xml",
+      "title": "《财新周刊》-财新网",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "caixinglobal-latest",
+      "path": "/caixinglobal/latest",
+      "path_decoded": "/caixinglobal/latest",
+      "file": "feeds/caixinglobal-latest.xml",
+      "title": "The Latest Top Headlines on China - Caixin Global",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "chinaventure-news",
+      "path": "/chinaventure/news",
+      "path_decoded": "/chinaventure/news",
+      "file": "feeds/chinaventure-news.xml",
+      "title": "推荐-投中网",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "cls-depth-1000",
+      "path": "/cls/depth/1000",
+      "path_decoded": "/cls/depth/1000",
+      "file": "feeds/cls-depth-1000.xml",
+      "title": "财联社 - 头条",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "cls-hot",
+      "path": "/cls/hot",
+      "path_decoded": "/cls/hot",
+      "file": "feeds/cls-hot.xml",
+      "title": "财联社 - 热门文章排行榜",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "cls-telegraph",
+      "path": "/cls/telegraph",
+      "path_decoded": "/cls/telegraph",
+      "file": "feeds/cls-telegraph.xml",
+      "title": "财联社 - 电报",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "cyzone",
+      "path": "/cyzone",
+      "path_decoded": "/cyzone",
+      "file": "feeds/cyzone.xml",
+      "title": "最新资讯 - 创业邦",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "deeplearning-the-batch",
+      "path": "/deeplearning/the-batch",
+      "path_decoded": "/deeplearning/the-batch",
+      "file": "feeds/deeplearning-the-batch.xml",
+      "title": "The Batch | DeepLearning.AI | AI News & Insights",
+      "category": "科技·海外"
+    },
+    {
+      "slug": "eastmoney-report-strategyreport",
+      "path": "/eastmoney/report/strategyreport",
+      "path_decoded": "/eastmoney/report/strategyreport",
+      "file": "feeds/eastmoney-report-strategyreport.xml",
+      "title": "东方财富网-策略报告",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "eeo-kuaixun",
+      "path": "/eeo/kuaixun",
+      "path_decoded": "/eeo/kuaixun",
+      "file": "feeds/eeo-kuaixun.xml",
+      "title": "快讯_经济观察网",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "fortunechina",
+      "path": "/fortunechina",
+      "path_decoded": "/fortunechina",
+      "file": "feeds/fortunechina.xml",
+      "title": "财富中文网",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "freebuf-articles-web",
+      "path": "/freebuf/articles/web",
+      "path_decoded": "/freebuf/articles/web",
+      "file": "feeds/freebuf-articles-web.xml",
+      "title": "Freebuf web",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "geekpark",
+      "path": "/geekpark",
+      "path_decoded": "/geekpark",
+      "file": "feeds/geekpark.xml",
+      "title": "极客公园",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "gelonghui-home",
+      "path": "/gelonghui/home",
+      "path_decoded": "/gelonghui/home",
+      "file": "feeds/gelonghui-home.xml",
+      "title": "格隆汇-财经资讯动态-股市行情",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "gelonghui-hot-article",
+      "path": "/gelonghui/hot-article",
+      "path_decoded": "/gelonghui/hot-article",
+      "file": "feeds/gelonghui-hot-article.xml",
+      "title": "最热文章 - 日排行 - 格隆汇",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "gelonghui-live",
+      "path": "/gelonghui/live",
+      "path_decoded": "/gelonghui/live",
+      "file": "feeds/gelonghui-live.xml",
+      "title": "格隆汇快讯-7x24小时市场快讯-财经市场热点",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "guokr-scientific",
+      "path": "/guokr/scientific",
+      "path_decoded": "/guokr/scientific",
+      "file": "feeds/guokr-scientific.xml",
+      "title": "果壳网 科学人",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "huxiu-article",
+      "path": "/huxiu/article",
+      "path_decoded": "/huxiu/article",
+      "file": "feeds/huxiu-article.xml",
+      "title": "虎嗅资讯-全部",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "huxiu-moment",
+      "path": "/huxiu/moment",
+      "path_decoded": "/huxiu/moment",
+      "file": "feeds/huxiu-moment.xml",
+      "title": "虎嗅24 小时-24 小时",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "jiemian-lists-65",
+      "path": "/jiemian/lists/65",
+      "path_decoded": "/jiemian/lists/65",
+      "file": "feeds/jiemian-lists-65.xml",
+      "title": "科技_界面新闻",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "jin10",
+      "path": "/jin10",
+      "path_decoded": "/jin10",
+      "file": "feeds/jin10.xml",
+      "title": "金十数据",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "jin10-category-36",
+      "path": "/jin10/category/36",
+      "path_decoded": "/jin10/category/36",
+      "file": "feeds/jin10-category-36.xml",
+      "title": "金十数据",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "jisilu-explore",
+      "path": "/jisilu/explore",
+      "path_decoded": "/jisilu/explore",
+      "file": "feeds/jisilu-explore.xml",
+      "title": "集思录 - 最新",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "juejin-trending-ai-monthly",
+      "path": "/juejin/trending/ai/monthly",
+      "path_decoded": "/juejin/trending/ai/monthly",
+      "file": "feeds/juejin-trending-ai-monthly.xml",
+      "title": "掘金人工智能本月最热",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "meta-ai-blog",
+      "path": "/meta/ai/blog",
+      "path_decoded": "/meta/ai/blog",
+      "file": "feeds/meta-ai-blog.xml",
+      "title": "AI at Meta Blog",
+      "category": "科技·海外"
+    },
+    {
+      "slug": "mydrivers",
+      "path": "/mydrivers",
+      "path_decoded": "/mydrivers",
+      "file": "feeds/mydrivers.xml",
+      "title": "快科技 - 最新",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "nbd",
+      "path": "/nbd",
+      "path_decoded": "/nbd",
+      "file": "feeds/nbd.xml",
+      "title": "要闻 - 每经网",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "nbd-332",
+      "path": "/nbd/332",
+      "path_decoded": "/nbd/332",
+      "file": "feeds/nbd-332.xml",
+      "title": "重磅原创 - 每经网",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "paulgraham-articles",
+      "path": "/paulgraham/articles",
+      "path_decoded": "/paulgraham/articles",
+      "file": "feeds/paulgraham-articles.xml",
+      "title": "Paul Graham - Essays",
+      "category": "财经·海外"
+    },
+    {
+      "slug": "pconline-focus",
+      "path": "/pconline/focus",
+      "path_decoded": "/pconline/focus",
+      "file": "feeds/pconline-focus.xml",
+      "title": "太平洋科技-全部",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "pingwest-status",
+      "path": "/pingwest/status",
+      "path_decoded": "/pingwest/status",
+      "file": "feeds/pingwest-status.xml",
+      "title": "品玩 - 实时要闻",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "sina-finance-china",
+      "path": "/sina/finance/china",
+      "path_decoded": "/sina/finance/china",
+      "file": "feeds/sina-finance-china.xml",
+      "title": "新浪财经－国内滚动",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "sina-finance-rollnews",
+      "path": "/sina/finance/rollnews",
+      "path_decoded": "/sina/finance/rollnews",
+      "file": "feeds/sina-finance-rollnews.xml",
+      "title": "新浪财经－财经滚动新闻",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "sina-finance-stock-usstock",
+      "path": "/sina/finance/stock/usstock",
+      "path_decoded": "/sina/finance/stock/usstock",
+      "file": "feeds/sina-finance-stock-usstock.xml",
+      "title": "美股|美股行情|美股新闻 - 新浪财经",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "stcn-article-list-kx",
+      "path": "/stcn/article/list/kx",
+      "path_decoded": "/stcn/article/list/kx",
+      "file": "feeds/stcn-article-list-kx.xml",
+      "title": "7*24小时快讯，每日股市快讯，股市新闻播报-人民财讯快讯栏目",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "stcn-article-list-yw",
+      "path": "/stcn/article/list/yw",
+      "path_decoded": "/stcn/article/list/yw",
+      "file": "feeds/stcn-article-list-yw.xml",
+      "title": "财经要闻频道,今日要闻，炒股消息，股市重大消息-证券时报要闻栏目",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "thepaper-featured",
+      "path": "/thepaper/featured",
+      "path_decoded": "/thepaper/featured",
+      "file": "feeds/thepaper-featured.xml",
+      "title": "澎湃新闻 - 首页头条",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "tmtpost-nictation",
+      "path": "/tmtpost/nictation",
+      "path_decoded": "/tmtpost/nictation",
+      "file": "feeds/tmtpost-nictation.xml",
+      "title": "钛媒体 - 快报",
+      "category": "科技·中文"
+    },
+    {
+      "slug": "wallstreetcn-hot",
+      "path": "/wallstreetcn/hot",
+      "path_decoded": "/wallstreetcn/hot",
+      "file": "feeds/wallstreetcn-hot.xml",
+      "title": "华尔街见闻 - 最热文章",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "wallstreetcn-live",
+      "path": "/wallstreetcn/live",
+      "path_decoded": "/wallstreetcn/live",
+      "file": "feeds/wallstreetcn-live.xml",
+      "title": "华尔街见闻 - 实时快讯 - 要闻",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "wallstreetcn-news",
+      "path": "/wallstreetcn/news",
+      "path_decoded": "/wallstreetcn/news",
+      "file": "feeds/wallstreetcn-news.xml",
+      "title": "华尔街见闻 - 资讯 - 最新",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "xueqiu-hots",
+      "path": "/xueqiu/hots",
+      "path_decoded": "/xueqiu/hots",
+      "file": "feeds/xueqiu-hots.xml",
+      "title": "热帖 - 雪球",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "xueqiu-today",
+      "path": "/xueqiu/today",
+      "path_decoded": "/xueqiu/today",
+      "file": "feeds/xueqiu-today.xml",
+      "title": "今日话题 - 雪球",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "yahoo-finance-latest-news",
+      "path": "/yahoo/finance/latest-news",
+      "path_decoded": "/yahoo/finance/latest-news",
+      "file": "feeds/yahoo-finance-latest-news.xml",
+      "title": "Latest News - Yahoo Finance",
+      "category": "财经·海外"
+    },
+    {
+      "slug": "yicai-brief",
+      "path": "/yicai/brief",
+      "path_decoded": "/yicai/brief",
+      "file": "feeds/yicai-brief.xml",
+      "title": "第一财经 - 正在",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "yicai-latest",
+      "path": "/yicai/latest",
+      "path_decoded": "/yicai/latest",
+      "file": "feeds/yicai-latest.xml",
+      "title": "第一财经 - 最新",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "yicai-news",
+      "path": "/yicai/news",
+      "path_decoded": "/yicai/news",
+      "file": "feeds/yicai-news.xml",
+      "title": "第一财经 - 新闻",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "zaobao-realtime-zfinance",
+      "path": "/zaobao/realtime/zfinance",
+      "path_decoded": "/zaobao/realtime/zfinance",
+      "file": "feeds/zaobao-realtime-zfinance.xml",
+      "title": "《联合早报》-财经-即时",
+      "category": "财经·中文"
+    },
+    {
+      "slug": "zhitongcaijing",
+      "path": "/zhitongcaijing",
+      "path_decoded": "/zhitongcaijing",
+      "file": "feeds/zhitongcaijing.xml",
+      "title": "智通财经 - 推荐",
+      "category": "财经·中文"
+    }
+  ]
+}

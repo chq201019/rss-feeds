@@ -1,5 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>品玩 - 实时要闻</title><link>https://www.pingwest.com/status</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/pingwest-status.xml" rel="self" type="application/rss+xml" /><description>品玩 - 实时要闻 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Tue, 29 Dec 2026 00:09:28 GMT</lastBuildDate><ttl>60</ttl><item><title>腾讯云发布「AI免费安全体检」计划：先攻击者一步，给系统做一次全面“体检”</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/portal/2026/12/28/ZGT4RET34rsFSjBKP8RMiDJiYDw86Qde" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321258</link><guid isPermaLink="false">https://www.pingwest.com/w/321258</guid><pubDate>Mon, 28 Dec 2026 10:22:05 GMT</pubDate><category>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>品玩 - 实时要闻</title><link>https://www.pingwest.com/status</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/pingwest-status.xml" rel="self" type="application/rss+xml" /><description>品玩 - 实时要闻 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Tue, 29 Dec 2026 07:37:40 GMT</lastBuildDate><ttl>60</ttl><item><title>约会应用集体遇冷 Hinge逆势增长将AI定位为辅助角色</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321284" target="_blank"&gt;据 TechCrunch 报道，在用户普遍出现"浏览疲劳"、约会应用整体营收2025年下滑的背景下，Match Group旗下Hinge逆势增长。据其第三季度财报，Hinge月活跃用户同比增长12%，同期Tinder、Bumble等应用用户数均有所回落。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/Hinge-ConvoStarter2_20261229143511.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321284</link><guid isPermaLink="false">https://www.pingwest.com/w/321284</guid><pubDate>Tue, 29 Dec 2026 06:35:44 GMT</pubDate><category>
+
+
+AI辅助
+
+</category></item><item><title>"困惑度"指标被提议用于衡量AI模型能力 实际效用仍存争议</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321282" target="_blank"&gt;据 TechCrunch 报道，OpenAI首席科学家雅库布·帕霍茨基近期提出以"困惑度"指标为AI发展设定共同上限，该指标用于衡量模型预测文本序列的准确程度。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/images_(2).jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321282</link><guid isPermaLink="false">https://www.pingwest.com/w/321282</guid><pubDate>Tue, 29 Dec 2026 06:19:23 GMT</pubDate><category>
+
+
+OpenAI
+
+</category></item><item><title>腾讯混元发布Hypa物理智能体框架 探索通用智能向物理世界延伸</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321281" target="_blank"&gt;腾讯混元团队近日发布Hypa（Hunyuan Physical Agent）物理智能体框架，提出物理世界智能是通用数字智能的自然外延，编程智能体已具备推理、规划、工具调用等机器人所需核心能力，可直接建立在数字智能底座之上。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/ScreenShot_2026-12-29_140842_256_20261229140921.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321281</link><guid isPermaLink="false">https://www.pingwest.com/w/321281</guid><pubDate>Tue, 29 Dec 2026 06:09:56 GMT</pubDate><category>
+
+
+腾讯
+
+</category></item><item><title>灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/portal/2026/12/29/515cyfC05S8WhbShDf97r1ft1EE0kz_7" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321275</link><guid isPermaLink="false">https://www.pingwest.com/w/321275</guid><pubDate>Tue, 29 Dec 2026 03:31:40 GMT</pubDate><category>
+
+
+灵光
+
+</category></item><item><title>OpenAI为Codex Cloud新增移动端实时预览 支持iPhone端直接开发应用</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321273" target="_blank"&gt;据 Cnbeta 报道，OpenAI近日为其AI编程工具Codex Cloud新增iPhone和iPad应用的实时预览功能，用户可直接在移动端ChatGPT中通过自然语言描述需求，实时试用生成结果并提出修改要求，全程无需使用Mac设备或配置Xcode开发环境。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/images_(1).jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321273</link><guid isPermaLink="false">https://www.pingwest.com/w/321273</guid><pubDate>Tue, 29 Dec 2026 03:27:55 GMT</pubDate><category>
+
+
+codex
+
+</category></item><item><title>英伟达重组系统级测试部门 应对AI芯片复杂度提升</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321269" target="_blank"&gt;据businessinsider报道，随着AI芯片设计日益复杂，英伟达已于本月早些时候在内部宣布重组其系统级测试部门（System Level Test，简称SLT），以优化部门管理。英伟达发言人对相关消息拒绝置评。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/images_20261229105923.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321269</link><guid isPermaLink="false">https://www.pingwest.com/w/321269</guid><pubDate>Tue, 29 Dec 2026 03:00:18 GMT</pubDate><category>
+
+
+英伟达
+
+</category></item><item><title>去奔赴一场盛放！nova 17数字版外观正式公布，撞色设计太有看点</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/portal/2026/12/29/AD8FiYY3SDGryN9kMB2GxcAfhz5jEJpK" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321268</link><guid isPermaLink="false">https://www.pingwest.com/w/321268</guid><pubDate>Tue, 29 Dec 2026 02:47:50 GMT</pubDate><category>
+
+
+nova
+
+</category></item><item><title>Anthropic回应Claude桌面端设备检测模块争议 测试已关闭</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321266" target="_blank"&gt;据 flipit.money 报道，Anthropic旗下Claude桌面应用被曝内置设备检测模块，引发开发者与用户对数据收集范围及透明度的关注。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/f3a3b4952434690d955145409cc7f6fb60355289.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321266</link><guid isPermaLink="false">https://www.pingwest.com/w/321266</guid><pubDate>Tue, 29 Dec 2026 02:42:00 GMT</pubDate><category>
+
+
+Anthropic
+
+</category></item><item><title>OpenAI2027年广告收入或将覆盖全球免费用户服务成本</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321265" target="_blank"&gt;据英国《金融时报》报道，OpenAI计划在2027年实现一项财务里程碑——通过广告收入覆盖全球所有免费用户的服务成本，这一目标距其在ChatGPT推出商业广告位尚不足两年。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/10_20261229101914.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321265</link><guid isPermaLink="false">https://www.pingwest.com/w/321265</guid><pubDate>Tue, 29 Dec 2026 02:20:40 GMT</pubDate><category>
+
+
+OpenAI
+
+</category></item><item><title>Sand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠</title><description /><link>https://www.pingwest.com/w/321263</link><guid isPermaLink="false">https://www.pingwest.com/w/321263</guid><pubDate>Tue, 29 Dec 2026 02:00:51 GMT</pubDate><category>
+
+
+sandAI
+
+</category></item><item><title>WorkBuddy和LibTV玩一起去了</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/a/321206" target="_blank"&gt;把办公平台的半径不断延展&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/portal/2026/12/28/5625BGKFX8EcAj297EpKB5J1rwGa9i9X" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/a/321206</link><guid isPermaLink="false">https://www.pingwest.com/a/321206</guid><pubDate>Tue, 29 Dec 2026 01:22:19 GMT</pubDate><category /></item><item><title>腾讯云发布「AI免费安全体检」计划：先攻击者一步，给系统做一次全面“体检”</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/portal/2026/12/28/ZGT4RET34rsFSjBKP8RMiDJiYDw86Qde" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321258</link><guid isPermaLink="false">https://www.pingwest.com/w/321258</guid><pubDate>Mon, 28 Dec 2026 10:22:05 GMT</pubDate><category>
 
 
 腾讯云
@@ -103,58 +161,5 @@ Anthropic
 
 
 华为
-
-</category></item><item><title>巨流中的审美！第19届创业邦年会暨创业邦100未来独角兽大会举办</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/portal/2026/12/25/NG47Sf7Dsc7Pc7ehKkk7rriJEByazp8M" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/a/321150</link><guid isPermaLink="false">https://www.pingwest.com/a/321150</guid><pubDate>Fri, 25 Dec 2026 05:39:40 GMT</pubDate><category /></item><item><title>潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321146" target="_blank"&gt;据华为计算官方消息，潞晨科技联合昇腾发布 Colossal-AI 物理AI训练方案，打通训练到评测全链路，支持 Cosmos3-Edge、CloudRobo-WM 1.2。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-12-25_115227_487.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321146</link><guid isPermaLink="false">https://www.pingwest.com/w/321146</guid><pubDate>Fri, 25 Dec 2026 03:54:04 GMT</pubDate><category>
-
-
-华为
-
-</category></item><item><title>360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/portal/2026/12/25/7eRHrZQAcXa4w1ZS09dkaRhawc69X8RF" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321145</link><guid isPermaLink="false">https://www.pingwest.com/w/321145</guid><pubDate>Fri, 25 Dec 2026 03:46:44 GMT</pubDate><category>
-
-
-360
-
-</category></item><item><title>Maven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321141" target="_blank"&gt;据 TechCrunch 报道，Maven Pet近日推出面向猫犬的AI健康监测方案，由贴附于宠物项圈下方的矩形传感器与配套应用组成，可持续记录心率、呼吸、饮水、舔舐、抓挠及活动量等生理与行为数据。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/share-dog.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321141</link><guid isPermaLink="false">https://www.pingwest.com/w/321141</guid><pubDate>Fri, 25 Dec 2026 03:20:32 GMT</pubDate><category>
-
-
-健康追踪
-
-</category></item><item><title>当 AI 争着当数学家，元宝做起了免费家教</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/a/321130" target="_blank"&gt;探索前沿和讲透基础，没有高下之分&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/24/portal/2026/12/24/ZP51e7QjPZPbh3b8G97Y8d3jWQ5HYJRz" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/a/321130</link><guid isPermaLink="false">https://www.pingwest.com/a/321130</guid><pubDate>Fri, 25 Dec 2026 02:51:13 GMT</pubDate><category /></item><item><title>Figure AI发布The Loop 400台人形机器人开展集群强化学习</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321139" target="_blank"&gt;据 Korben 报道，美国人形机器人企业Figure AI正式公布名为"The Loop"的真实世界强化学习研究设施，称其为同类研究设施中规模最大的一个。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/a5416137f80058bfa1f934f24ed82a101c7eb30642bbc628a18d9df6d34f0dcf_20261225104229.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321139</link><guid isPermaLink="false">https://www.pingwest.com/w/321139</guid><pubDate>Fri, 25 Dec 2026 02:42:54 GMT</pubDate><category>
-
-
-Figure AI
-
-</category></item><item><title>OpenAI为ChatGPT与Codex上线声音生成功能</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321138" target="_blank"&gt;OpenAI近日宣布升级ChatGPT与Codex的声音生成能力，用户可通过文字提示直接生成并分层组合音效、环境声、器乐音乐及语音，输出为高保真立体声，适用于视频、动画、游戏等创意项目。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/images.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321138</link><guid isPermaLink="false">https://www.pingwest.com/w/321138</guid><pubDate>Fri, 25 Dec 2026 02:34:35 GMT</pubDate><category>
-
-
-ChatGPT
-
-</category></item><item><title>英伟达与SpaceXSI加入前沿模型论坛 成员增至八家</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321137" target="_blank"&gt;据 cryptobriefing 报道，前沿模型论坛（Frontier Model Forum）宣布，英伟达与SpaceX旗下AI部门SpaceXSI正式加入，成员总数增至八家。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/image.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321137</link><guid isPermaLink="false">https://www.pingwest.com/w/321137</guid><pubDate>Fri, 25 Dec 2026 02:13:58 GMT</pubDate><category>
-
-
-Space X
-
-</category></item><item><title>OpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321136" target="_blank"&gt;OpenAI近日发布"Animating worlds"专题页面，进一步展示其前沿AI模型在动画创作领域的应用进展，介绍创作者如何借助AI生成并反复打磨"完全可编辑"的动画作品。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/QQ20261225-100146.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321136</link><guid isPermaLink="false">https://www.pingwest.com/w/321136</guid><pubDate>Fri, 25 Dec 2026 02:03:06 GMT</pubDate><category>
-
-
-OpenAI
-
-</category></item><item><title>OpenAI 2027年算力支出预计超900亿美元 或加快上市步伐</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321135" target="_blank"&gt;据 The Information 报道，OpenAI预计2027年需支付至少900亿美元算力费用，2028年该数字将升至1200亿至1600亿美元。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/25/3QoIJiw9cgCCDzhvxAaCxtdw80w.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321135</link><guid isPermaLink="false">https://www.pingwest.com/w/321135</guid><pubDate>Fri, 25 Dec 2026 01:57:50 GMT</pubDate><category>
-
-
-OpenAI
-
-</category></item><item><title>纳米大片流水线上线AI剧本创作功能，融合专业编剧经验，推动优质剧本工业化生产</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/24/portal/2026/12/24/n7wQ7JTY_yTs9Hk6KAimYCe0y7k80707" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321127</link><guid isPermaLink="false">https://www.pingwest.com/w/321127</guid><pubDate>Thu, 24 Dec 2026 09:53:11 GMT</pubDate><category>
-
-
-纳米
 
 </category></item></channel></rss>

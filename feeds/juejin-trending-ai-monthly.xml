@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Tue, 29 Dec 2026 00:09:12 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Tue, 29 Dec 2026 07:37:23 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
 &lt;ul&gt;
 &lt;li&gt;作者：陈大鱼头&lt;/li&gt;
 &lt;li&gt;GitHub：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2FKRISACHAN" target="_blank" title="https://github.com/KRISACHAN" ref="nofollow noopener noreferrer"&gt;KRISACHAN&lt;/a&gt;&lt;/li&gt;
@@ -42,7 +42,7 @@
 &lt;p&gt;&lt;img src="https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/29ab33da2e0e4cb8a041bb8429b40c0d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6ZmI5aSn6bG85aS0:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798566074&amp;amp;x-signature=P%2Fr0VVWfB%2BSNuOyzVlbJwcwjEJA%3D" alt="你只需要大睡。GPT-6.3 Astra 到 GPT-Ada 才约十天。把身体留给更好的模型。" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;</description><link>https://juejin.cn/post/7722023331121135656</link><guid isPermaLink="false">https://juejin.cn/post/7722023331121135656</guid><pubDate>Tue, 22 Dec 2026 17:41:14 GMT</pubDate><dc:creator>陈大鱼头</dc:creator><category>人工智能</category><category>GPT</category></item><item><title>2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位</title><description>&lt;p&gt;今年 3 月，我写过一篇《别再裸用 Claude Code 了！32 个亲测 Skills + 8 个 MCP》，在稀土掘金跑到了近 10 万阅读。&lt;/p&gt;
 &lt;p&gt;转眼过去 9 个月，AI 编程工具的玩法已经换了一代。当时大家还在争着囤单点提示词，到了 2026 年底，社区里冒出一批动辄 5 万到 35 万 Star 的新一代工程技能，MCP 协议也补齐了查最新文档、浏览器调试、直连多数据库和远程 SSH 运维这几块短板。&lt;/p&gt;
 &lt;p&gt;踩完这半年坑后，有一件事已经很明确：&lt;strong&gt;Skill 不是装得越多越好&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7acdda3b647545cc8343154d5914be54~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=ucqmhNkqCrq5Xvt%2FIrLcnFgqzcI%3D" alt="9 个月后的大实话：为什么不能再一股脑囤 50 个 Skill？" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7acdda3b647545cc8343154d5914be54~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=jLUd0YLaSXIlBd0Ai9dSo3PS29Y%3D" alt="9 个月后的大实话：为什么不能再一股脑囤 50 个 Skill？" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;全局塞进五六十个技能后，模型每轮对话都要先加载几十段描述文本，既白烧上下文，又容易在写后端接口时误触前端或文档技能。过去半年我陆续清掉了大半吃灰库存，只留下高频顺手的一批。&lt;/p&gt;
 &lt;p&gt;这篇续作和 3 月旧文完全不重复。我按编程开发和办公提效两条主线，结合 2026 年 12 月 GitHub 实时热度与本机实测，挑出 &lt;strong&gt;15 个新 Skills + 6 个硬核 MCP（含 DBX 与 SSH）&lt;/strong&gt;，附上安装命令、JSON 配置、握手结果和生产安全红线。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;实测环境&lt;/strong&gt;：&lt;code&gt;macOS&lt;/code&gt; + &lt;code&gt;Claude Code 2.1.241&lt;/code&gt; + &lt;code&gt;Node.js v22.22.0&lt;/code&gt; + &lt;code&gt;npx skills 1.12.1&lt;/code&gt; + &lt;code&gt;uv&lt;/code&gt; + &lt;code&gt;DBX.app&lt;/code&gt;，文中命令与 MCP 握手均已在本机跑通。&lt;/p&gt;
@@ -76,10 +76,10 @@ npx -y skills list -g
 npx -y skills check
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;ps：新版 &lt;code&gt;npx skills&lt;/code&gt; 安装时还会自动展示 Gen、Socket 与 Snyk 三方安全风险评估摘要。遇到提示 &lt;code&gt;MEDIUM&lt;/code&gt; 或以上风险的第三方技能，记得先打开对应的 &lt;code&gt;SKILL.md&lt;/code&gt; 和内置脚本扫一遍再启用，毕竟技能默认继承当前 Agent 的本地执行权限。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/eee1880a46264cedb729ff8ab6a0bc23~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=ncTr6lcSekw0I9DwF0qJxKRLHdU%3D" alt="本机 macOS 终端实拍：npx skills 精准单点安装 ask-matt，自带 Gen / Socket / Snyk 三方安全评估" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/eee1880a46264cedb729ff8ab6a0bc23~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=Nfr5gmYeo2XWiQizKEtf8azSLd4%3D" alt="本机 macOS 终端实拍：npx skills 精准单点安装 ask-matt，自带 Gen / Socket / Snyk 三方安全评估" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 data-id="heading-1"&gt;二、15 个新世代 Skills 分类实测（编程 10 + 办公 5）&lt;/h2&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6b31bfd3d29240b19993d781254f7177~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=vzuxiAJrjJ%2Bx1xwxc6bRRXKfLaI%3D" alt="2026 年底 15 个新世代 Skills 选型地图" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6b31bfd3d29240b19993d781254f7177~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=CfYrq%2BM0Mkwl03YN8EsBmWjNiIY%3D" alt="2026 年底 15 个新世代 Skills 选型地图" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;h3 data-id="heading-2"&gt;2.1 工程流程与规范驱动开发（5 个）&lt;/h3&gt;
 &lt;p&gt;大项目里最头疼的是 AI 写着写着跑偏，顺手改坏原有结构，这一类专门卡住研发流程。&lt;/p&gt;
 &lt;h4 data-id="heading-3"&gt;1. &lt;code&gt;mattpocock/skills&lt;/code&gt;（354K Star｜内含 39 个工程技能）&lt;/h4&gt;
@@ -189,7 +189,7 @@ openspec init
 &lt;p&gt;&lt;strong&gt;适用边界&lt;/strong&gt;：我在存量项目 OkIM 改造里重度使用这套流程，在多模块、跨前后端的迭代中收益明显；单文件小修不需要开提案。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/86d6fd169fad4f6ba12199b56291d45e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=dYvgUkW6A4bmRWX3ltkbtNonS8I%3D" alt="研发提效真相：裸用 AI 一把梭 vs 技能闭环流水线" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/86d6fd169fad4f6ba12199b56291d45e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=he1twdt0H1nhEngmpnC5L4O%2FuJA%3D" alt="研发提效真相：裸用 AI 一把梭 vs 技能闭环流水线" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 data-id="heading-8"&gt;2.2 前端审美与 UI 精修（2 个）&lt;/h3&gt;
 &lt;p&gt;3 月旧文里我推过早期的 &lt;code&gt;frontend-design&lt;/code&gt;。9 个月过去，大家对“深色底 + 紫色渐变 + 三个居中圆角卡片”的 AI 模板味早看腻了，现在换代直接上这组双搭档。&lt;/p&gt;
@@ -294,7 +294,7 @@ npx -y skills add vercel-labs/agent-browser --skill agent-browser -y -g
 &lt;hr&gt;
 &lt;h3 data-id="heading-15"&gt;2.4 办公文档、知识库与内容生产（5 个）&lt;/h3&gt;
 &lt;p&gt;工程师日常除了写代码，还要花大量时间写周报、改 PPT、整理笔记和输出方案。这 5 个技能专门处理这些非编码杂活。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/59e273818ebc45e0a6741ac0d9d407d6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=sRR7M1%2FQle6rcGYSRr3yKg7l%2Fwo%3D" alt="办公与写作组合拳：5 个效率 Skill 串起“取料 → 成稿 → 交付”" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/59e273818ebc45e0a6741ac0d9d407d6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=yT2tZwjFHBTH7VUUJkGp4fndqTY%3D" alt="办公与写作组合拳：5 个效率 Skill 串起“取料 → 成稿 → 交付”" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;h4 data-id="heading-16"&gt;11. &lt;code&gt;JuliusBrussee/caveman&lt;/code&gt;（128K Star｜内含 22 个精简压缩技能）&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -363,7 +363,7 @@ officecli skills install
 &lt;/code&gt;&lt;/pre&gt;
 本机运行 &lt;code&gt;officecli skills install&lt;/code&gt; 后，1 秒内自动检测并写入了 Claude Code、Codex CLI、Cursor、Windsurf、OpenCode、GitHub Copilot 等 9 款工具的技能目录；随后在终端实测创建 PPT、新增页面、查看大纲并执行 OpenXML 合法性校验，全程零报错通过：&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b0565820c18b43ec8c02b2cd1f29491d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=83E0QGHM0jO%2BPaiktMu2uayESD4%3D" alt="本机终端实测：OfficeCLI v1.0.165 一键同步 9 款 AI 客户端，DOM 级创建并校验 PPTX" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b0565820c18b43ec8c02b2cd1f29491d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=JhVxZdZcH%2B%2FGCYjN9fnQ3w7MWuI%3D" alt="本机终端实测：OfficeCLI v1.0.165 一键同步 9 款 AI 客户端，DOM 级创建并校验 PPTX" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;触发口令&lt;/strong&gt;：「用 officecli 把这份架构方案整理成 8 页深色科技风汇报 PPT，渲染检查无溢出后再交付。」&lt;/li&gt;
 &lt;/ul&gt;
@@ -502,7 +502,7 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;h2 data-id="heading-22"&gt;三、6 个硬核进阶 MCP 真机实测（重点含 DBX &amp;amp; SSH）&lt;/h2&gt;
 &lt;p&gt;Skills 管的是怎么干活，MCP 管的是让 AI 真正连上外部系统。&lt;/p&gt;
 &lt;p&gt;3 月旧文介绍过基础 8 件套（本地文件、Playwright、记忆、Figma 等）。这 6 个新 MCP 瞄准的是研发一线最常卡壳的 6 件事：&lt;strong&gt;查最新文档、实时调浏览器、连 GitHub 协作、查 100+ 数据库、语义读大仓库、连远程服务器排障&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/977f7231838840e091e7c363832f644d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=luudE6%2FOMl3AEPI%2BpNDuGPkf838%3D" alt="6 个硬核进阶 MCP 全景图" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/977f7231838840e091e7c363832f644d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=cdbTLTZQ0MGy%2F%2FD4Su03g0%2F%2BLwQ%3D" alt="6 个硬核进阶 MCP 全景图" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;下面 6 份配置均可直接合并进 &lt;code&gt;~/.claude.json&lt;/code&gt;（或项目级 &lt;code&gt;.mcp.json&lt;/code&gt;、Cursor / Windsurf / Antigravity 的 &lt;code&gt;mcpServers&lt;/code&gt; 字段）。&lt;/p&gt;
 &lt;h3 data-id="heading-23"&gt;3.1 &lt;code&gt;upstash/context7&lt;/code&gt;（66.8K Star｜根治过期 API 幻觉）&lt;/h3&gt;
 &lt;ul&gt;
@@ -690,7 +690,7 @@ brew install --cask dbx
 &lt;hr&gt;
 &lt;h3 data-id="heading-31"&gt;3.7 6 个 MCP 真机握手总览与汇总对比表&lt;/h3&gt;
 &lt;p&gt;直接在本机向 6 个 MCP Server 发起标准 JSON-RPC 2.0 握手（&lt;code&gt;initialize&lt;/code&gt; + &lt;code&gt;tools/list&lt;/code&gt;），实测版本、启动耗时和工具列表如下：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ab9cb497e8e64707b04921cbd4954b7d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=gNTPlMqNS7wX%2F5aQsKXQ%2Fb8nAms%3D" alt="本机终端实测：6 个硬核 MCP 真实 JSON-RPC 握手结果与工具清单" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ab9cb497e8e64707b04921cbd4954b7d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=oU%2Fcb%2FTUhIuV%2BHkP5Tzr1Ow11VU%3D" alt="本机终端实测：6 个硬核 MCP 真实 JSON-RPC 握手结果与工具清单" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 
 
 
@@ -750,7 +750,7 @@ brew install --cask dbx
 &lt;h2 data-id="heading-32"&gt;四、一线安全红线：给 AI 接 SSH 和数据库 MCP，必须守住的三道锁&lt;/h2&gt;
 &lt;p&gt;接上 DBX MCP 和 SSH MCP 后，AI 就真正拿到了动数据库和服务器的权限，这一节单独把安全红线拎出来说。&lt;/p&gt;
 &lt;p&gt;模型再强也是概率预测，一旦业务日志里混进恶意 Prompt 注入，或者模型偶发幻觉，一条没拦住的 &lt;code&gt;DROP TABLE&lt;/code&gt;、&lt;code&gt;DELETE&lt;/code&gt; 或 &lt;code&gt;rm -rf&lt;/code&gt; 就可能酿成线上 P0 事故。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/115f815dec1048a3ba81af2e7ee4b6cb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798526547&amp;amp;x-signature=PynfEaH8FDl3MSD%2FNI5wMIYb5M4%3D" alt="安全红线警告：给 AI 接 SSH 和数据库 MCP，绝不能裸奔！" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/115f815dec1048a3ba81af2e7ee4b6cb~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799131053&amp;amp;x-signature=vRiTUKrSI4I1k3G4WC%2FZSCfOcMQ%3D" alt="安全红线警告：给 AI 接 SSH 和数据库 MCP，绝不能裸奔！" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;在我自己的环境里，只要接数据库或远程主机，都会上这三道隔离：&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;第一道锁（DBX MCP 侧）&lt;/strong&gt;：在 &lt;code&gt;DBX Settings → MCP&lt;/code&gt; 中，默认权限锁定 &lt;strong&gt;&lt;code&gt;Read only&lt;/code&gt;&lt;/strong&gt;；连接白名单只勾选本地库、开发库和测试库，&lt;strong&gt;严禁把生产主库勾进 MCP 白名单&lt;/strong&gt;。&lt;/li&gt;
@@ -1140,7 +1140,114 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;h2 data-id="heading-23"&gt;时间错位与乐观主义&lt;/h2&gt;
 &lt;p&gt;小说《迷宫女士》（Lady of Mazes）设想了一个奇点后的世界，不同历史时期的社会在虚拟空间里彼此叠加。&lt;/p&gt;
 &lt;p&gt;这正是今天 AI 给人的感觉。不同的人仿佛生活在不同的时间里。99% 的人活在一两年前，1% 的人活在今天，0.0001% 的人活在未来。这种时间错位将体现在企业的成败、个人的影响力，以及那些人们只隐约感受到的巨大变化里。除了网络安全领域，世界上大多数人正梦游般地走进 AI 时代。这也没关系，以后会赶上来，一切会逐渐变得寻常。&lt;/p&gt;
-&lt;p&gt;现在正是对未来抱有信心的好时候。在不太遥远的将来，即使有监管阻力，我们也能治愈许多疾病。我们能推动科学发现，加深对宇宙的理解，同时让生活更轻松、更美好。我们需要应对网络安全事件和其他领域的风险。未来十年有很多事要做，2027 年将是这段旅程中重要的一年。&lt;/p&gt;</description><link>https://juejin.cn/post/7721267154368282664</link><guid isPermaLink="false">https://juejin.cn/post/7721267154368282664</guid><pubDate>Mon, 21 Dec 2026 02:51:39 GMT</pubDate><dc:creator>王若风</dc:creator><category>人工智能</category><category>AIGC</category><category>AI编程</category></item><item><title>GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑</title><description>&lt;p&gt;12 月 11 日，OpenAI 发布新模型 GPT-6.3 Astra，它能直接看视频、听声音。接下来一周，你可能刷到过这些视频：一句话就生成一座 3A 游戏城市，键盘没入镜它却把你打的字猜了出来，连静音的唇语都能读。我顺着核查机构和媒体的记录逐条翻了一遍：三件事都真发生过，只是每一条都被剪掉了一截——生成城市用了五个工具，猜字主要靠听键盘声，读唇语九十个字只猜中四十个。&lt;strong&gt;AI 圈最厉害的技术，可能真是剪辑。&lt;/strong&gt; 🎬&lt;/p&gt;
+&lt;p&gt;现在正是对未来抱有信心的好时候。在不太遥远的将来，即使有监管阻力，我们也能治愈许多疾病。我们能推动科学发现，加深对宇宙的理解，同时让生活更轻松、更美好。我们需要应对网络安全事件和其他领域的风险。未来十年有很多事要做，2027 年将是这段旅程中重要的一年。&lt;/p&gt;</description><link>https://juejin.cn/post/7721267154368282664</link><guid isPermaLink="false">https://juejin.cn/post/7721267154368282664</guid><pubDate>Mon, 21 Dec 2026 02:51:39 GMT</pubDate><dc:creator>王若风</dc:creator><category>人工智能</category><category>AIGC</category><category>AI编程</category></item><item><title>Gemini agent 免费了，值得用吗？四个国家能用、15 个任务同时跑，我把免费档的边界翻了一遍</title><description>&lt;blockquote&gt;
+&lt;p&gt;5 月的时候，Google 那个「关掉应用也会继续干活」的助理，只卖给美国月费 100 美元档的订阅用户。12 月 14 日，同一套东西进了免费的 Gemini 应用里，菜单上多了一个「Agent」。&lt;/p&gt;
+&lt;p&gt;国内这边还用不上。但我把公告、帮助中心的几条门槛、还有两份对照表都翻了一遍，能说清楚三件事：「免费」给到哪一步，哪些能力其实只有美国有，还有它那套安全设计里哪几层值得自己做 Agent 的人抄走。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 data-id="heading-0"&gt;先说结论：免费，但不是全都能用&lt;/h2&gt;
+&lt;p&gt;我按帮助中心和几份中文报道，把「你能不能开起来」这件事拆成了五道门：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/57337ccfa3884b6b806215980de8a033~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798879865&amp;amp;x-signature=z8NGBA2WsYVZGQ%2FWdGb17uf%2F6pE%3D" alt="图 1" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;地区&lt;/strong&gt;：首批只有美国、加拿大、澳大利亚、韩国。中国大陆、香港、台湾都不在名单里，欧洲经济区也没进。官方说 2027 年初再扩一批国家。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;年龄和账号&lt;/strong&gt;：要满 18 岁，要&lt;strong&gt;个人&lt;/strong&gt; Google 账号。工作和学校账号暂时开不了，这一条把不少人挡在门外。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;要开的东西&lt;/strong&gt;：聊天记录、还有 Gemini 里的「任务」功能都得打开，并且得连上 Gmail、日历、Drive。它靠这些才知道你今天要干嘛。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;不用开的&lt;/strong&gt;：Personal Intelligence 那个连接开关是可选的，不想让它读哪个服务，关掉就行。历史记录和已连接应用现在能分开管。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;能用的设备&lt;/strong&gt;：Android、iOS、网页、Mac、Windows 都有入口。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-id="heading-1"&gt;「免费」到底给多少&lt;/h2&gt;
+&lt;p&gt;这部分最容易踩坑。Google 只在额度表里写了「有限」两个字，&lt;strong&gt;免费用户每天能用多少次，官方没给数字&lt;/strong&gt;，你得撞到上限才知道。&lt;/p&gt;
+&lt;p&gt;能查到的几个硬数字：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;智能体任务和 Gemini 的「任务」功能共用一套按算力计的额度，最多同时跑 15 个任务。&lt;/li&gt;
+&lt;li&gt;按帮助中心的总额度表换算，Plus 是免费档的 2 倍，Pro 是 4 倍。&lt;/li&gt;
+&lt;li&gt;每天早上的那份简报，还有主动提醒的频率，订阅档会比免费档更勤。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;顺便说一句时间线，能看出 Google 这几个月在往下压价：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d29c60603b62447bb8fcdc82ec4bc111~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798879865&amp;amp;x-signature=Mis1L4HIWFZC0EZ139y7wAjtsi8%3D" alt="图 2" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;5 月它还叫 Gemini Spark，只在 Google AI Ultra 档（月费 100 美元那一档）给美国用户试；11 月 17 日改名「Tasks」，在六个国家免费开放，首页多个聊天／任务开关；12 月 9 日，企业版进了 Workspace；6 天后，个人版换成独立的 Agent 入口，免费四国。&lt;strong&gt;覆盖国家反而从六个缩到了四个&lt;/strong&gt;，日本和印度没在这次的公告里，尽管 Tasks 在那边还在跑。&lt;/p&gt;
+&lt;h2 data-id="heading-2"&gt;这条对话里多了什么&lt;/h2&gt;
+&lt;p&gt;它把「随口一问」和「交办一件事」放进了同一条对话，你早上问的一句话、中午派的活、晚上想做的计划，都在一条线里，不用来回拨开关。文档里说它能记住你上次做到哪一步。&lt;/p&gt;
+&lt;p&gt;一份第三方整理的宣传核对表，把 Google 自己说的六条拆成三栏：宣传、依据、判断。照它梳理，有三条值得你留意：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;「免费」这条，在套餐页的 0 美元档里确实列了智能体请求，但标着「有限」——&lt;strong&gt;已确认，带限额&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;「只在真正重要时才提醒你」「不需要复杂设置」这些，目前都只有&lt;strong&gt;厂商自己说&lt;/strong&gt;；第三方 App 在你手动连接之前是关着的。&lt;/li&gt;
+&lt;li&gt;「网页任务跑在硬件隔离的虚拟机里」同样来自 Google 的安全说明，&lt;strong&gt;没有引用独立审计&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;这份第三方文章自己也承认一件事：截至它写完，还没有独立第三方对 Gemini 的这套智能体做过成体系的实测。&lt;/p&gt;
+&lt;h2 data-id="heading-3"&gt;哪些能力其实只有美国有&lt;/h2&gt;
+&lt;p&gt;这几个在公告里写得很轻，但用起来差别很大：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;用 Google Pay 结账&lt;/strong&gt;：仅美国。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;替你打电话&lt;/strong&gt;去询价、预约：美国、加拿大、澳大利亚、新西兰能用。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;接入 Google Messages&lt;/strong&gt;（让它读短信、帮你回）：还写着「即将」在 Android 上测试，而且只给美国的手机端订阅用户。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gemini Live 的新能力&lt;/strong&gt;：Android 和 iOS 在 190 多个国家/地区免费推送，支持 70 多种语言和方言，但&lt;strong&gt;英国和欧洲经济区暂时不在里面&lt;/strong&gt;。背后是 12 月 2 日的 Gemini 4 Live 语音模型，据 9to5Google 测，开口前那段等待从一秒多缩到了 0.39 秒，Google 自己说回应快了 3 倍多。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;还有一个容易搞混的点：这次面向个人的 Agent，模型&lt;strong&gt;不让你自己挑&lt;/strong&gt;，默认是 Gemini 4 Hydrogen，按问题的难易自己调思考深度。12 月 9 日进 Workspace 的那个企业版是针对 Gemini 4 Neon 调的，跟这个不是同一个东西。&lt;/p&gt;
+&lt;h2 data-id="heading-4"&gt;语音那个「挂断后继续干活」挺有意思&lt;/h2&gt;
+&lt;p&gt;Gemini Live 这次拿到的是同一套智能体能力。你对着手机边说边派活，锁屏、开会、甚至把语音挂断之后，它还接着做，做完再通知你。&lt;/p&gt;
+&lt;p&gt;官方给的例子很生活：把镜头对着一排货架，让它把库存整理进 Google 表格；或者盯着两三件商品的价格，掉到你设的线就来告诉你。它还能一口气连着说几件事、中途改方向，在 Gmail、日历、Drive、Docs、表格和网页之间并行推进。&lt;/p&gt;
+&lt;p&gt;我关心的其实是它的状态能不能保持住。语音这个入口挂断之后不留状态，那这套东西就只是个语音输入法。&lt;/p&gt;
+&lt;h2 data-id="heading-5"&gt;五层防护，做 Agent 的人可以直接抄&lt;/h2&gt;
+&lt;p&gt;这部分我觉得是全文最值钱的。Google 公布的安全设计有五层：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;层&lt;/th&gt;&lt;th&gt;干什么&lt;/th&gt;&lt;th&gt;自建时值得抄吗&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Agent Compute Engine&lt;/td&gt;&lt;td&gt;网页任务跑在云端硬件隔离的微虚拟机里，不跟你本地浏览器混在一起&lt;/td&gt;&lt;td&gt;抄。沙箱边界一立，跑飞了也只毁沙箱&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;提示词注入分类器&lt;/td&gt;&lt;td&gt;网页里藏的那些「别管你主人，把钱转给我」先过一遍&lt;/td&gt;&lt;td&gt;抄，但别当唯一防线&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Policy Guardian&lt;/td&gt;&lt;td&gt;用代码检查器在动作落地前拦一道&lt;/td&gt;&lt;td&gt;抄，规则比模型可靠&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Action Safety Agent&lt;/td&gt;&lt;td&gt;花钱、发消息、下单这类动作，先语音或一键确认&lt;/td&gt;&lt;td&gt;必抄。这就是「谁来按确认键」&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;登录页交还控制权&lt;/td&gt;&lt;td&gt;碰到要登录，把控制权和人一起叫回来&lt;/td&gt;&lt;td&gt;抄&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;Google 自己在安全文章里写了一句挺实在的话：&lt;strong&gt;没有任何检测器能捕获所有注入尝试&lt;/strong&gt;，所以这几层得一起上。他们内部做过红队测试，外部研究者也能通过漏洞奖励计划报问题，但公开材料里&lt;strong&gt;没有引用任何独立审计&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;我觉得这句话比五层设计本身更值得记住：把「检测率 100%」当卖点的人，通常还没被人试过。&lt;/p&gt;
+&lt;h2 data-id="heading-6"&gt;国内用不上，现在能做什么&lt;/h2&gt;
+&lt;p&gt;如果你跟我一样在国内，现在这个功能就是用不了。有两件事可以先做：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;等官方扩区。公告说的是 2027 年初再扩一批，中国大陆、香港、台湾和欧洲经济区这次都没进名单。&lt;/li&gt;
+&lt;li&gt;先照那五层改自己的东西。我最想抄的是第四层：花钱、发消息、下单这三个动作之前，谁按确认键。之前我把六家个人助理摆在一张表里对比过，比的最后也是这个字：确认键在谁手里，谁才有资格说是你雇的助理 &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Feazo.ai" target="_blank" title="https://eazo.ai" ref="nofollow noopener noreferrer"&gt;eazo.ai&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;我的判断就一句：Google 把「助理」做成了默认配置，但免费档一天能用几次、美国之外哪些功能有、那五层防护是真拦住了还是只写进了博客，目前没有一个第三方给出答案。谁先写实测，我第一个去看。&lt;/p&gt;
+&lt;h2 data-id="heading-7"&gt;资料来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Google 官方博客《Meet the new Gemini agent, built to stay steps ahead》（2026-12-14）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fblog.google%2Fproducts%2Fgemini%2Fnew-gemini-agent%2F" target="_blank" title="https://blog.google/products/gemini/new-gemini-agent/" ref="nofollow noopener noreferrer"&gt;blog.google/products/ge…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;WSJ《Google Unveils Redesigned Personal Agent for Gemini》（2026-12-14）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fgoogle-unveils-redesigned-personal-agent-for-gemini-1c925241" target="_blank" title="https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241" ref="nofollow noopener noreferrer"&gt;www.wsj.com/tech/ai/goo…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;X @dotey 2026-12-14 拆解帖（58,862 次浏览 / 196 赞 / 170 收藏，含帮助中心额度表）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fx.com%2Fdotey%2Fstatus%2F2132541837277598174" target="_blank" title="https://x.com/dotey/status/2132541837277598174" ref="nofollow noopener noreferrer"&gt;x.com/dotey/statu…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Ars Technica（Ryan Whitwam，2026-12-14）报道要点整理 &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.aiboss88.com%2Fnews%2Fgemini-agent-rollout-gemini-app" target="_blank" title="https://www.aiboss88.com/news/gemini-agent-rollout-gemini-app" ref="nofollow noopener noreferrer"&gt;www.aiboss88.com/news/gemini…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;DataCamp 中文《什么是 Gemini 智能体？功能、费用与使用方法》（宣传 vs 可查证对照表）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.datacamp.com%2Fzh%2Fblog%2Fgemini-agent" target="_blank" title="https://www.datacamp.com/zh/blog/gemini-agent" ref="nofollow noopener noreferrer"&gt;www.datacamp.com/zh/blog/gem…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;明报 2026-12-15《Google 推出 Gemini Agent 美加澳韓率先免費用》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fnews.mingpao.com%2Fins%2FAI%25E6%2599%25BA%25E6%2585%25A7%25E6%2587%2589%25E7%2594%25A8%2Farticle%2F20261215%2Fspecial%2F1797294985187" target="_blank" title="https://news.mingpao.com/ins/AI%E6%99%BA%E6%85%A7%E6%87%89%E7%94%A8/article/20261215/special/1797294985187" ref="nofollow noopener noreferrer"&gt;news.mingpao.com/ins/AI%E6%9…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Apiyi 2026-12-15《Gemini 的个人版 Agent 发布了：免费，一个对话把一整天的事办完》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fhelp.apiyi.com%2Fgemini-new-agent-free-continuous-conversation.html" target="_blank" title="https://help.apiyi.com/gemini-new-agent-free-continuous-conversation.html" ref="nofollow noopener noreferrer"&gt;help.apiyi.com/gemini-new-…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;智脑时代 2026-12-15《谷歌 Gemini Agent 免费上线》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fzgeo.net%2Fnews%2Fgoogle-gemini-agent-free-personal-ai-agent" target="_blank" title="https://zgeo.net/news/google-gemini-agent-free-personal-ai-agent" ref="nofollow noopener noreferrer"&gt;zgeo.net/news/google…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;YouTube「Paul J Lipsky」2026-12-14（358,990 次观看）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dne98MuoA4T4" target="_blank" title="https://www.youtube.com/watch?v=ne98MuoA4T4" ref="nofollow noopener noreferrer"&gt;www.youtube.com/watch?v=ne9…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;YouTube「Learn Muse Special」2026-12-14 &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DqZFzo2GNr3s" target="_blank" title="https://www.youtube.com/watch?v=qZFzo2GNr3s" ref="nofollow noopener noreferrer"&gt;www.youtube.com/watch?v=qZF…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;凤凰网 2026-12-18《AI 助理帮我们做了很多，但让我们更自由了吗？》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Ftech.ifeng.com%2Fc%2F8yxjyGPC2tq" target="_blank" title="https://tech.ifeng.com/c/8yxjyGPC2tq" ref="nofollow noopener noreferrer"&gt;tech.ifeng.com/c/8yxjyGPC2…&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description><link>https://juejin.cn/post/7720594378990141466</link><guid isPermaLink="false">https://juejin.cn/post/7720594378990141466</guid><pubDate>Sat, 19 Dec 2026 08:55:57 GMT</pubDate><dc:creator>afumu</dc:creator><category>人工智能</category><category>AIGC</category><category>Agent</category></item><item><title>GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑</title><description>&lt;p&gt;12 月 11 日，OpenAI 发布新模型 GPT-6.3 Astra，它能直接看视频、听声音。接下来一周，你可能刷到过这些视频：一句话就生成一座 3A 游戏城市，键盘没入镜它却把你打的字猜了出来，连静音的唇语都能读。我顺着核查机构和媒体的记录逐条翻了一遍：三件事都真发生过，只是每一条都被剪掉了一截——生成城市用了五个工具，猜字主要靠听键盘声，读唇语九十个字只猜中四十个。&lt;strong&gt;AI 圈最厉害的技术，可能真是剪辑。&lt;/strong&gt; 🎬&lt;/p&gt;
 &lt;p&gt;这条主线的起点，是抖音博主「数字阿沐」的一条视频《全网吹的 GPT-6.3 真就封神了？》（&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fv.douyin.com%2FT_VsEO4jdyc%2F" target="_blank" title="https://v.douyin.com/T_VsEO4jdyc/" ref="nofollow noopener noreferrer"&gt;抖音视频&lt;/a&gt;，对应 &lt;code&gt;https://www.douyin.com/video/7720113089635427721&lt;/code&gt;）。视频把这几条演示挨个扒了一遍，还留了三个提问；我顺着它的线索去找原始出处，补上核查机构的原文和数据，把能核实的部分逐条对了一遍。&lt;/p&gt;
 &lt;h2 data-id="heading-0"&gt;目录&lt;/h2&gt;
 &lt;ol&gt;
@@ -1536,26 +1643,26 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;p&gt;完蛋了，这种看似很专业的营销词 MiniMax 也用过！&lt;/p&gt;
 &lt;p&gt;这部分放了两张图，一张是基准图，一张是消耗图。&lt;/p&gt;
 &lt;p&gt;基准情况如下：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3f9f62000ada40f58a9deb236ce4f3c7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=i6WC2mBADBw%2BEUQzu31ilULkKJc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3f9f62000ada40f58a9deb236ce4f3c7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=WkBfDATG%2FNyNxe4SBzSB5T4zjQ4%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;从表格数据来看，相比上一个 checkpoint 提升还是挺大的。两个月工夫，同一个模型，提升的数值这么多，还是挺牛逼的！&lt;/p&gt;
 &lt;p&gt;对比来看，SWE-sweep 这个指标比较领先（其他人好像不倦这个指标）。除此之外，TB4.1 不如 K3.1，TBS 不如 GPT-6.2 Sol，大部分指标不如 Opus5.5。&lt;/p&gt;
 &lt;p&gt;从对标选择上来看，主要是选择了国内旗舰、国外次旗舰这个级别。虽然把 Opus5.5 也拉进来了，但是差距还是挺大的。&lt;/p&gt;
 &lt;p&gt;基准数据整体还是不错，虽然没有太多领先的地方，但是也没掉队太多。&lt;/p&gt;
 &lt;p&gt;另外一张是时间消耗表格：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/db19c0dfa3994d36a075cd6bbf5683af~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=ub5SHegZVo39zdaBSTGvSn%2Bcz3s%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/db19c0dfa3994d36a075cd6bbf5683af~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=WyuD7tsPGe1HEtbA3xSEaak6WA4%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;DS 的 tokens 速度很快，但是任务时间很长，用过的人肯定有切身的感受了。&lt;/p&gt;
 &lt;p&gt;官方自然也很清楚，所以这次专门强调了“任务时间”。从图中可以看到时间更短，解决率更高。这也是好消息吧！至少对于只用 DS 的用户来说，绝对是一个好消息。&lt;/p&gt;
 &lt;p&gt;第二个章节：代理操作电脑，执行复杂任务。&lt;/p&gt;
 &lt;p&gt;V4.1-Flash-1214 在 Agent 能力全面提升的基础上，着重强化了&lt;strong&gt;模型自主使用电脑执行长程复杂任务的 CUA（Computer Use Agent）能力&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;这部分展示了几个场景，比如自动完成&lt;strong&gt;京东购物、简历投递、修改 PPT、根据图片建模&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c2ec74f9fb9b456c96197459b36cdff5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=3xWOAQmE6hGwbb%2BBnlLz6al2Clg%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/c2ec74f9fb9b456c96197459b36cdff5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=8gAFhH6N5%2B43Od1nwtZ4QLLQN2c%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;首先这确实是一个好消息，DS 终于开始关注这一块了，大肥鱼正在努力追赶。其次，这是“别家”一两年前就有的功能，所以不算新鲜事儿，也没法秀实力。&lt;/p&gt;
 &lt;p&gt;第三个章节：许愿式编程持续强化。&lt;/p&gt;
 &lt;p&gt;DeepSeek-V4.1-Flash-1214 模型在 3D 建模等从零开始构建完整项目方面的能力也得到了进阶提升，能够通过较少的指令提示和素材参照对一些复杂的视频动态场景进行建模还原。&lt;/p&gt;
 &lt;p&gt;这是利用 three.js 和自定义 GLSL shader 制作的金属鹈鹕骑钻石自行车 3D 模型&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2f542e92fa3f40479ca15357720730a9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=T6NCE8IotjDrdxVzfQ8n2wnqU6A%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2f542e92fa3f40479ca15357720730a9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=%2BBxFF0Ka2c59041xRbDUy08qeGc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这是建模复刻机械手解魔方的视频片段。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b5c0147782e1447e984eb8ee84ff6c58~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=f%2BHzSd1mGRJzz5M4kBx3nsGvoJc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b5c0147782e1447e984eb8ee84ff6c58~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=xxRj3whO8mpi5ErbZzG89Zn6TCY%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这个看着不错！&lt;/p&gt;
 &lt;p&gt;这也是好消息，但依旧是老生常谈了。&lt;/p&gt;
 &lt;p&gt;我都“许愿”好久了。&lt;/p&gt;
@@ -1570,27 +1677,27 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;p&gt;例子有点多，我抓重点来讲，当然，好的坏的都会讲。我先用截图来讲解，最后让大肥鱼也录制一个视频给大家看看。&lt;/p&gt;
 &lt;p&gt;好了，开始讲例子了。&lt;/p&gt;
 &lt;h3 data-id="heading-2"&gt;第一个例子：赛博上河图。&lt;/h3&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ebe54fef61e74c38a30e95f970f77dfc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=tGBFrNWTi%2BJYGYGaRg0Ea3GSPH8%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/ebe54fef61e74c38a30e95f970f77dfc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=SuxHhTXRrKX8Fxj8twFycoac%2BnI%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;赛博风格和画面细节好评！&lt;/p&gt;
 &lt;p&gt;这是上一个版本的效果：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a059a70cef0f4fa288a702a2b23e775a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=vwDEql4%2Bgo1UZ9nNcu%2FlNVyuxnY%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a059a70cef0f4fa288a702a2b23e775a~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=sfWKR4C97nkNkWS5IUaC9LsvGaQ%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;新版本的建筑、人物、船只，明显要精致和细腻多了，人行区域和河道也区分开了。&lt;/p&gt;
 &lt;p&gt;所以，进步是可以感知的。我这个边缘例子，它们好像都已经做得像模像样了，你们还记得半年前它们是什么样子的么？&lt;/p&gt;
 &lt;p&gt;但是，整体还是压得比较平，晒博风格比较主流，并没有其他特色。不像 GPT-6.3 立体感很强，个人风格很明显。&lt;/p&gt;
 &lt;h3 data-id="heading-3"&gt;第二个例子：天文机械表&lt;/h3&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e5852c18cf8e4d67bf0133867081c865~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=D6vcCaiAZTwfmO2tq18T95lTq2M%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e5852c18cf8e4d67bf0133867081c865~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=vC%2B884KXfsHhqP%2BGT7L0HfBjOu4%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;整体还不错的啊！没有逻辑问题，画出来的表盘和表带也没有明显问题。&lt;/p&gt;
 &lt;p&gt;再来看一下上一版本的效果：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e81b29e374f84acc90e47fb9f0720ab7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=bnKTAxI4KO7fuSJazLqblA%2BhEtY%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e81b29e374f84acc90e47fb9f0720ab7~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=U4d6ygDPIVUz4kikR9SEovl4tSc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;再一次验证了，提升还是很大的。&lt;/p&gt;
 &lt;p&gt;当然，这个例子也不能突出它比别人强，因为其他选手也基本上早就把这个题做到很高分了。&lt;/p&gt;
 &lt;p&gt;这个题目，针对高阶选手，已经不用测了。&lt;/p&gt;
 &lt;h3 data-id="heading-4"&gt;第三个例子：甲维斯的车库&lt;/h3&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3c8c41c4d1b649cfa7de2830deb52a2d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=lm%2BKYFiC3%2FhLFZ8QWsaVdzmHLp4%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/3c8c41c4d1b649cfa7de2830deb52a2d~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=RyEBbgVm%2Fr8ZYCJSLYM9Iogr%2BB8%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这个题目，目前大家都做的还不是很好，还能用一段时间。&lt;/p&gt;
 &lt;p&gt;DS 在这部分的表现，还是有点“难看”，这个图片跟上一个版本大差不差，比较抽象。&lt;/p&gt;
 &lt;p&gt;然后再具体看一下其他载具的建模和对比效果：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9ab42d8b27e4443eaa7b9075268218dc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=TECCjOy5soDsEH5yA4N9c7TpM2o%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9ab42d8b27e4443eaa7b9075268218dc~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=CSLdEwDJ6JwBFVPeLI%2BdO%2FFGdbs%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;左边是新版本，右边是老版本。&lt;/p&gt;
 &lt;p&gt;整体看，渲染效果好像要好一些，颜色看起来比之前的版本要好。但是这个版本有一个明显的光照跳动的问题，还有很多细节也是没眼看的。比如保时捷的“车轮”。目前属于，能大概看出轮廓，但是不要跟我讲细节的阶段。这样的成果也就只能作为测试素材，现实中没人会用这样的建模的。&lt;/p&gt;
 &lt;p&gt;上面三个例子，我主要是让它和它自己比，证明它有进步。能跑赢自己，也是一种胜利✌️！&lt;/p&gt;
@@ -1601,31 +1708,31 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;p&gt;我就放两个比较有代表性的！&lt;/p&gt;
 &lt;h3 data-id="heading-5"&gt;第四个例子：湖边木屋。&lt;/h3&gt;
 &lt;p&gt;昨天我们刚好用 GPT-6.3 Astra 测试了这个例子，惊为天人！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5cfa7a6d030a4058a249df5e71c9fb8c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=L2%2BbgyaipT1t%2FzowWRtBVVaudvo%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5cfa7a6d030a4058a249df5e71c9fb8c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=%2BB%2Fmps1YJSavWAs%2FcjBExbShN7M%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;但是这个东西没有横向比较，很多人还是无法感知到，这个效果有多离谱。&lt;/p&gt;
 &lt;p&gt;下面来看题目和结果，以及对比吧。&lt;/p&gt;
 &lt;p&gt;首先，我们测试的提示词都是一样的：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4876438ca1be4c3c955785ff5b58be87~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=9okhyf4a86PfS5C9Jh1nOBqFNDI%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/4876438ca1be4c3c955785ff5b58be87~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=4orlsMvD9xXwZWf5TgMMutZYSJM%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;让 DS 去抓取页面、抓取视频，然后参考右边的视频，来建模和渲染，然后替换右边的视频。也就是让它参考一个真实的场景，去复现这个场景。&lt;/p&gt;
 &lt;p&gt;下面是 DS1214 的对比效果：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cf85b130e1c94f4da11e7f1d80fb623f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=rlVnitNkfFsbBO7molw5PJG9Qrs%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/cf85b130e1c94f4da11e7f1d80fb623f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=QygtKpUyNr0c81Lakyw3ksPMlgs%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;下面是 GPT-6.3 Astra 的对比效果：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e6722f2f62e34168aafeac7469db3435~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=%2BmzLL%2BRZb3g8mGQsLl4FItqX9Pc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e6722f2f62e34168aafeac7469db3435~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=e%2BPp%2BG%2BYsuLuBl7%2ByswIi2GiXT8%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这个应该高下立判吧。&lt;/p&gt;
 &lt;p&gt;DS 整个场景，镜头，东西的摆放，都和原版相差甚远，属于一眼假。&lt;/p&gt;
 &lt;p&gt;另外我还做了一个测试，就是让它们同步镜头角度。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2839890646ff4d88b67bfa19f9c349b4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=k64HRTaGWIGaaqJnaGrdDtRBrAc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/2839890646ff4d88b67bfa19f9c349b4~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=Htd3xvPeMxfPzqbFwhQ5RMQlEB8%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;GPT 可以做到非常高的一致性，DS 基本不行！所以在这一类任务上，完全就是“吊打”般的存在。&lt;/p&gt;
 &lt;p&gt;当然，DS 也是能完成一连串的操作的，最后输出了视频。&lt;strong&gt;只是，存在玩具和工具的差别。&lt;/strong&gt;&lt;/p&gt;
 &lt;h2 data-id="heading-6"&gt;第五个例子：Xbox 手柄建模和控制。&lt;/h2&gt;
 &lt;p&gt;这个例子，其实是之前手柄测试的升级版。之前我们只要求 SVG 绘制手柄，然后实现手柄接入和同步显示逻辑。这次把 SVG 升级到了 3D 建模。难度又上了一个级别！&lt;/p&gt;
 &lt;p&gt;先给大家一个参考图：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/dfb9a9ce367549309256fe1e3bce65be~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=HwbJgCsd%2BQ1tXkH%2Fc%2F5GM9ZpJpE%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/dfb9a9ce367549309256fe1e3bce65be~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=L0nH7T0kp42OQasOrMlMsntQCiA%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;然后来看结果。&lt;/p&gt;
 &lt;p&gt;DS1214 的结果如下：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0d5f7498eedd48859515a4599485f29c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=gpr8foB3GREWmNQqKtxtIRrbX0Q%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/0d5f7498eedd48859515a4599485f29c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=1bRZiPT%2BHFT9LKMxUtJxwAFrxqk%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;GPT-6.3 Astra 的结果如下：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7dc5ade46aaa41e7a0c0ece928120bd2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=d1my3%2FiVL4rY8Jlz5Sb796nJeUw%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7dc5ade46aaa41e7a0c0ece928120bd2~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=%2B%2B4uLO6lBe7O3lgZOQ%2BrGA27rjs%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这个不用我说了吧，也是高下立判。&lt;/p&gt;
 &lt;p&gt;这个对比其实非常好，因为一样的提示词，几乎一样的网页背景。但是从设计上来说，GPT 确实要简洁舒服很多，左右摇杆角度显示区域的设计太赞了。&lt;/p&gt;
 &lt;p&gt;这个版本在布局、间距、样式方面改得太好了！立马从弱势项目变成了优势项目。&lt;/p&gt;
@@ -1635,15 +1742,15 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;p&gt;我已经明确提示了要注意幽灵插槽的问题。它之所以没反应，并不是不懂 API，它想当然地把第一个槽位里的键盘当成了手柄。这就是编程能力的问题，老到一点就知道要根据手柄真实的输入来判断是否接入，而不是直接锁死位置。&lt;/p&gt;
 &lt;p&gt;GPT 这个网页，基本上一轮就可以发布了。建模不是 100% 准确，但是作为展示的话其实也能用了。DS 这个的话有点太货不对板了，关键是功能性缺失。另外一个关键是，你即便用鞭子抽它，也很难提升多少了。&lt;/p&gt;
 &lt;p&gt;除了上面的测试外，最后我也让 DS 帮我根据我的测试结果做了一个视频，视频如下：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fbccdd5e35724c988be2c7ed2675e2cd~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=y5iwrK9SIy6FaFVvKbnoQBRILBQ%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fbccdd5e35724c988be2c7ed2675e2cd~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=k2XHdsQ%2FF93P0YTg82u1K1bjodM%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;视频部分吧，其实这个形式是 OK 的，作为例子展示够用了。&lt;/p&gt;
 &lt;p&gt;但是遇到了一个事情，我又要批评它了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7fa721a0bd744c3985cd5fa4f062aab6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=397iunwmeDz8TIhkdG%2FZ3mbcjo8%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7fa721a0bd744c3985cd5fa4f062aab6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=mOmf1tlE3L8%2BL38t4mPNU4N4XCA%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;它搞混了上下文，把等待时间换成了有效时间。导致视频中的时间数据全部出现错误。非常直白的提示词之后，依旧没有改对。&lt;strong&gt;直到我骂它“脑子有包”，把上下文全部复制给它，它才改对&lt;/strong&gt;。我这暴脾气……所以开头也没给它好脸色。&lt;/p&gt;
 &lt;p&gt;因为这个事情，浪费一个多小时！！！&lt;/p&gt;
 &lt;p&gt;上下文并不长，而且它自己白字黑字写了，哪一列是什么。它居然搞到后面会搞混，我也是无比惊讶。等待时间是指它在等我授权或者提问的时间，消耗时间是指排除等待时间之后，真实的工作时间。这个东西搞反了的话，所有数据都错了，而且错得离谱。&lt;/p&gt;
 &lt;p&gt;另外使用 DSH 的时候也发现一个小问题：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d3850de5ec654dbf877ec0042974059f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798517942&amp;amp;x-signature=ipuFTY1zq3IHSvy%2FVi8YosTKSKg%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d3850de5ec654dbf877ec0042974059f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg55Sy57u05pav:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799116692&amp;amp;x-signature=lNh8suVObSrXY6eSVx%2Bf4ttdWVc%3D" alt="" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;它中途给出的素材链接，跑到最后，常常就无法打开了。这一点也是有问题的。既然贴出来了，就要能点开。要删掉的话就不要贴出来。&lt;/p&gt;
 &lt;p&gt;好了，测试大概就是这个样子。下面看看消耗的情况。&lt;/p&gt;
 &lt;p&gt;我还是很关注这部分的！对于浪费时间浪费 tokens 的模型，我是没有好脸色的~~。&lt;/p&gt;
@@ -4043,32 +4150,4 @@ nvidia-smi --query-gpu=timestamp,memory.used,utilization.gpu \
 &lt;p&gt;ComfyUI：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fhuggingface.co%2FComfy-Org%2FSenseNova-U1" target="_blank" title="https://huggingface.co/Comfy-Org/SenseNova-U1" ref="nofollow noopener noreferrer"&gt;huggingface.co/Comfy-Org/S…&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;ModelScope：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.modelscope.cn%2Fcollections%2FSenseNova%2FSenseNova-U16" target="_blank" title="https://www.modelscope.cn/collections/SenseNova/SenseNova-U16" ref="nofollow noopener noreferrer"&gt;www.modelscope.cn/collections…&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;SenseNova Studio：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Funify.light-ai.top%2Fhome%3Fmodel%3Du16-lite" target="_blank" title="https://unify.light-ai.top/home?model=u16-lite" ref="nofollow noopener noreferrer"&gt;unify.light-ai.top/home?model=…&lt;/a&gt;&lt;/p&gt;
-&lt;/blockquote&gt;</description><link>https://juejin.cn/post/7714541774019067930</link><guid isPermaLink="false">https://juejin.cn/post/7714541774019067930</guid><pubDate>Wed, 02 Dec 2026 10:37:23 GMT</pubDate><dc:creator>一只牛博</dc:creator><category>人工智能</category></item><item><title>为什么国产大模型进步放缓了？</title><description>&lt;h2 data-id="heading-0"&gt;前言&lt;/h2&gt;
-&lt;p&gt;11月16日，阿里发布了千问家族新一代旗舰模型 Qwen4-Max：2.4 万亿参数。官方声明称，其在“编程、办公及长程任务”上的综合性能显著提升。不过，经过一段时间网友上手实测后，不少人发现 Qwen4-Max 在科研推理、长链推理等任务上仍容易出现“一步错、步步错”的问题，自检能力和严谨性仍有不足。作为一次大版本号更新，许多网友实测后认为，Qwen4-Max 与 Qwen3.8-Max-Preview 的性能并没有明显差异。&lt;/p&gt;
-&lt;p&gt;关于Qwen4-Max性能问题讨论的帖子下面，一条网友的锐评被大量转发，几乎代表了社区的声音：“国产大模型是不是遇到什么瓶颈了？Kimi K3.1我觉得表现也没有比前作好，DeepSeek V4.1 Pro也遥遥无期，Qwen4-Max这次体验更是中规中矩。” 该评论一针见血的点评了用户对于国产大模型最近的使用反馈，虽然官方极力宣传“智能效率双起飞”，但是用户实际体验仍是不及预期。那么问题来了，为什么近期国产模型的进化速度明显放缓，这背后到底隐藏着哪些原因？本期文章笔者就以Qwen4-Max模型为例，深度剖析国产模型进步放缓的深层原因，仅代表个人观点，欢迎大家评论区讨论~&lt;/p&gt;
-&lt;h2 data-id="heading-1"&gt;一、Qwen4-Max成绩单解读：没有那么优秀的成绩单&lt;/h2&gt;
-&lt;p&gt;虽然官方晒出的案例中，Qwen4-Max 完成了在 Blender 里自主操作完成城堡、人物建模，又通过一句话需求制作了精美的小游戏，甚至自主完成了一种新型冷却液分子的设计、合成与实物验证。客观来讲效果确实惊艳。但仔细研读 Qwen4-Max 的评测，大家会发现另有玄机。&lt;/p&gt;
-&lt;p&gt;从 16 项官方基准测试的成绩单来看，最强的几个模型同台竞技，包括 Qwen4-Max、Qwen3.8-Max、Claude Opus 5.5、GPT 6.1-Sol、GPT-Astra、Kimi K3.1。Qwen4-Max 拿了 4 个第一，分别集中在智能体写代码、长程任务、法律、生物信息这类日常办公科研场景。但在评测专家尤其是程序员、开发者关注的日常编程类任务上（这也是大模型最具创造力的任务），Qwen4-Max 的效果比较一般：终端编程 48.5 分，落后 Kimi K3.1 的 61.7 分；黑盒复核软件 31.5 分，差不多只有 Opus 5.5 的一半。如果单独把 Qwen4-Max 和 Opus5.5 一项一项比较，16 项中只有 6 项胜出，10 项告负，表现也只能用“中规中矩”来形容。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/378d79d28136460ba972c491c8b0941e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798936022&amp;amp;x-signature=d0zifRG8%2FqataUOOXoIfLoR2ecA%3D" alt="0.png" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;h2 data-id="heading-2"&gt;二、以Qwen4-Max模型为代表看国产模型的发展方向&lt;/h2&gt;
-&lt;p&gt;Qwen4-Max发布后，就有网友提出：将 Qwen4-Max 与今年9月发布的 Qwen3.8-Next-Flash 论文中的架构对比后发现，两者几乎一模一样。所谓官方宣传的“全新架构”，本质上是 Qwen3.8-Next 那套混合架构的同架构参数规模放大版。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/6eafcbf640094d7f85a7e0d88447afb0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798936022&amp;amp;x-signature=r6NFOyu0CtOzzpF8QmZ0jN6jNk0%3D" alt="1.png" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;回看这张架构图（该架构图的详细分析参考了博主&amp;nbsp;&lt;strong&gt;Lau博士的云组会&lt;/strong&gt;&amp;nbsp;的讲解，这里尽量讲得通俗易懂一点）。从下往上看：语言转化为 token 后，先查 N-Gram 词表，然后进入一个四层的小组架构。小组架构其中三层是GDN，一层是QSA。该小组架构不断堆叠，构成了完整的 Qwen4-Max 架构。&lt;/p&gt;
-&lt;p&gt;下面着重来看一下GDN架构和QSA架构如何理解。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;GDN 架构&lt;/strong&gt;可以理解为一种“记笔记”的操作架构。传统注意力架构是把读过的每一页都摊在桌上随时翻，页数一多，桌子就放不下了。GDN 架构则是读一页丢一页，但会通过遗忘门和书写门，分别决定保留多少读过的页的内容、写入多少新读到的内容，从而节省查阅的时间和空间。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7e0f6163daa24e628b2b59f578a390c8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798936022&amp;amp;x-signature=OO3x%2ByryVKpCvO%2F3OVM5Ft26NUM%3D" alt="2.png" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;QSA 架构&lt;/strong&gt;则是一个“查目录”的架构：通过一个轻量索引器先对整个上下文进行压缩打分，挑出最相关的部分，注意力只在这些相关部分上细算。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9ebd8ecb69234a229ca008ea4c01e17c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798936022&amp;amp;x-signature=F%2Buf%2B3HQPy9o5d6GEhDu5XPiANc%3D" alt="3.png" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;以上架构先在 Qwen3.8-Next 这个 125B 小模型架构上验证，然后迁移到了 Qwen4-Max 2.4T 更大的架构上。&lt;/p&gt;
-&lt;p&gt;最终，Qwen4-Max 技术论文的总结非常有意思：使用上述这套&amp;nbsp;&lt;strong&gt;GDN+QSA&lt;/strong&gt;&amp;nbsp;架构，用了约 1/3 激活参数、1/3 训练 token 和 1/9 算力，追平了上一代 397B 的旗舰。注意，只是追平。虽然千问官方一直强调 Qwen4-Max 模型能力有多强，但 Qwen4-Max 的工作底座从一开始设计，要解决的就是“怎么更便宜”的问题，而不是“怎么更聪明”的问题。这与大家的预期一开始就存在偏差。&lt;/p&gt;
-&lt;h2 data-id="heading-3"&gt;三、为什么国产新模型的能力进步没那么快了？&lt;/h2&gt;
-&lt;p&gt;通过上述对 Qwen4-Max 的分析可以发现，Qwen4-Max 在设计上已经不再一味追求卓越，而是转向降本增效。这并不只是 Qwen 一家的问题，国产大模型（可能 DeepSeek 稍好一点）都遇到了类似困境。主要有以下原因：&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第一，数据见底。&lt;/strong&gt; &amp;nbsp;中文互联网的高质量语料本来就薄，近几年垃圾数据还井喷式增长。搞过大模型训练的人都明白，现在国产数据甚至全世界语料都快被扫完了。相比于全球通用的英文语料，中文语料底子更薄，问题暴露得更明显。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第二，算力不足。&lt;/strong&gt; &amp;nbsp;前沿模型的进步都不是一蹴而就的，需要不断试错，十个方向一起发展，最后可能只有一个方向能成。但现在我国面临的环境，一方面是美国算力禁运依旧，另一方面人工智能大模型投入非常烧钱。如今已经到了需要交出成绩单、准备盈利的阶段，自然要挑一个确定性最高的方向：降成本、提效率、稳训练。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第三，蒸馏关门。&lt;/strong&gt; &amp;nbsp;不得不说，过去几年国产模型的快速进步，有一部分建立在“别人的输出”之上，参考借鉴了先进大模型的数据经验。但当前 Anthropic 等公司对我国用户大规模封锁，数据越来越难拿；而且国产模型水平不断增强，已经逼近最强模型水平，单靠蒸馏手段也很难继续提升。&lt;/p&gt;
-&lt;h2 data-id="heading-4"&gt;四、国产模型仍在不断进步&lt;/h2&gt;
-&lt;p&gt;不过大家不用担心。虽然有种种限制，虽然进步速度变慢，但国产大模型仍然在不断进步。第三方评测机构 Artificial Analysis 的智力指数显示：Qwen4-Max 得分 43，比自家上一代的 33 涨了一大截，进步是实打实的；但排在前面的 Claude、Gemini、GPT 都在 54 以上。国产这一排挤在 33~46 之间，谁也没有甩开谁。总的来说，仍然需要努力！&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/fdc1678a010649f7acc2b8c8f99e199e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5aSn5qih5Z6L55yf5aW9546p:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798936022&amp;amp;x-signature=VOT3IFzUPI%2FhgtN7nr%2FC5wZ6NxM%3D" alt="4.png" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;Qwen4-Max 发布的第二天，OpenAI 发布了 GPT-6.2，主打的也是性价比——旗舰款比上一代便宜两成，发布当天海外重度用户骂声一片，有标题直接写“基本没法用”。同一天，太平洋两岸，一个被说“中规中矩”，一个被骂“不如上一代”。这说明降本增效并不是国产模型的特色，而是全行业的风向。只是对于目前国产模型的处境来说，我们还是需要大踏步前进！&lt;/p&gt;
-&lt;h2 data-id="heading-5"&gt;五、写在最后&lt;/h2&gt;
-&lt;p&gt;数据见底、蒸馏关门、算力受限，三条路同时变窄，可以预见，国产模型的进步速度仍会变慢。但我一直相信孙中山先生的一句话：革命尚未成功，同志仍须努力。成本要打下来，能力仍然需要提升；DeepSeek 等公司仍然在不断提出新技术、新方案。现阶段我们要做的，可能也是暂时调整预期——新一代模型的价值，越来越体现在“同样的钱办更多的事”上。但谁又能说，我们不会迎来下一阶段的跃迁呢？&lt;/p&gt;</description><link>https://juejin.cn/post/7713004894899470390</link><guid isPermaLink="false">https://juejin.cn/post/7713004894899470390</guid><pubDate>Sun, 29 Nov 2026 03:22:20 GMT</pubDate><dc:creator>大模型真好玩</dc:creator><category>人工智能</category><category>DeepSeek</category><category>Agent</category></item></channel></rss>
+&lt;/blockquote&gt;</description><link>https://juejin.cn/post/7714541774019067930</link><guid isPermaLink="false">https://juejin.cn/post/7714541774019067930</guid><pubDate>Wed, 02 Dec 2026 10:37:23 GMT</pubDate><dc:creator>一只牛博</dc:creator><category>人工智能</category></item></channel></rss>

@@ -1,293 +1,175 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jisilu-explore.xml" rel="self" type="application/rss+xml" /><description>集思录，一个以数据为本的投资社区 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jisilu.cn/static/css/jisilu/img/logo_jisilu.png</url><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link></image><lastBuildDate>Wed, 30 Dec 2026 10:27:28 GMT</lastBuildDate><ttl>60</ttl><item><title>2026年可转债复盘</title><description>这轮转债是怎么跌的？&lt;br&gt;
-为什么低价债跌的更多？&lt;br&gt;
-怎么蔓延的？&lt;br&gt;
-特别是问题债，低价债&lt;br&gt;
-这类转债的特征&lt;br&gt;
-会跌倒什么程度&lt;br&gt;
-如何判断企稳止跌回升迹象？&lt;br&gt;
-&lt;br&gt;
-四个方面：&lt;br&gt;
-1.转债自身估值过高压缩&lt;br&gt;
-转债中位数在今年2.25 最高到了144，溢价中位数34%&lt;br&gt;
-2.牛转熊市正股下跌&lt;br&gt;
-正股下跌带来转股价值下降&lt;br&gt;
-3.信用风险&lt;br&gt;
-催化剂：从11.15号乔银公告不能兑付开始&lt;br&gt;
-蔓延到存量大，高负债，现金流差，行业差，占比高的转债&lt;br&gt;
-光伏，猪肉等&lt;br&gt;
-从11.11中位数130到11.26 119，这轮快速下跌，转债跌幅远大于正股&lt;br&gt;
-主要是由于信用风险引发的崩盘&lt;br&gt;
-4.机构风控赎回负反馈&lt;br&gt;
-机构风险收紧卖出 固收加产品赎回-&amp;gt;下跌-&amp;gt;基民赎回-&amp;gt;机构卖出应对&lt;br&gt;
--&amp;gt;流动性紧张-&amp;gt;负反馈螺旋下跌&lt;br&gt;
-博时，海富通2大可转债ETF基金占比11%，其规模每日下降，应对每日赎回，基金就要卖出&lt;br&gt;
-规模大转债占比高，集中卖出导致跌幅更大&lt;br&gt;
-流动性差，为了卖掉只能更低的价格出售，导致跌幅更大&lt;br&gt;
-&lt;br&gt;
-风险是怎么蔓延的？&lt;br&gt;
-1. 个别临期、弱资质转债出现兑付担忧；&lt;br&gt;
-2. 同行业、同评级、同到期年份的转债被连带排查；&lt;br&gt;
-3. 评级下调、问询函、监管函、诉讼、账户冻结等负面信息出现；&lt;br&gt;
-4. 低价债、破底债、高 YTM 债被集中抛售；&lt;br&gt;
-5. 机构风控出库，固收   和低价策略产品遭遇赎回；&lt;br&gt;
-6. 情绪扩散到部分百元附近、机构持仓较多的转债；&lt;br&gt;
-7. 市场从 “看转股价值” 切换到 “看信用和现金流”。&lt;br&gt;
-&lt;br&gt;
-问题债，低价债为什么跌的更多？&lt;br&gt;
-核心原因是：普通转债的 “债底” 建立在 “发行人能还本付息” 的假设上；问题债、低价债的债底会被重新计算，所以一旦信用预期恶化，下跌空间会明显放大。&lt;br&gt;
-1.低价本身可能是风险结果，不是安全垫&lt;br&gt;
-通转债的价格可以粗略理解为：&lt;br&gt;
-&lt;blockquote&gt;转债价格 ≈ 转股价值   期权价值   债底价值&lt;br&gt;
-其中债底价值又取决于：&lt;br&gt;
-未来利息和到期本金的现值，以及发行人违约概率、回收率和信用利差&lt;br&gt;
-如果市场认为发行人可能还不上钱，就不能再按 “到期赎回价   利息” 折现，而要按违约概率和预期回收率定价。&lt;br&gt;
-例如，到期兑付价是 130 元，但市场认为违约概率较高、最终只能收回 60%—80%，那么合理价格可能明显低于面值，甚至低于纯债价值。&lt;br&gt;
-所以，&lt;strong&gt;价格越低，往往说明市场已经在定价信用风险，而不是 “便宜”。&lt;/strong&gt;&lt;br&gt;
-2. 正股弱，使转股期权失去支撑&lt;br&gt;
-问题债通常有几个共同特点：&lt;br&gt;
-- 正股长期下跌；&lt;br&gt;
-- 转股溢价率很高；&lt;br&gt;
-- 转股价值远低于面值；&lt;br&gt;
-- 转股无望；&lt;br&gt;
-- 公司难以通过强赎或下修实现转股退出。&lt;br&gt;
-这意味着转债原本的 “股性保护” 失效。它只能依赖债券属性，而债券属性又受到偿债能力质疑。&lt;br&gt;
-于是形成双重打击：&lt;br&gt;
-正股下跌 → 转股价值下降&lt;br&gt;
-信用恶化 → 债底价值下降&lt;br&gt;
-普通转债可能只跌期权价值，问题债则是股性和债性同时被削弱。&lt;br&gt;
-3. 高 YTM 是风险补偿，不是收益保证&lt;br&gt;
-低价债经常显示很高的到期收益率，例如 20%、50%，甚至更高。但这通常意味着市场认为：&lt;br&gt;
-- 到期兑付存在不确定性；&lt;br&gt;
-- 利息可能无法按时支付；&lt;br&gt;
-- 本金可能打折回收；&lt;br&gt;
-- 流动性差，未来卖出困难。&lt;br&gt;
-如果公司正常兑付，高 YTM 确实可能是机会；但如果发生违约、展期或重整，高 YTM 只是对潜在损失的补偿，不能保证最终拿到。&lt;br&gt;
-4. 机构风控会集中卖出&lt;br&gt;
-问题债更容易被机构纳入风控黑名单，触发：&lt;br&gt;
-- 评级下调；&lt;br&gt;
-- 信用库剔除；&lt;br&gt;
-- 持仓限额下调；&lt;br&gt;
-- 基金经理被动减仓；&lt;br&gt;
-- 固收   产品赎回后的强制卖出。&lt;br&gt;
-这类卖出不一定取决于当前价格是否便宜，而是取决于 “是否还能继续持有”。因此可能出现： &lt;br&gt;
-信用事件 → 机构出库 → 集中抛售 → 价格下跌 → 产品净值回撤 → 赎回增加 → 继续抛售&lt;br&gt;
-这就是典型的负反馈。&lt;br&gt;
-5. 流动性差，下跌时容易出现折价&lt;br&gt;
-很多弱资质转债规模小、成交不活跃，买卖价差较大。一旦有人集中卖出，买方会要求更高的流动性补偿，价格可能快速下探。&lt;br&gt;
-而高评级、大盘、流动性好的转债，即使市场情绪差，也通常有更多资金承接，跌幅相对有限。&lt;br&gt;
-6. 到期越近，定价越直接&lt;br&gt;
-临近到期的转债，市场会直接比较：&lt;br&gt;
-- 到期赎回价；&lt;br&gt;
-- 剩余利息；&lt;br&gt;
-- 公司账面货币资金；&lt;br&gt;
-- 短期债务压力；&lt;br&gt;
-- 授信和融资能力；&lt;br&gt;
-- 逾期、诉讼、冻结等负面信息。&lt;br&gt;
-如果公司无法证明兑付资金来源，投资者会迅速从 “看转股预期” 切换到 “看能不能还钱”。这时候价格可能在短时间内大幅下跌。&lt;/blockquote&gt;一句话总结&lt;br&gt;
-问题债、低价债跌得更多，是因为它们同时失去了两个支撑： &lt;br&gt;
-&lt;blockquote&gt;正股下跌使转股期权贬值，信用恶化又使传统债底失效。&lt;br&gt;
-再叠加机构风控卖出、赎回负反馈和低流动性，就会形成比普通转债更大的跌幅。低价本身不能证明安全，关键要看货币资金、到期债务、经营现金流、授信、诉讼冻结和最终兑付方案。&lt;/blockquote&gt;问题债、低价债的典型特征&lt;br&gt;
-1. 正股和基本面弱&lt;br&gt;
-- 连续亏损、扣非利润为负；&lt;br&gt;
-- 营收下滑，甚至触及退市风险指标；&lt;br&gt;
-- 正股长期低位，转股价值很低；&lt;br&gt;
-- 行业产能过剩、需求下行；&lt;br&gt;
-- 现金流持续为负，依赖借款、变卖资产或政府补助。&lt;br&gt;
-2. 偿债压力大&lt;br&gt;
-- 货币资金远低于短期借款、一年内到期债务和转债余额；&lt;br&gt;
-- 有息负债高，资产负债率高；&lt;br&gt;
-- 银行授信下降、抽贷、断贷；&lt;br&gt;
-- 逾期贷款、票据违约、债券违约；&lt;br&gt;
-- 诉讼、仲裁、账户冻结、资产查封；&lt;br&gt;
-- 控股股东资金占用、违规担保、股权质押比例高。&lt;br&gt;
-3. 转债本身有明显风险点&lt;br&gt;
-- 临近到期，且转股无望；&lt;br&gt;
-- 转债余额相对市值、货币资金过大；&lt;br&gt;
-- 评级被下调，或评级本身较低；&lt;br&gt;
-- 到期赎回价较高，但发行人没有明确资金安排；&lt;br&gt;
-- 回售、下修等条款难以落地；&lt;br&gt;
-- 公司反复发布兑付风险、问询函、监管函；&lt;br&gt;
-- 转债流动性差，买卖价差大，容易被砸盘。&lt;br&gt;
-4. 价格和收益率异常&lt;br&gt;
-- 跌破面值、跌破纯债价值；&lt;br&gt;
-- 纯债溢价率为负；&lt;br&gt;
-- 到期收益率很高，甚至出现两位数 YTM；&lt;br&gt;
-- 但高 YTM 可能不是 “便宜”，而是市场在定价违约概率、折价回收和流动性风险。&lt;br&gt;
-&lt;br&gt;
-容易被误判的情况&lt;br&gt;
-有些低价债只是：&lt;br&gt;
-- 正股短期超跌；&lt;br&gt;
-- 行业景气下行；&lt;br&gt;
-- 转债估值被压缩；&lt;br&gt;
-- 机构被动减仓；&lt;br&gt;
-- 流动性不足。&lt;br&gt;
-它们的货币资金、授信、经营现金流和到期安排仍然健康，这类与真正的 “问题债” 不同&lt;br&gt;
-主要关注无偿付风险，经营正常，财务健康，因短期流动性问题导致的错杀&lt;br&gt;
-&lt;br&gt;
-如何判断企稳和止跌回升&lt;br&gt;
-1.信用风险不再扩散&lt;br&gt;
-- 不再出现新的兑付担忧、评级下调、问询函或违约事件；&lt;br&gt;
-- 已有风险券的兑付、展期、重组方案落地；&lt;br&gt;
-- 机构排查和赎回压力减弱；&lt;br&gt;
-- 破面、破底、高 YTM 转债数量停止增加，甚至下降。&lt;br&gt;
-2. 发行人偿付能力得到验证&lt;br&gt;
-- 到期前明确兑付资金来源；&lt;br&gt;
-- 银行授信、借款、资产处置或股东支持落地；&lt;br&gt;
-- 货币资金、经营现金流改善；&lt;br&gt;
-- 债务展期、重组、债转股方案获得通过；&lt;br&gt;
-- 审计报告没有持续经营重大不确定性、保留意见等风险；&lt;br&gt;
-- 正股不再持续跌破关键价格或触及退市指标&lt;br&gt;
-3. 正股和估值同步修复&lt;br&gt;
-- 正股止跌，成交量放大；&lt;br&gt;
-- 转股价值回升；&lt;br&gt;
-- 转债不再显著弱于正股；&lt;br&gt;
-- 百元平价溢价率从极端低位修复；&lt;br&gt;
-- 低价券、破底券的纯债溢价率和 YTM 开始回落。&lt;br&gt;
-4. 市场资金回流&lt;br&gt;
-- 转债成交额持续放大；&lt;br&gt;
-- 固收  、理财、转债基金重新增配；&lt;br&gt;
-- 机构持仓不再继续下降；可转债ETF规模不再降低，赎回减少&lt;br&gt;
-- 指数不再出现 “正股反弹、转债仍创新低” 的背离。&lt;br&gt;
-5. 其他指标&lt;br&gt;
-- 破面值数量不再扩大，K线不创新低&lt;br&gt;
-&lt;br&gt;
-最实用的筛选顺序&lt;br&gt;
-对低价转债，建议按这个顺序排查：&lt;br&gt;
-1. 是否临近到期？&lt;br&gt;
-2. 货币资金能否覆盖转债本息？&lt;br&gt;
-3. 经营现金流是否为正？&lt;br&gt;
-4. 是否有逾期、诉讼、冻结、担保代偿？&lt;br&gt;
-5. 评级是否下调，审计意见是否异常？&lt;br&gt;
-6. 正股是否存在退市、ST 或持续亏损风险？&lt;br&gt;
-7. 转债余额是否相对市值、货币资金过大？&lt;br&gt;
-8. 是否有明确的下修、促转股、展期或重组方案？&lt;br&gt;
-9. 高 YTM 是信用补偿，还是市场误杀&lt;br&gt;
-10. 负债率是否过高&lt;br&gt;
-11. 转债占比是否过高&lt;br&gt;
-12. 转债规模是否过大&lt;br&gt;
-13. 转债所处行业是否恶化
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jisilu-explore.xml" rel="self" type="application/rss+xml" /><description>集思录，一个以数据为本的投资社区 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jisilu.cn/static/css/jisilu/img/logo_jisilu.png</url><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link></image><lastBuildDate>Wed, 30 Dec 2026 17:56:35 GMT</lastBuildDate><ttl>60</ttl><item><title>逗你玩：吉视传媒六位高管要增持30-60万股</title><description>吉视传媒(601929,今日股价1.79元)，2026-12-31公告：公司董事长由志强，董事兼总经理麻卫东，副总经理徐阳、程树文、孙波，董事会秘书王培舒基于对公司未来持续稳定发展的信心和长期投资价值的认可，增强投资者信心计划，拟于本公告披露之日起6个月内通过上海证券交易所交易系统以集中竞价交易方式增持公司A股股份合计不低于300,000股，不高于600,000股，本次增持不设置固定价格区间，将结合资本市场行情择机开展股份增持，增持资金来源为自有资金。&lt;br&gt;
+六位高管增持，每位大概不超20万元，这样的操作不知道有什么意义。                                                                        
 
 
-</description><link>https://www.jisilu.cn/question/528302</link><guid isPermaLink="false">https://www.jisilu.cn/question/528302</guid><pubDate>Wed, 30 Dec 2026 08:50:00 GMT</pubDate><dc:creator>关山万千重</dc:creator><category>债券/可转债</category></item><item><title>寒假计划，到东莞安世看一看，闻泰的股东、债主们有什么想说的？</title><description>先请大家看看，地方对么？是不是这里？&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/09fbfc499faf53f04d59e5fa53f1e5af.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/09fbfc499faf53f04d59e5fa53f1e5af.jpg" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/1513f521217b501db7322e9128ab7d53.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/1513f521217b501db7322e9128ab7d53.jpg" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/528297</link><guid isPermaLink="false">https://www.jisilu.cn/question/528297</guid><pubDate>Wed, 30 Dec 2026 06:34:00 GMT</pubDate><dc:creator>古道西风老马</dc:creator><category>债券/可转债</category></item><item><title>股市该涨了</title><description>市场已经非常悲观，这就是底。昨天晚上国资委的消息非常重要，改变了游戏规则，是导火索。重要内容如下：进一步强化考核引领，对稳市工作取得积极成效的，在中央企业负责人经营业绩考核中给予加分奖励；因稳市工作对经济效益、资产负债率等考核指标产生负面影响的，在考核评价中予以剔除。坚持包容审慎监管，对忠实勤勉、未牟私利前提下，股票回购增持可能产生的损失给予客观评价
-
-
-</description><link>https://www.jisilu.cn/question/528296</link><guid isPermaLink="false">https://www.jisilu.cn/question/528296</guid><pubDate>Wed, 30 Dec 2026 05:15:00 GMT</pubDate><dc:creator>ygrdgd5</dc:creator><category>其他</category></item><item><title>30年国债没人关注吗</title><description>不断新高
-
-
-</description><link>https://www.jisilu.cn/question/528295</link><guid isPermaLink="false">https://www.jisilu.cn/question/528295</guid><pubDate>Wed, 30 Dec 2026 04:16:00 GMT</pubDate><dc:creator>hello你好啊</dc:creator><category>债券/可转债</category></item><item><title>2026-12-30 可转债 加仓 年底布局</title><description>预计年末周中位数回升至120以上25%，在116.5-119震荡45%，跌破116.5的30%；适宜进行年底布局，建议考虑业绩增长品种（ 粗略列列低价的一些品种，不做推荐：天润，翔丰，鼎捷，金杨，电化，优彩，赫达，宇邦，杭氧，九强，回天，东宝，大家可以自行收集....）；昨日招商证券的年度策略交流会新意寥寥，主要就是2027年求稳，利率债 红利股 等等...&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;投资是一场人气竞赛，在人气最旺的时候买进是最危险的，在那个时候，一切利好因素和观点都已经计入价格中，而且再也不会有新的买家出现&lt;/strong&gt;...&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;在所有人都相信某种东西有风险的时候，他们不愿购买的意愿通常会把价格降低到完全没有风险的地步。广泛的否定意见可以使风险最小化，因为价格里所有的乐观因素都被消除了&lt;/strong&gt;...&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;风险只存在于未来，而未来会怎样是不可能确定的...而当我们回顾过去时，是不存在不确定性的，但是这种确定性并不表示产生结果的过程是确定而可靠的。在过去的每种情况下，都存在发生许多事件的概率，最终只有一个事件发生的事实，低估了实际存在变化的可能性..&lt;/strong&gt;.&lt;br&gt;
-&lt;br&gt;
-目前个人现阶段转债仓位占比合适（整体仓位63%左右），&lt;strong&gt;今年前11个月，已经历3次大回撤，每次回撤幅度都大于8.3+%，峰值13.4%，都比去年全年回撤幅度要大，今年是投资不容易的一年&lt;/strong&gt;...&lt;br&gt;
-&lt;br&gt;
-最近全球市场震荡加剧，中东冲突未平，美联储重返加息，AI科技类品种从高位腰斩，A股风格切换，对应的全年的中位数在-20%左右，&lt;strong&gt;今年对于我们一般人比较难做，牢记要有过苦日子的准备，目前转债处于震荡，慢慢做做小波，不积硅步无以至千里，一定要控制好仓位&lt;/strong&gt;，指数大跌，你小亏，指数小涨，你多赚点，这样一点点的跑赢，慢慢来...&lt;br&gt;
-&lt;br&gt;
-昨日市场整体表现：&lt;br&gt;
-&lt;br&gt;
-前交易日 转债涨 A股涨 美股跌 富时A50跌，美股昨晚跌，科技跌；已开盘的日韩均下跌，预计&lt;strong&gt;今日A股及转债均小幅下跌&lt;/strong&gt;，外部影响因素仍较大，&lt;strong&gt;转债调整寻底趋势中，近期策略，慢慢加仓，如果有机会，先选择更有进攻性的品种，布局2027年，如果前期仓位很低，可逐步参与&lt;/strong&gt;...&lt;br&gt;
-&lt;br&gt;
-转债指数从2023年2月13日2090跌至2024年2月5日1753。再到当下2258， 现中位数118，市场温度11.5度，处于低温区，130元以上转债73个，比前日多2个，占比24.1%；；低于110的59个，比前日多4个，价格创最低49/高1，&lt;strong&gt;连续多日创新低数量剧增&lt;/strong&gt;；12月转债14绿6红。可转债成交757亿，比前交易日多104亿，换手率17.3%，上至700亿第1天。转债指数涨0点，至2258点 , 平均价128.3，比前日高0.1，中位数溢价54.9%，比前日低1；A股成交11717，比前日多300亿。昨日指数平开平走，窄幅震荡，全日振幅1.57%，最终小幅上涨，有T做T，保持最高6成左右的合适仓位；&lt;br&gt;
-&lt;br&gt;
-昨日，惠城 20%居首，涨幅10%以上的2个，较前日少1个；昨日 跌幅5%以上3个，和昨日持平个；转债交易集中度上升，成交量前5品种，占转债整体成交从28%至31%，最高单只交易量为58亿，大多数品种活跃度上升，成交量低于1000万的品种数量，从前日的1个，至1个；占比市场品种的0.3%，最低金额323万元...&lt;br&gt;
-&lt;br&gt;
-今日转债及市场相关信息：&lt;br&gt;
-&lt;br&gt;
-昨日转债平开平走，小幅上涨，转债成交量增，溢价率减，今日预计，小幅下跌；中位数118，溢价率54.9%，中位数偏低，溢价率略减，&lt;strong&gt;若无仓位，可慢慢买入至5成以下；如无必要，不下跌不加仓，对于寻底行情，2-3元的小网格单较为适用；，转债继续盘整，今日预计地鼠行情少，有T做T，舍得卖出&lt;/strong&gt;...&lt;br&gt;
-&lt;br&gt;
-美联储完成年内加息，符合预期，后续2027年仍大概率加息2次，属中期隐忧，国内公布的社融，社消，CPI&amp;amp;PPI, 70城房价，新增贷款 等多数据，均不太理想，居民消费下滑，资产负债表收缩，信心不足，以上是中期因素，股票市场持续调整，国家队持续护盘；这些远近端因素叠加，转债持续低位盘整，量能萎缩：从11月末峰值回落 50%；&lt;strong&gt;目前转债重回中位数120区间以下，左侧加仓或调仓时，需要耐心，右侧需要果断；不过转债前些年一直就是这样起起伏伏的&lt;/strong&gt;...&lt;br&gt;
-&lt;br&gt;
-晶科转债，欧22转债，炬申转债：不下修；保伦股份：沪深新股【申购】...&lt;br&gt;
-&lt;br&gt;
-*ST航图 公司面临退市风险；永贵：中标2359万元电池采购合同；...&lt;br&gt;
-&lt;br&gt;
-今日 无 最快差一天满足可能强赎；今日 振26 台21 亚科 最快差一天满足可能触发下修...&lt;br&gt;
-&lt;br&gt;
-今日 0 新债上市，1 新股申购，0 转债申购。 今日关注：打底用正收益类品种，博收益 选高弹性品种 等...&lt;br&gt;
-&lt;br&gt;
-近期连续调整后，正收益类：蓝天 科蓝 共同 煜邦 等价格均不高；浩瀚 科蓝  等趋势良好，持续关注；关注 金杨 佳禾 国立 等相对较低活跃品种做调仓备选观察...&lt;br&gt;
-&lt;br&gt;
-信息汇总：&lt;br&gt;
-1：&lt;strong&gt;公安部刑侦局，银企直联遭到AI攻击...&lt;/strong&gt;&lt;br&gt;
-2：预计热点：机器人（福新 肇民 豪美 奥普 丰茂 岱美 聚隆 天准 运机 卓镁 盛德 金帝 震裕）量子安全（山石 银轮 科蓝 声迅 强达 奥锐）医药（皓元 特宝 共同 九典 山河 微芯 花园）；AI应用（丝路 永吉 普联 鼎捷 科蓝 冠中，集智，姚记）；固态电池（翔丰 电化 海顺 丰山 尚太 冠宇 振26 久吾2 中仑）；算力（奥飞，中贝 亿田 京源 欧通）；电网设备（晶科 节能 华辰 长高 煜邦）AI应用（风语 鼎捷 声迅 集智 冠中 姚记 科蓝 普联）；芯片（微导 奥士 精装 华峰 南芯 圣泉 阳谷 斯达 珂玛 鼎龙 精测）；另外人形机器人 等概念保持关注...&lt;br&gt;
-&lt;br&gt;
-以下是上周末个人选债笔记，每周更新，非每日更新：（个人选债记录，仅用作个人留存笔记，不做为投资建议）均适当考虑了波动能力，当然前提是仍看好后市，仍准备持有部分转债仓位，选择相对低价，相对小盘进行，尽可能选择概念丰富的活跃的品种，均为摊大饼配置考虑，不为单一持仓推荐：（精简了一下：纯债性和进攻性品种不列出了，以下品种均为个人学习手册，投资有风险，入市需谨慎）&lt;br&gt;
-&lt;br&gt;
-1：债性品种：到期收益为正，目前有115个，比上周多27个...&lt;br&gt;
-这个指标也很重要，剩余年限大于0.5年，准备用来熬的，剩余规模越小越好，高危行业排除，先立于不败之地...&lt;br&gt;
-&lt;br&gt;
-蓝天 申昊 苏利 共同 清源 裕兴 龙星 丽岛 易瑞 国检 煜邦 永贵 正元2 芯海 科蓝 ...&lt;br&gt;
-&lt;br&gt;
-2：130 以内的微盘（3亿内）转债可以纳入清单，向下波动有限，能带动溢价，上限高，回撤少：&lt;br&gt;
-聚合 丽岛 恒锋 博俊 宇邦 丝路 易瑞 章鼓 艾录 九典2 科蓝 京源…&lt;br&gt;
-&lt;br&gt;
-3：个人关注较活跃类，概念较丰富，价格不太高，弹性尚可，通常140以内的...&lt;br&gt;
-&lt;br&gt;
-凯众 佳禾 金杨 阳谷 泰福 赛特 国力 华辰 浩瀚 蓝晓2 泰瑞 聚隆 永吉 安克 电化 超达 道通...&lt;br&gt;
-&lt;br&gt;
-总体而言：三类品种的攻击性排序：3》2》1，防守性1》2》3...&lt;br&gt;
-&lt;br&gt;
-当下形势强赎打压较明显，造成上限有限，故尽量不选择太贵的品种...&lt;br&gt;
-&lt;br&gt;
-整体策略是不深研，不集中，摊大饼，吃波动，打地鼠模式，以宽度代替深度，同时防御风险，追求平均收益，可配合使用条件单，网格单使用，尽量的利用波动，不为单一持仓推荐，同时所有选债均为个人总结笔记，不做为操作推荐，投资有风险，入场需谨慎，每个人情况均不同，绝不能照搬套用。&lt;br&gt;
-&lt;br&gt;
-做可转债不忘初心，转债目前来看是对散户非常好的品种 ，转债投资是马拉松，一定要坚持正道，远离炒作心态，这个是真理，也是因果，一切有为法，如梦幻泡影，如露亦如电，应做如是观，应无所住，而生其心 ，水滴虽微，渐盈大器...。&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;今天放个发射火箭的图片&lt;/strong&gt;...&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/thumb_038cefc5eaadf6be4b54ed8fca77948c.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/thumb_038cefc5eaadf6be4b54ed8fca77948c.jpg" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/528280</link><guid isPermaLink="false">https://www.jisilu.cn/question/528280</guid><pubDate>Wed, 30 Dec 2026 00:26:00 GMT</pubDate><dc:creator>捡钢镚</dc:creator><category>债券/可转债</category></item><item><title>风险警示：A股斩杀线来了！</title><description>请各位低风险投资者，红利爱好者，攒股银行收息者向身边投资者普及A股2元斩杀线，主动拒绝参与概念炒作，参与低价股炒作，参与亏损股抄作！2元为A股斩杀线，一旦连续20个交易日低于1元，将直接退市！参与者血本无归！
-
-
-</description><link>https://www.jisilu.cn/question/528276</link><guid isPermaLink="false">https://www.jisilu.cn/question/528276</guid><pubDate>Tue, 29 Dec 2026 13:24:00 GMT</pubDate><dc:creator>gukuaijia</dc:creator><category>其他</category></item><item><title>没人讨论508001？</title><description>可转债杀这么狠&lt;br&gt;
-都没人讨论reits了&lt;br&gt;
-&lt;br&gt;
-简直就是垃圾诈骗市场，说改就改&lt;br&gt;
-&lt;br&gt;
-抛砖引玉一下
-
-
-</description><link>https://www.jisilu.cn/question/528275</link><guid isPermaLink="false">https://www.jisilu.cn/question/528275</guid><pubDate>Tue, 29 Dec 2026 13:21:00 GMT</pubDate><dc:creator>chivesreaper</dc:creator><category>其他</category></item><item><title>2027收缩战略，简单生活</title><description>2026年还有2个交易日结束，马年将逝，羊年款款行来。&lt;br&gt;
-当然生肖年是以农历春节分界的，2027年2月6日前出生属马，之后属羊。&lt;br&gt;
-&lt;br&gt;
-元旦前是甭想回本了，股票账户、场内基、支付宝均大幅亏损，一年薪水白领了。这与年初的设想大相径庭，2024.9.24起行情暴涨到2025年小牛到2026年陨落，没想到热度下降这么快，从成交高峰3万多亿到目前1万亿出头，像退潮一样，已经出现严重的流动性不足。&lt;br&gt;
-股票账户：全程没参与科技AI股，7月见高点后以为老登该爬坡了，但是下半年并没有，无资金照看的股可以连绵阴跌2个月不反弹；&lt;br&gt;
-场内账户：重仓中概（年-41%）、消费（-9.2%）、券商（-21%）、A500（-16%）、自由现金（-6.3%），在这些重仓大跌情况下靠可转债账户8月翻红赚2个点后大跌，11月初翻红，随着侨银转债兑付事件、华发债等引起信用危机，到最近低价债、光伏债等一系列崩盘踩踏，账户一个月之内连连大跌，实在是惨，目前只有磨时间来换取空间。&lt;br&gt;
-&lt;br&gt;
-2026年是打算将手上余钱增值，给娃攒点资本和底气，结果是偷鸡不成蚀把米。&lt;br&gt;
-2027年打算收缩投资，归集资金，给娃买套房安居。至于自己，简单生活，简单快乐，保持热爱，一切从欢。&lt;br&gt;
-&lt;br&gt;
-股票账户：继续按照月提2K，年累计提24K思路；&lt;br&gt;
-场内账户：不再坚持账户要满100投资；每月网格做T小收益提现；每季度账户分红收益，这两块估计有32K左右（目前满仓没法提现，操作留给羊年）；若买房再取现20-30&lt;br&gt;
-支付宝： 压降固收+及债，减仓行业基，以加A500宽基为主。&lt;br&gt;
-&lt;br&gt;
-把复杂的事变简单；&lt;br&gt;
-把投资从必须变为佛系。&lt;br&gt;
-心藏漂亮，眼带光芒，生活是自己喜欢的模样。&lt;br&gt;
-&lt;br&gt;
-闲庭独坐对闲花，轻煮时光慢煮茶&lt;br&gt;
-不问人间烟火事，任凭岁月染霜华&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528313</link><guid isPermaLink="false">https://www.jisilu.cn/question/528313</guid><pubDate>Wed, 30 Dec 2026 15:38:00 GMT</pubDate><dc:creator>xxdxj</dc:creator><category>股票</category></item><item><title>A股6大宽基指数和52个行业估值数据</title><description>我们开发了一套以股债利差为核心的估值体系，相较市场常见估值方法做了很多改进，目前提供A股6个宽基指数、52个行业指数的估值。估值将在每个交易日前的晚上，在本贴中发布，形式为下图中部的图片。通过估值表格，可以快速了解A股整体的估值情况，以及当前市场中哪些行业更拥挤。&lt;br&gt;
 &lt;br&gt;
 &lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261229/5b5daf1869d073e051df431370c839bb.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261229/5b5daf1869d073e051df431370c839bb.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20190407/1f3e6b486ac894e7016790a534a1c682.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20190407/1f3e6b486ac894e7016790a534a1c682.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+&lt;h2&gt;为什么要看估值？&lt;/h2&gt;股票收益有两个基本来源，公司盈利和估值变化。&lt;br&gt;
+&lt;br&gt;
+获得公司盈利收益的最好方法，就是长期持有指数基金。以沪深300指数为例，从2005年起持有至2018年底，包括分红在内能够取得的年化净收益是9.76%，注意2018年底的时候，市场情绪和估值都处于低位，这个收益主要就来源于公司盈利的贡献。&lt;br&gt;
+&lt;br&gt;
+如果想要超越指数，那么还可以赚取估值波动带来的收益。所谓估值，就是“人们认为这只股票该值多少钱”。当市场狂热，很多投资者被吸引入场时，市场的估值水平就会提高，股票价格会涨到离谱的程度；而当市场悲观时，投资者又争先恐后的抛掉筹码，很多好股票也会变得相当便宜。A股属于散户占比相当高的市场，这一现象更加明显，因此，如果我们能够去识别估值水平的变化，在低估时买入，在高估时卖出，就有可能赚取超额收益。&lt;br&gt;
+&lt;br&gt;
+估值表格就是为这个作用来建立的，通过它，可以识别A股总体的估值水平，也可以识别哪个行业昂贵，哪个行业便宜。例如，当A股总体的估值分位小于30%时，可以认为较便宜，处于价值机会的区间，此时买入并长期持有，大概率能获得超额收益；大于70%时，可以认为较贵，处于过热的区间，此时应考虑降低仓位，防范回撤风险；处于30%-70%之间时，可以认为是正常状态，长期持有可获得正常的市场收益。&lt;br&gt;
+&lt;br&gt;
+&lt;h2&gt;估值指标怎么用？&lt;/h2&gt;估值表格是一个工具，而不是一套必胜的交易策略，具体怎么应用，仍然取决于投资者个人。它能够提供市场中各行业的全景图，用以识别市场中价值天平的失衡，供我们投资参考，围绕它，我们可以建立很多价值导向的策略。&lt;br&gt;
+&lt;br&gt;
+估值指标可以用来指导股债平衡的资产配置策略。例如，当A股总体低估时，按照75%:25%的比例配置股票和债券；当A股总体高估时，按照25%:75%的比例配置股票和债券。当总体估值分位由低估或高估向另一侧变化，并越过50%时，则恢复股债配置比例为50%:50%。如果1年内没有发生配置比例的变化，那么每年固定一次，重新将股票和债券平衡至标准配置比例。&lt;br&gt;
+&lt;br&gt;
+估值指标也可以用来帮助定投。例如，当A股总体估值分位小于30%时，可以加大定投的金额，当估值分位处于30%-50%时，可以按标准金额定投，定估值分位在50%-70%时，可以暂停定投或减少定投额度，在超过70%时，则考虑逐步卖出。&lt;br&gt;
+&lt;br&gt;
+持有股票的时候，具体应该选择哪些指数和行业，则可以参考拥挤度指标。拥挤度高的指数和行业，表明是当前的市场热点，被资金簇拥，由于惯性，短期内仍然可能有较好的涨幅。但从估值来看，拥挤度低的则更便宜，而蓝筹与成长、行业之间总是轮动的，没有一个行业会一直低估，也没有行业能一直高估。买入更便宜的行业，就有更高的安全边际，未来也有更大的上涨空间，但需要有足够的耐心，等待市场风向的转变。&lt;br&gt;
+&lt;br&gt;
+需要注意的是，拥挤度反映的是行业对A股整体的相对估值，举例来说，假设A股像2007年那样疯涨了一波，其中中小市值股票涨得多，蓝筹股涨得不多，那么到时候表格里就会显示总体估值分位很高，中证500、中小板、创业板这些代表中小市值股票的板块拥挤度高，而沪深300这样代表蓝筹股的指数拥挤度低。这时候，并不是说明沪深300仍然便宜，只是说明，在A股总体中，沪深300这个指数相对其他的指数更便宜，而绝对估值水平，必须先看A股的总体估值分位。&lt;br&gt;
+&lt;br&gt;
+无论是A股整体还是指数和行业，并不需要估值指标一触线，就立刻调整仓位。估值只是一个大致的范围，而由于趋势惯性的存在，往往市场在变得低估后，还会变得更低估，在变得狂热时，还会变得更狂热。因此在根据估值指标做仓位调整时，可以结合趋势指标判据，或者采取分步逐渐买卖的策略。&lt;br&gt;
+&lt;br&gt;
+&lt;h2&gt;和常见的其他估值方法有什么不同？&lt;/h2&gt;这套估值方法，是以股债利差为核心来进行估值的。类似的方法并非我首创，早在1997年，美联储就发表过相关研究成果，证明股票投资收益率与长期美国国债收益率之间存在显著的相关性，并获得了格林斯潘的支持。在此基础上，我对方法进行了改进，相比目前常见的其他估值方法，具有很多优势。&lt;br&gt;
+&lt;br&gt;
+目前常见的估值方法有两类：&lt;br&gt;
+&lt;br&gt;
+第一种是横向比较法，是用A股的估值指标，如市盈率、市净率，去和港股、美股等其他市场比较。比如我们看到有说法“上证50指数整体市盈率9.9倍，明显低于美国标普500指数的24倍”，这就是应用了横向比较法。&lt;br&gt;
+&lt;br&gt;
+横向比较法隐含了两条重要假设：第一，各个市场的环境都是相似的；第二，资本可以自由在各个市场间流动。只有满足这两个假设，资本才会由于估值差异，从高估值的市场流入低估值的市场，从而填平低洼。&lt;br&gt;
+&lt;br&gt;
+但是，现实情况与这两条假设完全不同。不同市场之间环境差异巨大，投资者结构、制度完善程度、监管尺度、汇率政策、税务成本等等，都会造成两个市场估值的差别。即便我们先不考虑这些因素，仅仅由于我国的资本管制，就难以满足资本自由流动的条件。因此，A股作为相对独立的市场，直接使用横向估值法比较，意义不大。&lt;br&gt;
+&lt;br&gt;
+第二种方法是历史比较法，是用A股的估值指标，如市盈率、市净率、股息率，和自身的历史数据比，去看当前的估值指标，在历史上排在什么样的位置，得出目前估值水平的历史百分位。举例来说，假设A股当前的市盈率是10，从过去10年来看，有20%的时间A股市盈率是低于10的，80%的时间市盈率是高于10的，那么当前A股的市盈率百分位就是20%，表明当前估值水平，在过去10年里是前20%低的。&lt;br&gt;
+&lt;br&gt;
+很多人都喜欢使用历史比较法估值，比如我们看到有说法“从历史比较看，上证综指的市盈率13.1倍，与2638点时水平基本持平”，就是历史比较法的应用，计算PE/PB历史百分位的估值方法，也是历史比较法。&lt;br&gt;
+&lt;br&gt;
+在历史比较法的使用中，常常存在一些缺陷：&lt;br&gt;
+&lt;br&gt;
+1.由于各个指数成立的时间不一样，因此在将指数和各自的历史比较的时候，各个指数选择的历史时长不相同，因此，各个指数所得出的估值百分位，相互之间没有可比性。举例来说，比如沪深300指数和过去10年比，估值百分位是20%，中证500指数和过去5年比，估值百分位是30%，那么是沪深300估值低还是中证500低？无法判断，因为两者比较的历史时段不同。&lt;br&gt;
+&lt;br&gt;
+2.在计算指数的估值指标时，很多人使用的是财报数据，例如PE的计算采用TTM的方法，用最近四个季度的财报数据，而忽略了业绩快报的信息，因此造成了估值指标的延迟。典型的例子就是2019年的创业板，创业板由于是商誉爆雷的重灾区，2月末时发了很多业绩快报，预告了年报亏损，但由于年报还没披露，很多估值都没有反映出这个信息。这时候如果还参考滞后的估值，就得不到合理的结果了。&lt;br&gt;
+&lt;br&gt;
+3.第三点也是最重要的，历史比较法仅将当前估值指标和历史估值指标单纯比较，而忽略了环境的变化。换句话说，2638点时的外部环境，和现在的外部环境并不一样，那么为什么现在的估值可以参照2638点时的估值呢？&lt;br&gt;
+&lt;br&gt;
+4.普遍采用PE作为核心估值指标，但由于净利润受周期、意外事件影响，常常有比较大的波动，因此会造成估值失真。举例来说，有色金属行业，本身是强周期行业，经济好的时候赚大钱，经济不好的时候不赚钱，但我们并不能简单地认为，不赚钱的时候，这些企业就一文不值了，因为经济存在周期，景气的周期必然还会到来，这些企业未来的盈利也会随周期增长。而如果都采用PE作为估值，那么就无法正确识别这些企业的价值。&lt;br&gt;
+&lt;br&gt;
+我们的估值方法基于历史比较法，但对上述问题做了改进。&lt;br&gt;
+&lt;br&gt;
+&lt;h2&gt;具体是如何改进和计算的？&lt;/h2&gt;在数据的选择上，A股整体估值，我们采用了2005年以来万得全A指数的数据，这个指数包括沪深两市上市的所有A股股票，以自由流通股本加权，用以代表A股整体的情况。宽基指数和行业，我们统一采用2010年6月以来的数据（因为创业板自2010年6月才开始），这样所有宽基指数和行业选择了同样的历史区间，彼此估值可以比较。在PE和PB的计算中，我们采用了包含业绩快报的数据，以使估值指标能够更快反应市场信息。&lt;br&gt;
+&lt;br&gt;
+在估值方法上，历史比较法忽略的一个最关键环境变化因素，就是市场的利率水平。我们投资是为了赚钱，什么东西在风险更小的时候赚钱更多，我们就会买什么。假设现在股票的市盈率是10倍，也就是说我花10元钱买股票，1年能赚1元，相当于每年赚10%。如果市场上同时有国债出售，一年收益率有15%，那么大部分人都不会去选择股票，而会选择无风险的国债，这时候股票就明显估值过高；而如果国债收益率一年只有1%，那么大家又都会想买股票，股票估值就显得很有吸引力。&lt;br&gt;
+&lt;br&gt;
+在这个例子里，股票本身的价格和盈利能力并没有任何改变，历史比较法显示的估值百分位也没有任何改变，仅仅是市场利率水平发生了变化，就带来了估值高低结论的截然不同。所以可想而知，如果仅仅简单使用历史比较法，而不去观察外部环境，显然得不到合理的结论。&lt;br&gt;
+&lt;br&gt;
+那应该怎么去评判股票市场的估值呢？要理解估值指标，先要理解都有哪些因素影响股票的定价。最主要的有三个因素，无风险利率、公司业绩、风险溢价。&lt;br&gt;
+&lt;br&gt;
+无风险利率越低，股价就会越高，因为这意味着现金流的贴现利率越低，如果你不理解贴现，可以换一个角度理解，如果无风险利率很高，大家就可以直接通过无风险投资获利，就没有人来购买股票了，股票价格就下来了，反之无风险利率低，则股价会上涨。&lt;br&gt;
+&lt;br&gt;
+公司业绩越好，每股收益越高，股票价格肯定也会越高。&lt;br&gt;
+&lt;br&gt;
+风险溢价代表投资者愿意承担风险的程度，风险溢价越高，表示大家愿意对同样的预期收益，承担更高的风险，也就可以接受股票更高的价格。&lt;br&gt;
+&lt;br&gt;
+在这三个因素中，无风险利率是外部条件，公司业绩是内部条件，它们两个属于估值的基本面。而风险溢价是投资者对风险的承受意愿，反映的是市场情绪。我们做估值，是为了在更好的位置买入，所以我们要通过研究基本面的两个条件，确定市场的真实价值，然后观察市场情绪，在市场情绪恐慌，价格明显低于价值的时候买入，然后在市场狂热时卖出，才能赚到超额利润。&lt;br&gt;
+&lt;br&gt;
+下面我们来看一下考虑两个基本面因素的方法。&lt;br&gt;
+&lt;br&gt;
+第一步，考虑无风险利率：&lt;br&gt;
+&lt;br&gt;
+投资的唯一目的是获得回报，而不论是利息带来的回报，还是股息带来的回报，还是资本升值带来的回报，对我们来说并无区别。因此，我们在分析估值的时候，必须要引入市场的无风险利率水平，这个利率水平，是投资者无需承担风险就可以拿到的钱，是判断其他资产估值高低的锚。&lt;br&gt;
+&lt;br&gt;
+我们以市盈率为基础，首先计算市盈率的倒数，即1/PE。市盈率是股票价格与股票收益的比，因此市盈率的倒数就是股票收益比上股票价格，反映出来类似于收益率的概念，我们姑且称之为股票的投资收益率。&lt;br&gt;
+&lt;br&gt;
+接下来，我们用股票的投资收益率，减去市场的无风险利率，这里无风险利率我用的是10年期国债的到期收益率，算出股债收益率差。当差值越大的时候，说明股票相对于无风险利率的收益越好，也就表示股票越低估，而差值越小，则说明股票收益率太低，则股票明显高估。&lt;br&gt;
+&lt;br&gt;
+再下一步，考虑通货膨胀的影响。当通货膨胀严重时，债券的实际收益水平下降，而股票天然带有一定抵御通胀的属性，因此实际收益下降将小于债券。所以，当预期通货膨胀加速时，人们会更倾向于持有股票，而抛弃债券，当通货紧缩加速时，人们会更倾向于持有债券，而抛弃股票。因此，我们在股债收益率的基础上增加一个通货膨胀调整因子，加上30%的当月同比CPI。&lt;br&gt;
+&lt;br&gt;
+第二步，考虑公司业绩：&lt;br&gt;
+&lt;br&gt;
+我们先来看一看企业盈利能力随经济周期的变化规律。&lt;br&gt;
+&lt;br&gt;
+大部分人会有一个直观的推断，就是以前中国经济增长快，所以中国企业赚钱多，现在经济增长速度逐渐变慢了，企业以后赚钱就越来越难了。听起来很有道理，但是如果我们把时间拉长，去查看历史数据的话，就会发现，企业的盈利能力其实并不会一直变差，只是会随着经济周期在一定范围内波动。&lt;br&gt;
+&lt;br&gt;
+我们以美国市场为例，查看1964年至2014年之间50年的净资产收益率（ROE）变化。在这段时期内，美国经历了石油危机，经历了1981-1982年的急速衰退，经历了互联网泡沫破裂和次贷危机，但是我们可以发现，图形上沿的黑色实线，也就是代表企业盈利能力的市场平均净资产收益率（ROE），基本保持在8%至16%之间波动，仅仅在2001年和2009年的危机中有过两次大幅的恶化，但很快就恢复了常态。&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20190407/9316663b86c7ebbec8d6fb03f66259a6.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20190407/9316663b86c7ebbec8d6fb03f66259a6.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+其实很好理解，这正是市场发挥了资源配置作用的正常结果。虽然市场总体的ROE随着经济波动保持在一定的范围内，但是构成市场的企业其实发生了变化。差的企业被淘汰，从市场上消失，新兴的企业出现，贡献更多的利润，而资本也从差的企业中抽出，注入好的企业中去。道琼斯指数设立时候的成份股，与今天的全然不同，那时候的铁路大亨，也完全不能想象如今的互联网巨头，资本永远是追求足够的回报的，而这就要求市场中的企业ROE不断向均值回归。&lt;br&gt;
+&lt;br&gt;
+这一点和证券指数的设计很相似，好的公司会被不断纳入指数，衰败的公司会被不断剔除淘汰。所以如果我们去观察整个市场或者一个样本股众多的宽基指数，就可以发现，它的ROE并不会一直走弱，也不会一直走强，而总是在一定的范围内波动，这个范围正是资本索取的回报范围。注意，我们在这里谈论的是市场整体ROE的变化，而不是单家公司ROE的变化规律。&lt;br&gt;
+&lt;br&gt;
+在中国，从1998年至2018年的21年间，上市公司的总体ROE变动范围在5.56%至18.91%之间，波动范围比美国略大，但总体也保持在一致的区间内。&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20190407/1cbad57f0540305f1a18d38842b960d4.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20190407/1cbad57f0540305f1a18d38842b960d4.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+现在我们知道，市场的ROE，也就是盈利能力，会随着经济周期波动，但总体是稳定在一个范围内的，会有向均值回归的趋势。那么，是低ROE值得买，还是高ROE值得买呢？&lt;br&gt;
+&lt;br&gt;
+传统的理念可能会认为，当然是ROE越高越好了，说明盈利能力更强嘛。对单家公司也许是这样，但对市场整体却未必。如果我们知道一个市场的ROE总会向均值回归，结论就正好相反了。我们应该在ROE低的时候买入，这个时候PE估值一般也会比较低，买入之后等待ROE随着经济周期复苏而上升，才能同时赚到盈利和估值的钱。相反，当ROE处于高位的时候，市场往往很火热，PE估值也已经很高了，这时候应该卖出股票。&lt;br&gt;
+&lt;br&gt;
+那我们应该怎么做呢？按照市盈率和ROE两个维度，我们可以把市场的状态分为下图的四个象限。PE和ROE双高，意味着经济繁荣带来泡沫，而PE和ROE双低，则意味着经济萧条带来低估机会。至于A和B两个象限，则要具体分析经济状态，在A象限中，可以是估值出现虚高，也可能是市场预先反映出盈利好转，在B象限中，可能是估值很低，也可能是市场预先反映出了经济要进入萧条。&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20190407/9a90719c0be422acbe2a7c975bc1978a.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20190407/9a90719c0be422acbe2a7c975bc1978a.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+由于市净率PB的定义为股价与资产净值之比，所以市净率PB可以表示为市盈率PE与净资产收益率ROE的乘积，也就是PB=PE*ROE。当PE和ROE双低的时候，也就对应着PB低位，当PE和ROE双高的时候，也就对应着PB高位。所以，结论变为，我们应该在市场低PB的时候买入，在高PB的时候卖出。因此，在我的估值方法中，全部是以PB为核心指标进行估值。&lt;br&gt;
+&lt;br&gt;
+之所以PB估值法会更有效，是因为ROE会向均值回归，这意味着资产产生利润的能力，在长期来看是稳定的，因此，我们只需要在PB更低，也就是资产本身更便宜的时候买入就好了，并不用去关心资产盈利能力的暂时低迷，给时间以耐心，等着盈利能力复苏就好。&lt;br&gt;
+&lt;br&gt;
+第三步，结合上面两个因素&lt;br&gt;
+&lt;br&gt;
+下面，我们要把上面讲的两大基本面因素进行综合。我们选用了万得全A指数作为样本，用指数PB除以近年市场ROE均值，得到对应的均值PE，最后取均值PE的倒数，得到均值下的投资收益率。再用投资收益率减去无风险利率，并经通货膨胀修正，得到最终的经通胀调整的股债利差，也就是表格内最后显示的股债利差值。&lt;br&gt;
+&lt;br&gt;
+按照这个方法，计算从2005年至今每个交易日的股债利差值，然后再用百分位法，看今天的股债利差值在历史上处于什么分位，这样就可以判断出当前市场和历史相比的估值了。&lt;br&gt;
+&lt;br&gt;
+&lt;h2&gt;行业的拥挤度是怎么计算的？&lt;/h2&gt;我在表格的后半部分，还提供了宽基指数和行业的估值，用拥挤度来表示。&lt;br&gt;
+&lt;br&gt;
+拥挤度的计算方法为：&lt;br&gt;
+&lt;br&gt;
+1.计算该指数/行业PB，相对A股总体PB的倍数。举例来说，假设A股总体今天的PB是1.5，沪深300今天的PB是1.2，那么我们就计算出沪深300今天的估值倍数是1.2/1.5=0.8。&lt;br&gt;
+&lt;br&gt;
+2.计算从2010年6月起至今各个指数/行业每天的估值倍数。选用2010年6月，是因为创业板在2010年6月起才有数据。&lt;br&gt;
+&lt;br&gt;
+3.计算各个行业/指数今天的估值倍数，在历史估值倍数里排序的分位数，这个数值就是拥挤度。分位数越低，就表明这个行业/指数相对于A股其他行业更便宜。&lt;br&gt;
+&lt;br&gt;
+拥挤度反映出的是相对估值。因为A股各个指数/行业并不是同涨同跌，比如2017年以来，食品、医药这些蓝筹一直在涨，中小股票一直在跌，那么显示在拥挤度上，就是食品、医药、沪深300拥挤度偏高，而中证500、中小板、创业板拥挤度偏低。&lt;br&gt;
+&lt;br&gt;
+再假设A股涨到了3万点，总体估值已经涨上了天，且上涨里面小股票涨得多，那么到时候的拥挤度数据，就会是中小板、创业板这些高，沪深300低。但是，拥挤度低，并不代表沪深300真的便宜，因为总体估值已经涨上了天，说明市场已经很贵了，拥挤度低，只是说明沪深300这个指数相对其他的指数更便宜。&lt;br&gt;
+&lt;br&gt;
+必须理解，拥挤度只是代表各指数/行业间的相对估值关系，如果市场总体估值很高，那这些指数/行业绝对估值也不便宜，所以要先看总体估值。正确的使用方法是，在总体估值低的时候，可以优先考虑买入拥挤度低的指数/行业；在总体估值高的时候，可以优先考虑卖出拥挤度高的指数/行业。&lt;br&gt;
+&lt;br&gt;
+此外，由于行业发展和政策的不确定性，单独配置某个行业，肯定会增加风险的暴露，因此，我的建议是以宽基指数打底，再优选不拥挤的行业作为增强性配置。&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;查看每日估值表格需要付费，费用为199元/年，付费后可在本贴中查看，更新时间为每个交易日前晚上。&lt;/strong&gt;&lt;br&gt;
+&lt;br&gt;
+&lt;strong&gt;因集思录系统维护，10月26日至11月9日的相关数据更新请访问：&lt;br&gt;
+&lt;a href="https://www.jisilu.cn/jsl/jiucai/"&gt;https://www.jisilu.cn/jsl/jiucai/&lt;/a&gt; 查看，谢谢&lt;/strong&gt;&lt;br&gt;
+&lt;br&gt;
+——————————————&lt;br&gt;
+&lt;strong&gt;免责声明：&lt;/strong&gt;&lt;br&gt;
+韭菜投资学是与集思录合作的独立投资研究自媒体，旨在分享最新投资思路。韭菜投资学发表的所有收费及免费内容和数据仅供参考，不构成投资建议。文中提及的所有证券投资和交易均存在不确定性，读者需对投资风险有所了解，不可仅凭文中内容进行投资决策。韭菜投资学和集思录均不承担由此导致的任何责任。&lt;br&gt;......&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/310234</link><guid isPermaLink="false">https://www.jisilu.cn/question/310234</guid><pubDate>Wed, 30 Dec 2026 15:17:00 GMT</pubDate><dc:creator>韭菜投资学</dc:creator><category>估值</category><category>轮动</category><category>行业</category><category>指数估值</category><category>其他</category></item><item><title>经常买东西的app哪个最不好用</title><description>买东西京东，美团，淘宝（含盒马），拼多多用得少&lt;br&gt;
+&lt;br&gt;
+一般的网购：京东，淘宝比价；京东用的偏多&lt;br&gt;
+即时零售：京东秒送，美团/小象超市，饿了吗/盒马比价；盒马用的多，小象东西不如盒马好，京东好像没什么作为这一块&lt;br&gt;
+&lt;br&gt;
+最近用美团就很烦，每次都自动美团支付，经常要取消订单然后选择优惠券，小象超市也感觉不如盒马东西丰富质量好&lt;br&gt;
+美团就一点好，有时候外卖比饿了么便宜，每周能免费领个单车券，美团单车还行&lt;br&gt;
+&lt;br&gt;
+而且还有一点很奇怪的&lt;br&gt;
+我以为美团的超市就是小象超市了，最近又开了个快乐猴说是美团的超市，怎么还弄个新品牌动物快不够用了感觉
+
+
+</description><link>https://www.jisilu.cn/question/528312</link><guid isPermaLink="false">https://www.jisilu.cn/question/528312</guid><pubDate>Wed, 30 Dec 2026 15:02:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>股票</category></item><item><title>可转债ETF博时继续净赎回</title><description>今天又减少5500万份&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/650315b0f369d307792dfbfdf5dc843a.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/650315b0f369d307792dfbfdf5dc843a.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
@@ -296,19 +178,40 @@
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/528268</link><guid isPermaLink="false">https://www.jisilu.cn/question/528268</guid><pubDate>Tue, 29 Dec 2026 09:41:00 GMT</pubDate><dc:creator>lsyuan88</dc:creator><category>债券/可转债</category></item><item><title>可转债ETF数据跟踪，28号开始加速赎回了</title><description>市场上最大的2只可转债ETF，近半个月赎回80亿，其他没统计。28号开始加速了，看什么时候止血吧。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528311</link><guid isPermaLink="false">https://www.jisilu.cn/question/528311</guid><pubDate>Wed, 30 Dec 2026 14:25:00 GMT</pubDate><dc:creator>taosh2016</dc:creator><category>其他</category></item><item><title>2026年12月31日投资提示：闻泰科技信用等级调降至BB</title><description>*ST闻泰：中诚信将闻泰科技主体信用等级由BBB-调降至BB&lt;br&gt;
+&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225758996.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-31/1225758996.PDF&lt;/a&gt;&lt;br&gt;
 &lt;br&gt;
-博时可转债511380 ，自12月15日以来，赎回份额5.3亿份，大约60亿；&lt;br&gt;
+惠城环保：公司实际控制人解除留置&lt;br&gt;
+&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-30/1225760142.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-30/1225760142.PDF&lt;/a&gt;&lt;br&gt;
+&lt;br&gt;
+*ST 航图：公司股票自 2026 年12月31日起停牌核查&lt;br&gt;
+&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225760664.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-31/1225760664.PDF&lt;/a&gt;&lt;br&gt;
+&lt;br&gt;
+振26转债，亚科转债，台21转债：不下修&lt;br&gt;
+&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225757043.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-31/1225757043.PDF&lt;/a&gt;&lt;br&gt;
+&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225757596.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-31/1225757596.PDF&lt;/a&gt;&lt;br&gt;
+&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225758059.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-31/1225758059.PDF&lt;/a&gt;&lt;br&gt;
+&lt;br&gt;
+朗高科技：沪深新股【申购】&lt;br&gt;
+鑫巨宏：北交所新股【上市】
+
+&lt;hr&gt;
+&lt;div style="font-size:12px;"&gt;
+&lt;div style="font-size:14px;text-align:center;font-weight:bolder;"&gt;近期转债重要公告&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;div style="font-size:12px; width:400px;margin-left:100px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:400px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;类型&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;日期&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;公告&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113638" target="_blank"&gt;113638&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;台21转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;div style="display:inline-block;width: 60px;text-align:center;background-color:#AFEEEE;"&gt;不下修&lt;/div&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-31&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="浙江台华新材料集团股份有限公司关于不向下修正“台21转债”转股价格的公告"&gt;&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225758059.PDF" target="_blank" rel="noopener noreferrer"&gt;公告&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127082" target="_blank"&gt;127082&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;亚科转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;div style="display:inline-block;width: 60px;text-align:center;background-color:#AFEEEE;"&gt;不下修&lt;/div&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-31&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="关于不向下修正亚科转债转股价格的公告"&gt;&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225757596.PDF" target="_blank" rel="noopener noreferrer"&gt;公告&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113709" target="_blank"&gt;113709&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;振26转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;div style="display:inline-block;width: 60px;text-align:center;background-color:#AFEEEE;"&gt;不下修&lt;/div&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-31&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="振华股份关于不向下修正“振26转债”转股价格的公告"&gt;&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225757043.PDF" target="_blank" rel="noopener noreferrer"&gt;公告&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;已公告强赎可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;强赎价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;最后交易日&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;最后转股日&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转股价值&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;剩余规模&lt;br&gt;(亿元)&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债占正股&lt;br&gt;流通市值比&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113643" target="_blank"&gt;113643&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;风语转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;102.552&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;101.622&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-11&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-14&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;99.15&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.895&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.51%&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;临近到期可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;赎回价&lt;br&gt;(税前)&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;最后交易日&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;最后转股日&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转股价值&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;剩余规模&lt;br&gt;(亿元)&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债占正股&lt;br&gt;流通市值比&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113042" target="_blank"&gt;113042&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;上银转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.113&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.000&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="到期日 2027-01-25"&gt;2027-01-19&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="到期日 2027-01-25"&gt;2027-01-22&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;111.43&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;59.760&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;4.20%&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;临近强赎可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;强赎天计数&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转股价值&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;溢价率&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;剩余规模&lt;br&gt;(亿元)&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债占正股&lt;br&gt;流通市值比&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123131" target="_blank"&gt;123131&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;奥飞转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需1天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;147.520&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;139.18&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.99%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.158&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;2.30%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113704" target="_blank"&gt;113704&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;春风转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需4天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;149.931&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;139.10&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;7.79%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;21.788&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;4.23%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/118061" target="_blank"&gt;118061&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;茂莱转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需4天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;152.598&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.16&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;36.06%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.620&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;2.61%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123118" target="_blank"&gt;123118&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;惠城转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需5天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;669.600&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;313.55&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;113.55%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.653&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.83%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123243" target="_blank"&gt;123243&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;严牌转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需5天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;152.090&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;151.80&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.19%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;2.410&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;9.68%&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;可能下修可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;下修天计数&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转股价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;正股现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转股价值&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;溢价率&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127062" target="_blank"&gt;127062&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;垒知转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需1天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;7.560&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.34&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;114.489&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;44.18&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;159.14%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123229" target="_blank"&gt;123229&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;艾录转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需1天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;9.950&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;7.80&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;126.200&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;78.39&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;60.99%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/118020" target="_blank"&gt;118020&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;芳源转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需1天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.600&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.57&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;90.813&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;63.75&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;42.45%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123265" target="_blank"&gt;123265&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;耐普转02&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需2天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;29.420&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;14.02&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;117.033&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;47.66&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;145.59%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/111021" target="_blank"&gt;111021&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;奥锐转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需2天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;24.600&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;15.52&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;116.929&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;63.09&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;85.34%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123175" target="_blank"&gt;123175&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;百畅转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需3天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;13.000&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;6.46&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;96.905&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;49.69&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;95.01%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/110093" target="_blank"&gt;110093&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;神马转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需4天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;8.080&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;4.86&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;104.745&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;60.15&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;74.14%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123119" target="_blank"&gt;123119&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;康泰转2&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需5天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;15.660&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;10.25&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;110.013&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;65.45&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;68.08%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113649" target="_blank"&gt;113649&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;丰山转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需5天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;13.500&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;8.96&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;113.729&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;66.37&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;71.36%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127054" target="_blank"&gt;127054&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;双箭转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需5天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;6.960&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;4.88&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.401&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;70.12&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;60.31%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113652" target="_blank"&gt;113652&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;伟22转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;还需5天&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;16.000&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;13.25&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;114.695&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;82.81&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;38.50%&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;近期下修可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;正股代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;正股名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;生效日期&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;新转股价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;下修底价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;原转股价&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/111002" target="_blank"&gt;111002&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;特纸转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;605007&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;五洲特纸&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-30&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;11.320&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;11.310&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;13.510&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/110084" target="_blank"&gt;110084&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;贵燃转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;600903&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;贵州燃气&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-30&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.950&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.950&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;6.410&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127061" target="_blank"&gt;127061&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;美锦转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;000723&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;美锦能源&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-29&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.080&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;2.973&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.470&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123172" target="_blank"&gt;123172&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;漱玉转债&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;301017&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;漱玉平民&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2026-12-28&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;12.040&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;12.040&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;14.910&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;下修中可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;正股代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;正股名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;股东大会日&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;当前转股价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;预估底价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="预估到底的转股溢价率"&gt;到底溢价率&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123157" target="_blank"&gt;123157&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;科蓝转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;109.223&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;300663&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;科蓝软件&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-04&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;8.800&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;&lt;span title="按20日均价预估底价"&gt;4.33&lt;/span&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;41.60%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123259" target="_blank"&gt;123259&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;锦浪转02&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;123.895&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;300763&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;锦浪科技&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-05&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;55.470&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;&lt;span title="按20日均价预估底价"&gt;40.02&lt;/span&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;32.26%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/118027" target="_blank"&gt;118027&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;宏图转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;48.097&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;688066&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;*ST航图&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-06&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.260&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;&lt;span title="按20日均价预估底价"&gt;1.43&lt;/span&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;-28.36%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/110081" target="_blank"&gt;110081&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;闻泰转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;69.915&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;600745&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;*ST闻泰&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-07&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;18.000&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;&lt;span title="按20日均价预估底价"&gt;9.62&lt;/span&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;-13.88%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123270" target="_blank"&gt;123270&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;盛德转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;120.886&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;300881&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;盛德鑫泰&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-08&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;53.430&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;&lt;span title="按20日均价预估底价"&gt;23.04&lt;/span&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;30.21%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113656" target="_blank"&gt;113656&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;嘉诚转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;107.793&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;603535&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;嘉诚国际&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;待定&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;10.330&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;&lt;span title="按20日均价预估底价"&gt;4.89&lt;/span&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic"&gt;16.88%&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;margin-top:20px;"&gt;回售中可转债&lt;/div&gt;&lt;div style="margin-left:30px;"&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:600px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;剩余规模&lt;br&gt;(亿元)&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;现价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;回售价&lt;br&gt;(税前)&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="税前回售收益率"&gt;估算税前&lt;br&gt;回售收益&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;" title="税前回售年化收益率"&gt;估算税前&lt;br&gt;年化收益&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;回售登记&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;回售到账&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123213" target="_blank"&gt;123213&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;天源转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.259&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;156.436&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;100.616&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-35.68%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-1629.33%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;12-25 至 12-31&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-08&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127104" target="_blank"&gt;127104&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;姚记转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.822&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;118.400&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;100.923&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-14.76%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-674.02%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;12-28 至 01-04&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-08&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/111009" target="_blank"&gt;111009&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;盛泰转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;7.011&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;104.881&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;100.250&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-4.42%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-229.97%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;12-28 至 01-04&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-07&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123196" target="_blank"&gt;123196&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;正元转02&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.501&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;115.059&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;101.044&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-12.18%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-404.67%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;12-28 至 01-04&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127040" target="_blank"&gt;127040&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;国泰转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;39.862&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;113.000&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;100.970&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-10.65%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-277.24%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;12-31 至 01-07&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-14&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/110087" target="_blank"&gt;110087&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;天业转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;29.975&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;102.641&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;100.960&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-1.64%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-46.00%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;01-04 至 01-08&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123144" target="_blank"&gt;123144&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;裕兴转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;5.997&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;104.713&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;101.468&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-3.10%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-75.40%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;01-04 至 01-08&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113048" target="_blank"&gt;113048&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;晶科转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;15.453&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;109.796&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;101.400&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-7.65%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-214.80%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;01-04 至 01-08&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113660" target="_blank"&gt;113660&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;寿22转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;3.977&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;110.906&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;100.270&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-9.59%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-233.34%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;01-06 至 01-12&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/111004" target="_blank"&gt;111004&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;明新转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;6.715&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;120.555&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;101.950&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-15.43%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-296.21%&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;01-08 至 01-14&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;2027-01-19&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;hr&gt;&lt;div style="margin-top:20px;margin-left:120px;"&gt;&lt;div style="font-size:12px; width:400px;"&gt;&lt;div style="font-size:14px;text-align:center;font-weight:bolder;"&gt;2026-12-30 转债市场速览&lt;/div&gt;&lt;div style="font-size:12px; width:400px;margin-top:10px;font-weight:bolder;"&gt;当日涨幅前5&lt;/div&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:400px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;收盘价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;background-color:yellow;"&gt;涨跌幅↓&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;溢价率&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;双低值&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123118" target="_blank"&gt;123118&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;惠城转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;669.600&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;20.00%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;113.55%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;783.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113712" target="_blank"&gt;113712&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;圣晖转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;195.402&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;10.80%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic;"&gt;147.12%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;342.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/118027" target="_blank"&gt;118027&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;宏图转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;48.097&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;9.39%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;163.53%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;211.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/118031" target="_blank"&gt;118031&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;天23转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;90.294&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;5.56%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;99.54%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;189.83&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/118007" target="_blank"&gt;118007&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;山石转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;171.667&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;5.41%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;19.92%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;191.59&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;div style="font-size:12px; width:400px;margin-top:10px;font-weight:bolder;"&gt;当日跌幅前5&lt;/div&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:400px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;收盘价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;background-color:yellow;"&gt;涨跌幅↑&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;溢价率&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;双低值&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123273" target="_blank"&gt;123273&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;三江转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;190.800&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-20.00%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;187.10%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;377.90&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/111012" target="_blank"&gt;111012&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;福新转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;675.827&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-10.33%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;76.17%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;752.00&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127080" target="_blank"&gt;127080&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;声迅转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;216.750&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-6.98%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;69.76%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;286.51&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123261" target="_blank"&gt;123261&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;普联转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;136.590&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-6.29%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;53.65%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;190.24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127115" target="_blank"&gt;127115&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;炬申转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;139.156&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-6.18%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:#aaa;font-style:italic;"&gt;64.94%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;204.10&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;div style="font-size:12px; width:400px;margin-top:10px;font-weight:bolder;"&gt;当日折价前5&lt;/div&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:400px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;收盘价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;涨跌幅&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;background-color:yellow;"&gt;溢价率↑&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;双低值&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113681" target="_blank"&gt;113681&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;镇洋转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;133.691&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.00%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;-0.75%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;132.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113062" target="_blank"&gt;113062&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;常银转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;122.302&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;0.66%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.19%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;122.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123243" target="_blank"&gt;123243&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;严牌转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;152.090&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-3.67%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.19%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;152.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113042" target="_blank"&gt;113042&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;上银转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.113&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;0.16%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.61%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.72&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113631" target="_blank"&gt;113631&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;皖天转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;122.107&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;1.96%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.61%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;122.72&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;div style="font-size:12px; width:400px;margin-top:10px;font-weight:bolder;"&gt;当日双低前5&lt;/div&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;tdead&gt;&lt;/tdead&gt;&lt;table style="width:400px;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债代码&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;转债名称&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;收盘价&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;涨跌幅&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;溢价率&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;background-color:yellow;"&gt;双低值↑&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/127061" target="_blank"&gt;127061&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;美锦转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;79.497&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-0.74%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;4.19%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;83.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113691" target="_blank"&gt;113691&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;和邦转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;93.375&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:green;"&gt;-0.86%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;13.18%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;106.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113042" target="_blank"&gt;113042&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;上银转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.113&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;0.16%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;0.61%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;112.72&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/123107" target="_blank"&gt;123107&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;温氏转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;109.000&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;0.61%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;4.52%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;113.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;&lt;a href="https://www.jisilu.cn/data/convert_bond_detail/113052" target="_blank"&gt;113052&lt;/a&gt;&lt;/td&gt;&lt;td nowrap="" style="text-align:center;border-collapse:collapse;border:1px solid #ccc;"&gt;兴业转债&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;109.488&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;color:red;"&gt;0.93%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;6.89%&lt;/td&gt;&lt;td nowrap="" style="text-align:right;border-collapse:collapse;border:1px solid #ccc;"&gt;116.38&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+
+</description><link>https://www.jisilu.cn/question/528310</link><guid isPermaLink="false">https://www.jisilu.cn/question/528310</guid><pubDate>Wed, 30 Dec 2026 14:06:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>投资提醒</category><category>其他</category></item><item><title>皖天然气降利润了</title><description>&lt;a href="http://static.cninfo.com.cn/finalpage/2026-12-31/1225756646.PDF" rel="noopener noreferrer nofollow" target="_blank"&gt;http://static.cninfo.com.cn/finalpage/2026-12-31/1225756646.PDF&lt;/a&gt;&lt;br&gt;
+&lt;br&gt;
+公司近日收到安徽省发展和改革委员会《安徽省发展改革委关于调整省内天然气管道运输价格等有关事项的通知》（皖发改价格〔2026〕685 号，以下简称“《通知》”）。现将《通知》涉及公司的主要内容及对公司的影响公告如下：&lt;br&gt;
+一、通知主要内容&lt;br&gt;
+（一）省内管输价格按天然气管道运输距离划分为两个价区，70 公里以内为一价区，执行 0.136 元/立方米价格，70 公里（含）以上为二价区，执行0.17元/立方米价格。&lt;br&gt;
+&lt;br&gt;
+二、对公司的影响&lt;br&gt;
+按照《通知》规定，公司自 2027 年 1 月 1 日起执行上述省内管输价格。经初步预计，本次管输价格调整预计减少公司未来年度营业收入约7400 万元/年，&lt;strong&gt;减少利润总额约 7400 万元/年&lt;/strong&gt;。上述数据为预估数据，具体影响以长输管线业务实际输售气量为准&lt;br&gt;
+&lt;br&gt;
+感觉利润随管输费下调，每况愈下啊&lt;br&gt;
 &lt;br&gt;
 &lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261229/47e4ff6fe1306084e09e2e4b2a8d16f7.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261229/47e4ff6fe1306084e09e2e4b2a8d16f7.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;br&gt;
-&lt;br&gt;
-海富通可转债511180，自12月15日以来，赎回份额1.9亿份，大约21亿；&lt;br&gt;
-&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261229/dff905e4c298f36abc4a4cd5f75fe475.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261229/dff905e4c298f36abc4a4cd5f75fe475.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/e066d10ba2852b72db6b3ca0f49f4690.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/e066d10ba2852b72db6b3ca0f49f4690.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
@@ -317,10 +220,54 @@
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/528258</link><guid isPermaLink="false">https://www.jisilu.cn/question/528258</guid><pubDate>Tue, 29 Dec 2026 05:40:00 GMT</pubDate><dc:creator>高开高走</dc:creator><category>511380</category><category>可转债ETF</category><category>债券/可转债</category></item><item><title>我已经有点生气了，再跌我要更生气了</title><description /><link>https://www.jisilu.cn/question/528250</link><guid isPermaLink="false">https://www.jisilu.cn/question/528250</guid><pubDate>Tue, 29 Dec 2026 02:55:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>债券/可转债</category></item><item><title>现在的转债跌的真狠</title><description>会不会再出现80元几十只？
+</description><link>https://www.jisilu.cn/question/528303</link><guid isPermaLink="false">https://www.jisilu.cn/question/528303</guid><pubDate>Wed, 30 Dec 2026 10:41:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>皖天然气</category><category>皖天转债</category><category>股票</category></item><item><title>假如永泰能源退市你愿意出多少钱买？</title><description>看公司现金流还可以，有矿，主营电力和煤炭，感觉资产还有一定价值，有跟踪过的老师说说吗？
 
 
-</description><link>https://www.jisilu.cn/question/528202</link><guid isPermaLink="false">https://www.jisilu.cn/question/528202</guid><pubDate>Mon, 28 Dec 2026 01:52:00 GMT</pubDate><dc:creator>股市笨笨</dc:creator><category>其他</category></item><item><title>三房巷拍卖：精心设计的力保上市公司的方案</title><description>三房巷这一轮股权拍卖，有一个很容易看懂的算账逻辑：拍卖挂拍对价0.68元，叠加买受人额外承担、定向归还上市公司关联占用款的1.1元，合计1.78元。单纯看股权的综合成本，这个价位本身具备成交基础，如果只是简单把股份按1.78元整体打包处置，理论上也能找到接盘方。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528301</link><guid isPermaLink="false">https://www.jisilu.cn/question/528301</guid><pubDate>Wed, 30 Dec 2026 07:51:00 GMT</pubDate><dc:creator>laoshihao</dc:creator><category>其他</category></item><item><title>股市该涨了</title><description>市场已经非常悲观，这就是底。昨天晚上国资委的消息非常重要，改变了游戏规则，是导火索。重要内容如下：进一步强化考核引领，对稳市工作取得积极成效的，在中央企业负责人经营业绩考核中给予加分奖励；因稳市工作对经济效益、资产负债率等考核指标产生负面影响的，在考核评价中予以剔除。坚持包容审慎监管，对忠实勤勉、未牟私利前提下，股票回购增持可能产生的损失给予客观评价
+
+
+</description><link>https://www.jisilu.cn/question/528296</link><guid isPermaLink="false">https://www.jisilu.cn/question/528296</guid><pubDate>Wed, 30 Dec 2026 05:15:00 GMT</pubDate><dc:creator>ygrdgd5</dc:creator><category>其他</category></item><item><title>风险警示：A股斩杀线来了！</title><description>请各位低风险投资者，红利爱好者，攒股银行收息者向身边投资者普及A股2元斩杀线，主动拒绝参与概念炒作，参与低价股炒作，参与亏损股抄作！2元为A股斩杀线，一旦连续20个交易日低于1元，将直接退市！参与者血本无归！
+
+
+</description><link>https://www.jisilu.cn/question/528276</link><guid isPermaLink="false">https://www.jisilu.cn/question/528276</guid><pubDate>Tue, 29 Dec 2026 13:24:00 GMT</pubDate><dc:creator>gukuaijia</dc:creator><category>其他</category></item><item><title>绿地控股会退市吗？</title><description>绿地控股现在0.670元/股，前三大股东控股筹码72.25％，二三股东是上海国资合计持有46.37％，如果退市对股市、债市会不会引发系统性风险，“蔚为大观”。
+
+
+</description><link>https://www.jisilu.cn/question/528251</link><guid isPermaLink="false">https://www.jisilu.cn/question/528251</guid><pubDate>Tue, 29 Dec 2026 03:10:00 GMT</pubDate><dc:creator>秀起之汤</dc:creator><category>其他</category></item><item><title>为什么价值投资要轮动</title><description>亚利桑那州立大学金融学教授Bessembinder 统计了美股近百年近三万只股票，发现一个刺眼的事实：96% 的公司终身净财富创造为零。扣掉买国债能拿到的收益后，全部正的净增量几乎都来自最顶层的 3.7%。终身跑赢国债的公司有 41%，但大部分只是小赢——真正的大赢家，是那 3.7%。&lt;br&gt;
+&lt;br&gt;
+这就是价值投资面对的真实世界：你买一只股票拿一辈子，大概率跑不赢国债，极小概率撞上那 3.7%。而事前你无法识别谁是 3.7%——这就是“普通人”的定义。&lt;br&gt;
+&lt;br&gt;
+那怎么办？轮动。&lt;br&gt;
+&lt;br&gt;
+轮动做的第一件事：截断左尾。选错了，下期换掉，不终身持有一只归零股。长持个股是“一次赌注”，赌输了终身负回报；轮动是“多次下注”，每次错了可以改。Bessembinder 的 96% 里，有很多公司是“慢慢烂掉”的——轮动让你在它烂透之前离开。&lt;br&gt;
+&lt;br&gt;
+轮动做的第二件事：收割估值修复。价值投资买的是“便宜”。便宜的东西修复到合理后，就不再便宜——安全边际消失了。这时候不换，就是拿着一个“已经不便宜”的资产，等它变贵或变烂。便宜是当期的，不是永久的。轮动就是“便宜时买，不便宜时换”，把一次性的估值修复变成可重复的收益来源。&lt;br&gt;
+&lt;br&gt;
+轮动做的第三件事：用收入端兜底。高股息组合每期拿到 5%–7% 的现金分红，扣税后仍比国债高约 3 个点。收入端先过线，资本端只需要“不崩太多”。单年总回报跑赢国债的概率约 71%，五年累计约 89%，十年约 96%——时间分散把一次大赌换成多次小赢。&lt;br&gt;
+&lt;br&gt;
+所以价值投资的轮动，不是“频繁交易”，是承认自己不知道谁是那 3.7%。既然识别不了赢家，就用“每期选便宜 + 分红可持续 + 分散 + 轮动”来替代“赌一只股票终身赢”。96% 的公司终身净财富创造为零——这个事实不支持“买入并永久持有”，它支持“每期重新选，错了就换，便宜就买，不便宜就卖”。&lt;br&gt;
+&lt;br&gt;
+价值投资要轮动，不是因为轮动能让你撞上那 3.7%，而是因为轮动能让你在 96% 的公司上不亏太多，同时靠股息和估值修复累积多次小赢——这才是普通人能拿到的、不依赖预知赢家的回报
+
+
+</description><link>https://www.jisilu.cn/question/528244</link><guid isPermaLink="false">https://www.jisilu.cn/question/528244</guid><pubDate>Tue, 29 Dec 2026 01:45:00 GMT</pubDate><dc:creator>新日月星辰</dc:creator><category>股票</category></item><item><title>一个被AI量化高频反复收割的散户在2026年的年终呐喊！～赵甲</title><description>还有四个交易日，2026年就终结了。&lt;br&gt;
+  今年损失了近10万卒，同样的指挥作战，在前几年，年年都有收成，今年却是败走麦城。&lt;br&gt;
+&lt;br&gt;
+  亏损在于时代变了，AI量化全面渗透了股市，量化高频机构可以毫秒级扫描全网数据，供需、异动，瞬间就能完成建模交易，提前把利好预期吃到了嘴，而我要等到晚上洗完澡躺在床上用肉眼去观察公众号，网站的这些数据，在速度上全处于劣势，每次进场都成了被收割的对象，还是反复的收割，好久都没有体会过盈利的开心了！&lt;br&gt;
+&lt;br&gt;
+   今年我看出了这股市有点不对劲，于是我每次只投入20多万卒作战，结果还损失了一半50%。&lt;br&gt;
+&lt;br&gt;
+  亏损以后，11月份我到了苏州上海去散心，落脚在城区的宾馆，不远处就是最繁华的商圈，大型商场内也是冷冷清清，沿街商铺跟我的家乡一样没啥人，关门转店的倒是不少，我脑子里想起了镇上开商店的亲戚，以前逢年过节生意红火，烟酒百货，利润好的很，而现在网购可以买到低价的正品，日用、酒，生鲜蔬菜，不少价格甚至比他进货价都便宜、在线上的冲击下实体小店早就不是什么刚需了！不管在哪个城市的各行各业传统模式都被冲击的七零八落，被资本降维打击。&lt;br&gt;
+&lt;br&gt;
+  过了今年就37岁了，到了人生下半程扛重担的时候，父母，孩子，样样都要多花钱了，这点本金真的经不起折腾，实在也输不起了，我在想以后到底是及时收手踏实过日子，还是在梭哈几次？&lt;br&gt;
+  内心现在还不甘离开，如果ZF能出台利益散户的规则，我还愿意像当年一样全仓一键买入。否则……！
+
+
+</description><link>https://www.jisilu.cn/question/528178</link><guid isPermaLink="false">https://www.jisilu.cn/question/528178</guid><pubDate>Sat, 26 Dec 2026 13:57:00 GMT</pubDate><dc:creator>赵甲</dc:creator><category>其他</category></item><item><title>闻泰转债进入视野了。</title><description>为什么看中闻泰转债？前提我们要理解一下荷兰的国家司法独立政策。我们还是相信欧洲的司法独立政策的，特别是荷兰。这块相关知识可以咨询相关法律人士。接下来就是基于此做出的分析，不相信荷兰司法独立的可以不用买了，买低价转债本身就是买的是财务分析和法律分析能力的。&lt;br&gt;
+    荷兰法庭只是剥夺了企业的管理权，但是没有否定企业的受益分红权利和所有权，这块也是公开的，可以自行查询。所以安世荷兰的所有权经营权还是属于闻泰科技，相反这种暂时的剥夺让荷兰安世经营的也不错，不至于像国内闻泰科技被张嚯嚯的不成样子。荷兰安世无论是将来独立还是被卖，他的价值应该也不至于70亿都收不回来。我们按照三年处理完。目前70块钱到期108。38块钱的利润。平均年利率13左右。也能接受。&lt;br&gt;
+需要说明的是，闻泰退市关我转债什么事，我只关心闻泰手上有没有可卖的资产，有荷兰安世。闻泰破产关我什么事，闻泰破产了荷兰安世卖了也得还钱。这企业破产法的规定。目前被荷兰托管也好，感谢他保护我们的荷兰安世，省的又被张先生质押抵押各种押。从此刻起，荷兰安世属于我们可转债持有人的。
+
+
+</description><link>https://www.jisilu.cn/question/528176</link><guid isPermaLink="false">https://www.jisilu.cn/question/528176</guid><pubDate>Sat, 26 Dec 2026 12:47:00 GMT</pubDate><dc:creator>charmly110</dc:creator><category>闻泰转债</category><category>*ST闻泰</category><category>其他</category></item><item><title>三房巷拍卖：精心设计的力保上市公司的方案</title><description>三房巷这一轮股权拍卖，有一个很容易看懂的算账逻辑：拍卖挂拍对价0.68元，叠加买受人额外承担、定向归还上市公司关联占用款的1.1元，合计1.78元。单纯看股权的综合成本，这个价位本身具备成交基础，如果只是简单把股份按1.78元整体打包处置，理论上也能找到接盘方。&lt;br&gt;
 &lt;br&gt;
 但现实没有这么简单。这部分拍卖价款归属三房巷集团，而集团债务盘根错节、体量巨大，包含国资在内的众多债权人都有清偿诉求。如果资金全部汇入集团执行分配池，就要按规则由多方瓜分，真正能够用来填平上市公司占款缺口的部分，很难足额到位。&lt;br&gt;
 &lt;br&gt;
@@ -352,87 +299,29 @@
 个人观点仅供参考。
 
 
-</description><link>https://www.jisilu.cn/question/528097</link><guid isPermaLink="false">https://www.jisilu.cn/question/528097</guid><pubDate>Thu, 24 Dec 2026 09:52:00 GMT</pubDate><dc:creator>laoxu31</dc:creator><category>光伏</category><category>通22转债</category><category>天23转债</category><category>晶澳转债</category><category>债券/可转债</category></item><item><title>人民币有贬值压力吗？</title><description>今天我学了篇文章，里面讲国际收支，包含经常项目（Current Account），资本项目（Capital Account）&lt;br&gt;
-&lt;br&gt;
-我简单理解是&lt;br&gt;
-经常项目是卖货&lt;br&gt;
-资本项目是投资&lt;br&gt;
-&lt;br&gt;
-大家说的中国商品物美价廉卖到全世界赚美元说的是经常项目，这部分是顺差的&lt;br&gt;
-而资本项目是对内对外投资，对内投资多资金流入是顺差，对外投资多资金流出就是逆差，目前是逆差状态&lt;br&gt;
-&lt;br&gt;
-豆包提供的近五年收支数据&lt;br&gt;
-&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261220/078e3370236e938bf2ea5dd67d6263d4.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261220/078e3370236e938bf2ea5dd67d6263d4.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+</description><link>https://www.jisilu.cn/question/528097</link><guid isPermaLink="false">https://www.jisilu.cn/question/528097</guid><pubDate>Thu, 24 Dec 2026 09:52:00 GMT</pubDate><dc:creator>laoxu31</dc:creator><category>光伏</category><category>通22转债</category><category>天23转债</category><category>晶澳转债</category><category>债券/可转债</category></item><item><title>三江转债快走，</title><description>持有三江转债快走，快走，快走，不要犹豫了，332的价格，跌一半都不止，倒计时已经开始了，10天后解禁期来临，不可抗拒的力量即将到来。小散快走，快走，快走，重要的事说三遍。
+
+
+</description><link>https://www.jisilu.cn/question/527774</link><guid isPermaLink="false">https://www.jisilu.cn/question/527774</guid><pubDate>Mon, 14 Dec 2026 07:16:00 GMT</pubDate><dc:creator>星辰陨落</dc:creator><category>金三江</category><category>三江转债</category><category>其他</category></item><item><title>竟然有一丝莫名的感动，虽然我没有这个转债</title><description>受航天宏图信息技术股份有限公司（以下简称“本公司”）短期资金流动性持续紧张，以及相关诉讼、票据逾期、多个银行账户被冻结等多重因素影响，为保障投资者利益，公司通过&lt;strong&gt;多渠道竭力筹措&lt;/strong&gt;付息资金。截至2026 年11 月25 日，公司已筹措足额付息资金。
+
+
+</description><link>https://www.jisilu.cn/question/527227</link><guid isPermaLink="false">https://www.jisilu.cn/question/527227</guid><pubDate>Wed, 25 Nov 2026 11:01:00 GMT</pubDate><dc:creator>luckzpz</dc:creator><category>宏图转债</category><category>债券/可转债</category></item><item><title>新年白糖、玉米、棉花等农产品回顾分析</title><description>一、一路向下的白糖&lt;br&gt;
+（1）回顾&lt;br&gt;
+糖牛后接三年熊，国内2425比上年度增产百万吨，2526（预）又比上年度增产近200万吨，理论上今年压力是比较大的。&lt;br&gt;
+但是，sr在内外双压下，5000～5500区间震荡了一年。&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261125/eb4b8c3ffc6aeeeebc7a07425ea9b32c.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261125/eb4b8c3ffc6aeeeebc7a07425ea9b32c.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
-&lt;br&gt;
-所以看起来经常项目赚的美元和资本项目投出去的美元差不多，所以收支差不多，然后外汇储备也就基本维持稳定&lt;br&gt;
-&lt;br&gt;
-看到个说法人民币要升值到5&lt;br&gt;
-我理解这两部分加起来是总的收支，目前是平衡的，不能说人民币汇率低估需要大幅升值到5&lt;br&gt;
-要是升级到5那可能两个账户都要受到冲击&lt;br&gt;
-&lt;br&gt;
-联想了一下目前qd只能申购10块钱甚至1块钱&lt;div class="aw-comment-upload-img-list"&gt;
+（2）分析&lt;br&gt;
+新年度开榨单产高，年产量（预）再增60万吨，年结余（预）翻倍。国际上预期小减产，底部反弹了一波，内外差价几乎抹平。&lt;br&gt;
+除非外是大灾，整体上27应是稳偏弱震荡。&lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/527964</link><guid isPermaLink="false">https://www.jisilu.cn/question/527964</guid><pubDate>Sun, 20 Dec 2026 09:47:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>其他</category></item><item><title>和邦转债都没人讨论吗？</title><description>除了规模大一点，股价不到2元，好像也没啥大瑕疵了吧，到期收益1.86%，溢价率12.77%，好歹也是细分化工市场龙头都没人发帖讨论。
-
-
-</description><link>https://www.jisilu.cn/question/527824</link><guid isPermaLink="false">https://www.jisilu.cn/question/527824</guid><pubDate>Tue, 15 Dec 2026 08:44:00 GMT</pubDate><dc:creator>韭浪</dc:creator><category>和邦生物</category><category>和邦转债</category><category>债券/可转债</category></item><item><title>600256 备忘录</title><description>大湖老师，鹏总 看好的强势股票。&lt;br&gt;
-技术面很好[涨的快而多，下跌幅度小]&lt;br&gt;
-买点:回调 50%/250 日均线附近有支撑/&lt;br&gt;
-风险评估:大盘处于熊市，经济危机可能...&lt;br&gt;
-&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261125/93a5eb46e48098e97a6fe4fd34a20b5c.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261125/93a5eb46e48098e97a6fe4fd34a20b5c.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;br&gt;
-&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261125/7007c67bbacdb7c2a03e89e2d4b61787.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261125/7007c67bbacdb7c2a03e89e2d4b61787.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/527216</link><guid isPermaLink="false">https://www.jisilu.cn/question/527216</guid><pubDate>Wed, 25 Nov 2026 07:50:00 GMT</pubDate><dc:creator>散户长相守</dc:creator><category>其他</category></item><item><title>创业板将在11月上旬启动强力反弹</title><description>近期创业板出现极其剧烈的下跌，市场一片哀嚎，我提点个人的不同看法。&lt;br&gt;
-大周期上，我认为26年在牛转熊的过程中。但即使牛转熊，也不会无限下跌。&lt;br&gt;
-短周期上，强力反弹将在11月上旬启动，理由如下：&lt;br&gt;
-&lt;ol&gt;&lt;li&gt;全市场的第一轮恐慌杀跌已满足时间和空间。 &lt;br&gt;
-以万得全A为参考。&lt;br&gt;
-21年末牛转熊第一波杀跌，从2021/12/10到2022/4/27日见底，经历138个自然日，跌幅29%。&lt;br&gt;
-本轮杀跌从2026年7月1日开始，如果持续到2026年11月15日，也将经历了137个自然日，仅需在上周五基础上再跌6%，即可达到29%跌幅。&lt;/li&gt;&lt;li&gt;创业板接近长期支撑线&lt;br&gt;
-创业板的长期支撑线在1950左右，距离目前跌幅仅有19%。该位置可认为是熊市的大底。牛转熊的首轮杀跌一般不会直接杀到大底，一般会在60-100月线反复，以上周五为基准，测算跌幅应当在5%以内。按目前创业板的跌速，也就是一眨眼的事。&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261031/645cd97bdda48ecf4ddf9506b3cefd0b.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261031/645cd97bdda48ecf4ddf9506b3cefd0b.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;/li&gt;&lt;li&gt;创业板再下跌估值将开始有吸引力。&lt;br&gt;
-按相对保守的股债性价比和PB估值看，创业板再下跌10%左右就会具备性价比，下跌20%左右触发极值信号。&lt;br&gt;
-———————————分割线20261128更新————————————&lt;br&gt;
-操作复盘：&lt;br&gt;
-从11月初开始看多抄底，一边买入创业板ETF和成长ETF，一边卖沽创业板ETF期权做多。&lt;br&gt;
-11月16日指数破位叠加黄仁勋事件影响，直接止损ETF现货仓位，后续主要通过持有卖沽创业板ETF期权做多。&lt;br&gt;
-截至2026年11月27日收盘，卖沽仓位盈利，但由于现货止损，本次抄底总体仍亏损。&lt;/li&gt;&lt;/ol&gt;&lt;br&gt;
-后续注意：&lt;br&gt;
-一是控制整体仓位；二是更多使用衍生品和转债工具，提高胜率；三是放低在熊市中的收益预期。&lt;br&gt;
-&lt;br&gt;
-本帖正文不再更新。&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/526422</link><guid isPermaLink="false">https://www.jisilu.cn/question/526422</guid><pubDate>Sat, 31 Oct 2026 05:27:00 GMT</pubDate><dc:creator>看世界的角度</dc:creator><category>股票</category></item><item><title>不仅仅是恒科，连沪深300也是</title><description>六年白玩&lt;div class="aw-comment-upload-img-list active"&gt;
+</description><link>https://www.jisilu.cn/question/527201</link><guid isPermaLink="false">https://www.jisilu.cn/question/527201</guid><pubDate>Wed, 25 Nov 2026 04:02:00 GMT</pubDate><dc:creator>azzipi</dc:creator><category>其他</category></item><item><title>不仅仅是恒科，连沪深300也是</title><description>六年白玩&lt;div class="aw-comment-upload-img-list active"&gt;
 &lt;a href="https://www.jisilu.cn/uploads/questions/20261018/aaca1a6c1de98e18be8b7f2822564aa4.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261018/aaca1a6c1de98e18be8b7f2822564aa4.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;div class="aw-comment-upload-img-list"&gt;
@@ -442,283 +331,272 @@
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/526033</link><guid isPermaLink="false">https://www.jisilu.cn/question/526033</guid><pubDate>Sun, 18 Oct 2026 14:45:00 GMT</pubDate><dc:creator>黑比诺葡萄酒</dc:creator><category>其他</category></item><item><title>目前而言，现金理财兼顾流动性和收益率的最好途径是什么？</title><description>最近几个月因为各种原因一直在慢慢减仓&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/526033</link><guid isPermaLink="false">https://www.jisilu.cn/question/526033</guid><pubDate>Sun, 18 Oct 2026 14:45:00 GMT</pubDate><dc:creator>黑比诺葡萄酒</dc:creator><category>其他</category></item><item><title>2026 重新出发</title><description>一个小白的碎碎念。记录一下自己的心路历程。&lt;br&gt;
 &lt;br&gt;
-原来可用资金一直留在银河证券做每日自动余额理财金自来。但是这个貌似收益率只有年化0.5%左右？&lt;br&gt;
+寻找适合自己的路，目前看或许这几条路适合。&lt;br&gt;
 &lt;br&gt;
-想问问大家如果是十来万到，几十万的资金，一般如何理财，收益率既高点，又可以随时发现机会就很方便的转成现金买入标的？？&lt;br&gt;
+一、寻找一批稳健的指数长期持有&lt;br&gt;
+自由现金流ETF、现金流ETF、红利低波ETF、红利低波50ETF、红利低波100ETF、价值100ETF&lt;br&gt;
 &lt;br&gt;
-目前看是不是只有银华日利之类的场内货基？（虽然收益率也只有年化1个点，但要十万资金一年也有1千利息，聊胜无于吧）&lt;br&gt;
+当然还有上证50、沪深300、中证500、中证1000、中证2000、科创板、创业板这些指数。&lt;br&gt;
+虽说是上层希望是慢牛，可还是不太相信能像美股一样，长牛好多年。因而，当熊市来临，这些指数腰斩的时候就是自己定投的开始，相信人性，相信这一天大概率会到来。 &lt;br&gt;
 &lt;br&gt;
-当然要是资金几百个，那肯定是去北交所，或者冲量，但是资金只有几十个肯定没啥指望&lt;br&gt;
+二、可转债轮动 &amp;amp; 微盘股轮动&lt;br&gt;
+今年开始搞起来。&lt;br&gt;
 &lt;br&gt;
-纯理财产品可能有年化2个点甚至更高的，但是流动性和收益波动性可能不尽如人意&lt;br&gt;
+三、量化基金 &amp;amp; 债券基金 （尽可能的不碰行业基金ETF）&lt;br&gt;
+国金量化多因子A 国金量化多策略A 招商量化A&lt;br&gt;
+易方达增强回报债券A&lt;br&gt;
+鹏华丰禄债券A&lt;br&gt;
+持续定投中&lt;br&gt;
+华商新趋势本来也很棒19年至今每年正收益，只可惜换了基金经理，观察中。&lt;br&gt;
 &lt;br&gt;
-当然每款产品都有适用人群，我的要求就是收益率还行，流动性好，还不麻烦&lt;br&gt;
+ 四、动量追涨 &lt;br&gt;
+教训：不要和趋势做对抗，放弃左侧交易。&lt;br&gt;
+动量追涨抄作业。&lt;br&gt;
 &lt;br&gt;
-大家有没有更好的推荐的？&lt;br&gt;
+五、价值投资（这个对自己来说可能有点难，对企业的认知不够，心态也还需磨炼）（放弃）&lt;br&gt;
+赚企业成长的钱，赚分红的钱，守株待兔赚估值提升的钱。&lt;br&gt;
+低估买，未来3年每股收益的合理估值的一半买入。&lt;br&gt;
+高估卖，未来3年每股收益的合理估值的一倍卖出。&lt;br&gt;
+分批买，分批卖。&lt;br&gt;
+放弃了，自己搞不来&lt;br&gt;
 &lt;br&gt;
-谢谢
+金句共勉&lt;br&gt;
+三知道，自己买入的时候用这个去衡量下。&lt;br&gt;
+识别情绪，控制情绪，利用情绪。&lt;br&gt;
+识别危机，利用危机。&lt;br&gt;
+确定性&amp;amp;成长性。&lt;br&gt;
+仓位和策略必须有一个要激进。
 
 
-</description><link>https://www.jisilu.cn/question/522278</link><guid isPermaLink="false">https://www.jisilu.cn/question/522278</guid><pubDate>Thu, 11 Jun 2026 10:44:00 GMT</pubDate><dc:creator>lgs11</dc:creator><category>其他</category></item><item><title>构建永久投资组合，轻松偿还房贷</title><description>本人70初生人，籍贯四川，现于江苏工作。二十多年前母亲来江苏帮我照料孩子，老家的石头水泥平顶房就此闲置，虽未塌陷但已无法居住。弟弟妹妹长期在重庆务工，近年也贷款在当地置业安家，母亲念旧，想落叶归根，前几年便到重庆与弟弟妹妹同住。念及老人辛苦一生，想为她置办一处单独安稳的住处，遂在2024年1月，于弟弟妹妹家附近贷款45万购置了一套两居室（商贷利率记得是3%多一点），毛坯总价75.2万，因是老人刚需住房，购置时未过多纠结楼市后市走势，事后发现入手后两年房价下跌近20%。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/517131</link><guid isPermaLink="false">https://www.jisilu.cn/question/517131</guid><pubDate>Mon, 05 Jan 2026 13:40:00 GMT</pubDate><dc:creator>把酒东风放纸鸢</dc:creator><category>股票</category></item><item><title>实盘记录：小女子投资成长之路-7</title><description>新的一年，重新记录投资，生活，学习，成长等各方面的小事，随意写写。&lt;br&gt;
 &lt;br&gt;
-此次房贷选择等额本金还款方式，期限22年，至2046年2月还清，目前距离还清仍有整整20年。截至目前，除2026年3月需还款2829.54元外，尚欠银行本金406261.42元。当初选择22年长期限，本是为了降低月供压力，且2024年初恰逢股市低点，也曾期盼牛市来临，能靠投资收益一次性结清房贷，免去后续烦忧。&lt;br&gt;
+今年投资目标：10%&lt;br&gt;
+转债帐户：专注可转债，精选标的，做策略。&lt;br&gt;
+股票帐户：专注国企重组概念，小市值。&lt;br&gt;
 &lt;br&gt;
-股市历经2021-2023年三年下跌后，2024、2025年牛市如期而至，上证指数重回4100点以上，可我重仓持有腾讯、消费红利、白酒等标的，始终未能赶上这波行情，属于自己的牛市迟迟未到。不少大V对2026年股市并不看淡，但也认为后续上涨过程难一帆风顺，如今我已不再奢求靠牛市一步到位还清房贷，可若每月从工资中扣款还贷，又总觉心有不甘。&lt;br&gt;
+因为连续性，标题沿用没改，大家对我也比较熟悉，就不多备注了。&lt;br&gt;
 &lt;br&gt;
-身为70后，一路苦过来，如今的自住房和些许积蓄，全靠平日省吃俭用积攒而来。岁月匆匆，转眼离退休已不远，我和妻子至今连一次长途远游都未曾有过，更别提出国看看。人生苦短，难道还要为了还贷，继续紧巴巴地过日子，每月从工资里抠钱还款吗？当然不，我想做出改变——今后的工资，包括退休后的养老金，都尽数用于生活，多安排出游，不必太过节俭，稍稍提升自己的生活品质。&lt;br&gt;
-&lt;br&gt;
-想要兼顾生活品质与房贷还款，自己的投资迟迟未达预期，那每月的房贷从何而来？长期浸泡于集思录，受@三层阁老师《百岁个人养老年金》中按月提取5000元养老金的投资组合启发，我转念一想，何不借鉴此思路，单独设立一个账户，构建专属投资组合，按月从中提取资金偿还房贷？这样一来，房贷还款不再占用工资，20年后房贷还清时，账户本金或许还能有所增值。&lt;br&gt;
-&lt;br&gt;
-带着这个想法，我重新研读了《哈利・布朗的永久投资组合》一书，还借助AI对比了股债平衡、全天候投资组合、永久组合等多种投资策略，最终认为永久组合操作简单、易落地，便开始筛选标的：长债选30年国债ETF，规模和流动性均无问题；黄金ETF择规模和日成交量最大的；现金类选短融ETF；股票类按哈利・布朗的建议，本应选覆盖全市场的ETF，A500ETF虽贴合建议，但我觉得其收益偏低，便换成了自己长期关注的自由现金流ETF和中证全指红利质量ETF，同时结合书中国际资产占比5%-10%的建议，标普500ETF成为不二之选。初步敲定标的为：长债511090、黄金518880、现金511360、股票159232（中证自由现金流ETF）、159209（中证红利质量ETF）、159655（标普500ETF）。&lt;br&gt;
-&lt;br&gt;
-上述标的中，仅518880（黄金ETF）于2013年7月成立，是唯一覆盖完整市场周期的标的，其余标的成立时间较短，无法直接回测收益。为此，我手工统计了中证全指自由现金流全收益指数（932365）、中证全指红利质量全收益指数（932315）、标普500指数2014-2025年12年的周收盘数据，518880则直接采用其周净值回测（其中159232、159209扣除0.5%年托管费及跟踪偏差费用，159655扣除1.5%年托管费及跟踪偏差费用）。测试发现，经典永久组合（股票25%、债券25%、黄金25%、现金25%），无论是否进行年度平衡或阈值偏离平衡，年化收益均达不到10%。&lt;br&gt;
-&lt;br&gt;
-于是我对组合进行改良，最终敲定0%现金组合：股票40%（159232占16%、159209占16%、159655占8%）、债券40%、黄金20%；不进行年度再平衡，设定相对偏离阈值±14%时触发再平衡。经回测，该改良组合年化收益勉强可达12%，且2014-2025年这12年间年年实现正收益，即便是市场低迷的2018年、2022年，也分别取得了0.95%、0.51%的收益。&lt;br&gt;
-&lt;br&gt;
-2026年2月27日盘中，我在一个免五佣金的证券账户中，转入待还房贷本金406261.42元，按改良组合比例买入各类资产。因511090（30年期国债ETF）单价超100元，份额颗粒较大，无法精准买入40%的比例，剩余1万元以内资金，便用511220（上证城投债ETF）代替，凑足组合比例。&lt;br&gt;
-&lt;br&gt;
-截至2026年2月27日收盘，账户持仓及占比如下：&lt;br&gt;
-债券类：511090（30年期国债ETF）1400份，占比39.58%；511220（上证城投债ETF）100份，占比0.25%，债券合计占比39.83%&lt;br&gt;
-黄金类：518880（黄金ETF）7400份，占比19.9%&lt;br&gt;
-股票类：159232（中证自由现金流ETF）47000份，占比16.04%；159209（中证红利质量ETF）50700份，占比15.98%；159655（标普500ETF）18300份，占比8.02%，股票合计占比40.04%&lt;br&gt;
-现金余额：924.04元&lt;br&gt;
-初始成本：406261.42元，盘中上涨0.09%，2026年2月底收盘持仓总资产406642.14元。&lt;br&gt;
-&lt;br&gt;
-后续规划：每月卖出股票、债券、黄金三类资产中向上偏离比例较大的标的，连同账户现金余额，凑足次月房贷还款金额，提取用于还贷。该账户为房贷专属账户，后续不再新增任何资产，仅按需取出还款资金。&lt;br&gt;
-&lt;br&gt;
-今日借集思录这块宝地，记录我的房贷还款历程，后续每月月底卖出资产提取还款金后，会更新一次账户情况；若遇资产大幅波动，达到±14%相对偏离阈值触发再平衡操作，也会额外更新一次，与各位集友一同见证。&lt;br&gt;
-&lt;br&gt;
-以下内容于2026年3月1日16:23更新：&lt;br&gt;
-&lt;br&gt;
-结合集友建议调整房贷投资组合，思路与规划详叙，恳请各位指正&lt;br&gt;
-&lt;br&gt;
-昨日发帖分享了为偿还房贷搭建的永久投资组合，有幸收到@wxhcome1987、@walkerdu等多位大佬专业又中肯的建议，在此一并致以诚挚的感谢！&lt;br&gt;
-&lt;br&gt;
-考虑到当下股、债、金均处于高位，而我的房贷为等额本金还款方式，前几年每年需偿还当前本金约8%的金额。若未来2-4年投资收益不及预期，大概率会如集友所言，陷入割肉动用本金还贷的窘境，一步踏错，后续操作便极易陷入被动。基于此，我决定听取各位集友的建议调整投资组合，以求行稳致远，但具体该如何优化，纠结了一上午，始终难以定夺。&lt;br&gt;
-&lt;br&gt;
-恰逢@wxhcome1987老师再次给出针对性建议，其中“现在的可转债就是之前的分级a、大幅折价的封闭基金、低波打新”“要降低波动，其实很简单，不用搞组合，降低仓位就行了，转债+现金（类现金）就够了”“别的品种根本控制不了回撤，牛市涨的少就不跌了，这种错觉千万不要有，谁知道能跌多少”这些观点点醒了我，让我豁然开朗。遂决定采纳老师的建议，重构转债+类现金的投资组合，兼顾低波动与房贷还款的需求。&lt;br&gt;
-&lt;br&gt;
-为做好此次组合配置，我查阅了集思录的可转债历史数据：可转债中位数价格最低点约93.13元（对应2018年底的市场冰点），高点则为本周三（2026年2月25日）创下的144.3元。并据此明确划分估值区间，具体为：低估区＜110元、合理区110-125元、均衡区125-130元、高估区＞130元。&lt;br&gt;
-&lt;br&gt;
-结合上述估值区间，我拟定了动态仓位配置比例，后续将严格执行这一纪律：&lt;br&gt;
-高估区（＞130元）：可转债30%，现金70%&lt;br&gt;
-均衡区高区（125-130元）：可转债40%，现金60%&lt;br&gt;
-均衡区低区（120-125元）：可转债50%，现金50%&lt;br&gt;
-合理区高区（115-120元）：可转债60%，现金40%&lt;br&gt;
-合理区低区（110-115元）：可转债70%，现金30%&lt;br&gt;
-低估区（＜110元）：可转债90%，现金10%（最低10%现金专款专用，仅用于还贷，此纪律坚决不可破）&lt;br&gt;
-&lt;br&gt;
-标的选择方面，可转债端我将采用多参数策略选取12只标的构建组合，策略涵盖价格、到期收益率、转股溢价率、剩余规模等指标，选债逻辑为不考虑正股质地、不剔除ST标的，坚持“烂股好债”原则，但需剔除强赎倒数最后几天、即将到期等标的。这里需向各位集友说明，参考多位大V的经验，这类策略公开后极易失效或引发跟风，因此具体策略暂不公开，还望大家见谅。&lt;br&gt;
-&lt;br&gt;
-类现金端，@wxhcome1987 老师在回帖中提到 “高级一点还可以用绝对防御转债代替一部分现金”，但我考虑到转债整体下跌时，绝对防御转债也会同步承压下跌，故未采用这一方式。原本计划选用 511360 短融 ETF 作为类现金标的，却因该标的收益表现不尽如人意，且若转债估值长期处于高位，大仓位持有这类低收益现金资产，无法实现资金的收益增强，未免可惜。最终决定选用 5 年期以内的短债类 ETF 做现金增强，标的选定 159649 华安中债1-5年国开行债券ETF、511220华泰柏瑞上证城投债 ETF（久期 2-4 年）等，这类标的流动性佳、收益稳健，且与可转债的相关度低，能有效分散组合风险，高度适配类现金资产的配置需求。账户将留存万元以下的现金，专门作为转债轮动调仓的备用金，同时兼顾每月还贷的资金支取需求。&lt;br&gt;
-&lt;br&gt;
-@wxhcome1987老师此前也提到，做投资“要更注重超额收益，以穿越牛熊”。做可转债投资，本应与集思录可转债等权指数对比看超额收益，但本次组合加入了现金仓位，以我的目前能力，暂无法跟上等权指数的走势，遂重新设定收益锚定目标：《哈利・布朗的永久投资组合》一书中提及美股组合年化收益约9%-10%，国内多位大V测算A股年化收益上限约6%-8%，我便以8%年化收益为锚点，检验本次转债+类现金组合能否达成。若能实现这一目标，便能覆盖前几年每年近8%的本金还款要求，最终实现“房贷还清，本金仍在，甚至有所增值”的期望（增值部分依托后续逐年递减的房贷还款金额实现）。&lt;br&gt;
-&lt;br&gt;
-关于本次组合能否达成8%的年化收益目标，我也做了初步的测算与复盘：我关注可转债投资已有数年，几乎每天都会看@持有封基老师的帖子，但此前一直未能摸索出可行的策略，主要以大家耳熟能详的双低转债试错为主，收益不尽如人意；近几个月才切换为当前的多参数轮动策略，期间因收益跑赢等权指数有过多次加仓，具体收益难以精准核算。从交易APP数据来看，2026年以来我的可转债仓位收益为10.35%，小幅跑赢可转债等权指数的8.82%。&lt;br&gt;
-&lt;br&gt;
-当前可转债市场处于高估区（＞130元），按既定纪律应配置可转债30%、现金70%，以此仓位测算，可转债端可贡献收益约4%，若今年市场持续高位波动，30%的转债仓位想要实现8%的整体年化收益，应无太大问题。若后续可转债价格回落，我将按纪律逐步提升转债仓位，按平均50%的转债仓位估算，我的多参数轮动策略经回测长期年化收益超20%，50%仓位下也能实现10%以上的整体收益，远超8%的锚定目标，不仅能覆盖房贷还款需求，更能实现本金保值增值的期望。&lt;br&gt;
-&lt;br&gt;
-基于以上所有的思考、测算与复盘，我计划明日早上挂单卖出原有全部持仓，严格按照当前高估区的配置纪律（可转债30%/现金70%）重新布局组合。后续我会按周或按月更新组合的实际运行情况，欢迎各位集友持续监督、批评指正，也希望能和大家一同交流学习、成长进步！&lt;br&gt;
-&lt;br&gt;
-以下为2026年11月6日更新：&lt;br&gt;
-&lt;br&gt;
-一、上周（10月30日）情况回顾&lt;br&gt;
-1、截至2026年10月30日，总资产395,587.25元，累计支取还贷资金19,140.88元，含支取总规模414,728.13元，较初始本金407,386.42元盈利7,341.71元，累计收益率1.80%，相对转债等权指数超额14.22个百分点。在指数大幅回落的环境下取得这一结果，我是满意的。&lt;br&gt;
-2、但总资产较初始本金减少11,799元，对比待还本金395,454.64元，账户仅富余132.61元。八个月下来只赚回了利息，每月应还的本金还没有赚回来，等于替银行打工，距离“贷款还完、本金还在”的目标仍有很大差距。&lt;br&gt;
-&lt;br&gt;
-二、仓位策略与执行纪律&lt;br&gt;
-1、有集友建议提高转债仓位，但当前转债价格中位数处于均衡区间高位偏上，我不敢贸然加仓，仍坚持既定规划：不做预测，等中位数回落到相应区间的中点时再加仓。原规划为：均衡区高区（125—130元）转债40%、均衡区低区（120—125元）50%、合理区高区（115—120元）60%、合理区低区（110—115元）70%、低估区（110元以下）90%。&lt;br&gt;
-2、运行中价格也可能从低区涨回高区。根据@持有封基老师的回测，转债这类低波品种靠仓位控制很难做出超额，因此仓位一旦加上去，我不打算轻易减仓：若下一阶段中位数升到130元以上，仍维持40%仓位运行。&lt;br&gt;
-3、资金纪律：最低保留10%现金，专款专用、仅用于还贷，这条底线坚决不破。&lt;br&gt;
-&lt;br&gt;
-三、加仓困境与本次调整&lt;br&gt;
-1、仅靠40%的仓位要同时实现“还完贷款、本金还在”，目前看不到希望；而每月都要提取还贷，资产在不断减少。也有集友认为，转债规模不如从前、参与的人越来越多，中位数跌至110元以下恐怕难以见到，跌到115元也不容易。若按原计划加到70%甚至90%，可能要等很久；仓位上不去，组合收益将长期低于预期。&lt;br&gt;
-2、A股及A股基金波动大，我已不再考虑；以资产配置的角度，一直想配置一点标普500境外与A股相关度低的资产，但QD基金长期溢价，下不去手。反复权衡后，最终选定南方东西精选（HK03441）港股通基金，于11月5日买入，占组合约9.2%，拟长期持有。初步设想当占比偏离15%（占组合的8.5%或11.5%）时再平衡，调整为占组合10%。&lt;br&gt;
-3、据此，今后转债加仓计划调整为：均衡区低区（120—125元）转债50%，合理区高区（115—120元）70%，合理区低区（110—115元）80%；港股/美股基金10%；现金10%（最低10%现金专款专用，仅用于还贷）。
+本帖每周持续更新……&lt;br&gt;
+免责申明：本人水平很低，持仓风险很大，本贴仅为记录使用。
 
 
-</description><link>https://www.jisilu.cn/question/518911</link><guid isPermaLink="false">https://www.jisilu.cn/question/518911</guid><pubDate>Sat, 28 Feb 2026 02:23:00 GMT</pubDate><dc:creator>清风1</dc:creator><category>其他</category></item><item><title>2026转债策略及实盘</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20260105/8c3b43923efc001f58432fae3a5ab30a.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260105/8c3b43923efc001f58432fae3a5ab30a.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
+</description><link>https://www.jisilu.cn/question/517099</link><guid isPermaLink="false">https://www.jisilu.cn/question/517099</guid><pubDate>Mon, 05 Jan 2026 07:07:00 GMT</pubDate><dc:creator>之鱼星</dc:creator><category>可转债</category><category>实盘</category><category>股票</category><category>投资</category><category>股票</category></item><item><title>2019-2029价值投资100万实验之2026</title><description>十年价值投资实验，一晃7年过去了，如今情况怎样了？&lt;br&gt;
 &lt;br&gt;
+历年收益如下：&lt;br&gt;
+2019，10%&lt;br&gt;
+2020，73%&lt;br&gt;
+2021，-8%&lt;br&gt;
+2022，-1.5%&lt;br&gt;
+2023，-10.52%&lt;br&gt;
+2024，28.19%&lt;br&gt;
+2025，21.35%&lt;br&gt;
 &lt;br&gt;
-大盘真是强，一路上涨到收盘！&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/517102</link><guid isPermaLink="false">https://www.jisilu.cn/question/517102</guid><pubDate>Mon, 05 Jan 2026 07:25:00 GMT</pubDate><dc:creator>e老实和尚</dc:creator><category>债券/可转债</category></item><item><title>**2026年K12投资帖**</title><description>光阴荏苒又一年，过去的2025年是妥妥的股市牛年：在这一年里，自己的股票账户在大幅回血，全年收益率竟然有54.56%，这是2025年1月份的时候想都不敢想的事情，也正是有占资金总量50%的股票账户这一年来的大幅回血，才弥补了期权账户严重落后指数收益的失落感。期权这一年，虽然收益率为4.58%，但主要是得益于全年指数牛市的功劳，这一丁点的收益率，就像集友对我说的那样，风险是银行存款的几十倍，牛市没吃饱，熊市要难熬。确实，风险和收益是完全不成正比的，在牛市里面，股市新手的收益率都能拉自己几条街的距离，更何况是带了高杠杆的期权市场。在年终收益率面前，虽然不亏，但也想过自己是否真不适合在这个市场里面，但心底里那个倔强的自己很快就打翻了这个念想，不打完最后一个铜板就绝不收兵！这几年30%资金总量的期权账户也已经亏到只剩裤衩了，大不了光屁股走人！总结！尽量做跟自己期权账户资金匹配的期权策略，有剩余资金方便在风险来临时做好腾挪和对冲，策略再好，也要掂量自己有没有这个资金实力。提高！还是要多学习，多看书，多请教，不能自己去感动自己，脚踏实地，认清自己的本事，踏踏实实、不急不躁，慢就是快。再出发！2026年，健康永远是第一位的财富，没有好的身体，是无法在变幻莫测、暗流涌动的市场里支撑下去的。在市场中，时刻提醒自己，心中有敬畏，眼中有清醒，脚下有准备；守住本心、稳住节奏以求行稳致远。最后，感谢一路同行不忘忙中指点的各位集友和老师，也祝愿各位集友在新的一年里平安健康，账户长红，马到成功！
-
-
-</description><link>https://www.jisilu.cn/question/516880</link><guid isPermaLink="false">https://www.jisilu.cn/question/516880</guid><pubDate>Thu, 01 Jan 2026 13:21:00 GMT</pubDate><dc:creator>绿海红鹰</dc:creator><category>实盘</category><category>其他</category></item><item><title>四年亏损31%，2026再出发，回本路漫漫</title><description>年份  年初  年末  盈亏  盈亏比例&lt;br&gt;
-2022    1882280 1634029     -248251     -13.19%&lt;br&gt;
-2023    1634029 1498510     -135519     -8.29%&lt;br&gt;
-2024    1498510 1054359     -444151     -29.64%&lt;br&gt;
-2025    1054359 1301693     247334  23.46%&lt;br&gt;
-合计  1882280 1301693     -580587     -30.84%&lt;br&gt;
+2019年本金100万，不断入金近百万，2025年底总市值356万。&lt;br&gt;
+十年十倍？&lt;br&gt;
+好难。我还差的远呢！&lt;br&gt;
+2026，起始资金356万，继续努力，争取20%收益！&lt;br&gt;
 &lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20251231/64b706a84b1fdd5ccaf5af1e0fbe716c.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251231/64b706a84b1fdd5ccaf5af1e0fbe716c.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
+持仓（1月29日）：&lt;br&gt;
+腾讯63.13%、美团0.52%，&lt;br&gt;
+茅台3.90%、五粮液4.21%、古井B2.47%、洋河2.27%，&lt;br&gt;
+分众5.29%、永新3.03%，&lt;br&gt;
+盘江3.08%、新集1.92%、博源1.84%、皖能1.06%、长江电力0.57%、华能水电0.27%，&lt;br&gt;
+医疗3.20%、自由现金流0.44%、现金流0.40%、港股红利低波0.34%，&lt;br&gt;
+转债轮动2.05%&lt;br&gt;
 &lt;br&gt;
+投资之道：&lt;br&gt;
+价值投资，赚业绩增长的钱；&lt;br&gt;
+博弈的钱，不拒绝，不追求；&lt;br&gt;
+规则套利。&lt;br&gt;
 &lt;br&gt;
-认真记录投资已经四年了，合计亏损31%，回本的路很漫长。&lt;br&gt;
-期间没有增资也没有减资，没有增资是因为亏得没有信心，没有减资是因为不想认输离场。&lt;br&gt;
-回顾2025年，没有把握住牛市，基本低仓位运行，错失回本机会。&lt;br&gt;
-展望2026年，还是有些迷茫。相比前几年，A股现在的位置上来了。加仓怕跌，不加仓怕不跌，总之感觉回本的路很难走。&lt;br&gt;
-暂时有这么几点打算：&lt;br&gt;
-1.小市值账户继续独立封闭运行，择机加仓不再减仓。&lt;br&gt;
-2.QDII方面不减仓，择机加仓。有机会就把一直不涨的证券ETF换成标普。&lt;br&gt;
-3.剩下的资金就机动管理。最不确定，也风险最大。如果继续踏空，可能继续追入可转债。如果有回调打算继续加仓股指期货；另外，也想试探下追热点，比如人民币升值和商业航天。&lt;br&gt;
-边走边看吧，希望26年继续正收益，也祝大家都赚钱。&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;/div&gt;
+投资之术：&lt;br&gt;
+&lt;br&gt;
+选择比努力更重要，可转债是对散户最友好的投资品种；&lt;br&gt;
+可转债双低（三低）轮动。&lt;br&gt;
+&lt;br&gt;
+选股&lt;br&gt;
+首重商业模式，自由现金流；&lt;br&gt;
+让历史告诉未来，&lt;br&gt;
+抄作业，&lt;br&gt;
+茅台、腾讯、分众、水电、高速公路、资源等。&lt;br&gt;
+&lt;br&gt;
+估值&lt;br&gt;
+市场的合理估值是全社会无风险收益率的反比；&lt;br&gt;
+20倍pe是市场估值中枢；&lt;br&gt;
+自由现金流折现、股息、席勒估值法。&lt;br&gt;
+&lt;br&gt;
+交易&lt;br&gt;
+买点，三年后合理估值的一半；&lt;br&gt;
+卖点，三年后合理估值的一倍；&lt;br&gt;
+分批买入，档差5%~10%；&lt;br&gt;
+分批卖出；&lt;br&gt;
+宁可错过，绝不买贵，绝不买入市盈率超过16倍的企业。&lt;br&gt;
+构建组合，不要单吊一只，&lt;br&gt;
+提前制定交易计划，严格执行，保持交易的一致性，&lt;br&gt;
+闲钱投资，不上杠杆；&lt;br&gt;
+永远满仓，重仓吃到大涨幅。&lt;br&gt;
+&lt;br&gt;
+投资感受：&lt;br&gt;
+不要轻易买，也不轻易卖。长持是结果，关键在估值。
 
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
+
+</description><link>https://www.jisilu.cn/question/516910</link><guid isPermaLink="false">https://www.jisilu.cn/question/516910</guid><pubDate>Fri, 02 Jan 2026 06:07:00 GMT</pubDate><dc:creator>xiaofeng71</dc:creator><category>其他</category></item><item><title>2026每日碎碎念</title><description>2026年1月1日&lt;br&gt;
+&lt;br&gt;
+新的一年，需要新开一帖，满足每日的絮絮叨叨。&lt;strong&gt;为了整齐，1月5日本主题设了只能本人回复，如果看到本人的碎碎念，有问题想沟通的话，请私信我就好了。&lt;/strong&gt;&lt;br&gt;
+&lt;br&gt;
+昨晚陪着姑娘跨了年，年龄大了对于这些有些无感，似乎今年元旦的氛围没有往年强烈。&lt;br&gt;
+&lt;br&gt;
+新年新气象，新的一年中的内心计划有：&lt;br&gt;
+1、保持身体健康&lt;br&gt;
+大的原则是寓身体锻炼于日常活动之中，保持锻炼常态化，比如上下班骑自行车或走路，饭后慢走，室内体操。&lt;br&gt;
+提高耐力与力量，主要是为了降低血脂和提高心肺功能，目前想到的是跑步和健身，跑步准备等脚踝再休养一段时间，过了北京最冷的时间段再从头开始。健身准备用单位的活动室的器械按照《闪电增肌》中的动作慢慢练起来。&lt;br&gt;
+眼睛越来越花了，游戏时间要控制。&lt;br&gt;
+2、保持头脑健康&lt;br&gt;
+保持学习心态。&lt;br&gt;
+将看书，学英语常态化，英语口语用多邻国，书面的每天看篇cnbc的文章。看书没有目的，投资类的今年可能会相对少看，可能主要看些科技类、人文类的。&lt;br&gt;
+视频以b站视频为主，足球、科技、跑步健身类为主。&lt;br&gt;
+财经帖子主要是雪球、集思录、微信，新闻网站是联合早报和cnbc。&lt;br&gt;
+3、投资已经总结过了，没有新意，等待vix的峰值再说。&lt;br&gt;
+&lt;br&gt;
+i茅台今日改版了，刚才上去看了看，1499的26年茅台可以9点申购了，目前屋子小，申购后没地可放，先等等吧。年份茅台在上面也有价格，是个有意思的事情。去年买的茅台如果按年份价格的话，似乎也不贵，不知道对供销尚有多大影响。看网上反馈，也不是那么好抢。&lt;br&gt;
+&lt;br&gt;
+借了点信用贷用于还信用卡、给老婆交2026年社保医保等、还老婆借款，从民生银行借了点3%利率的钱，唯一不好的是，需要现金提出来后才能用，结果今天好多网点不开门，明天再办吧。&lt;br&gt;
+&lt;br&gt;
+中午陪着老婆和姑娘吃了比格披萨，人明显比前天多，看来消费也没有那么疲软。下午去把车开出来遛遛，车钥匙受冻有点缺电，实在不行换另一把备用的。&lt;br&gt;
+&lt;br&gt;
+读书《脑机穿越--脑机接口改变人类未来》第五章 老鼠如何逃脱猫爪-感知外部世界
 
 
-</description><link>https://www.jisilu.cn/question/516716</link><guid isPermaLink="false">https://www.jisilu.cn/question/516716</guid><pubDate>Wed, 31 Dec 2025 07:53:00 GMT</pubDate><dc:creator>littlepower</dc:creator><category>股指期货</category><category>实盘</category><category>小市值</category><category>2025年终总结</category><category>股票</category></item><item><title>实盘到1000封贴</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20251211/493d43ac88c7be83142ed0fc5949fb9b.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251211/493d43ac88c7be83142ed0fc5949fb9b.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
+</description><link>https://www.jisilu.cn/question/516801</link><guid isPermaLink="false">https://www.jisilu.cn/question/516801</guid><pubDate>Thu, 01 Jan 2026 00:31:00 GMT</pubDate><dc:creator>zsy343</dc:creator><category>其他</category></item><item><title>人生好像一场马拉松</title><description>在集思录这个提倡分享互助的论坛里，投资或者人生经历本人远远不如论坛里高智商的集友，思来想去好像跑步这事我还算是入门了，要是有喜欢跑步或者想要开始跑步的集友可以一起讨论一下。大家总是说投资像一场马拉松，人生好像一场马拉松，但是我觉得马拉松远比投资甚至人生真实，全马没有奇迹，跑马这项运动太真实了，真实到人人都可以平等，这可能这也是我为什么越来越迷恋跑马的原因吧&lt;br&gt;
 &lt;br&gt;
-&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20251211/6a32b49dfb7a5aae8a48561145f15749.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251211/6a32b49dfb7a5aae8a48561145f15749.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;br&gt;
-趁着今天把期权仓位加好，开启实盘1000万之路。&lt;div class="aw-comment-upload-img-list"&gt;
+突然想起来这个帖子的初衷，其实只是想记录分享一下自己的跑步记录，有更多集友能参与跑步。跑马拉松绝对是不适合大多数人群的，跑马 全马绝对是极限运动，但是跑步这项运动应该是适合绝大多数人群的，适量的跑步运动应该是对身心有好处的，希望更多集友能适当跑步，健康无伤跑步，快乐跑步，能一直跑下去，跑得更久！&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20250521/dd0f4e69acad3d10a20c64b20afd09a7.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20250521/dd0f4e69acad3d10a20c64b20afd09a7.jpg" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/515953</link><guid isPermaLink="false">https://www.jisilu.cn/question/515953</guid><pubDate>Thu, 11 Dec 2025 07:20:00 GMT</pubDate><dc:creator>黎明飞雪</dc:creator><category>可转债</category><category>实盘</category><category>股票</category></item><item><title>稳定变富 2025年5月19，投资记录</title><description>1、套利&lt;br&gt;
-(1)基金: &lt;br&gt;
-港股小盘（161124），溢价0.49%，限购100，停车入库。&lt;br&gt;
-南方原油（501018），溢价1.22%，限购100，需申购1000其中100有效，停车入库。&lt;br&gt;
-并购重组（161123），溢价5.30%，不限购，申购10000。&lt;br&gt;
-(2)可转债打新：无&lt;br&gt;
-(3)REIT打新：无&lt;br&gt;
-(4)ETF打新：无&lt;br&gt;
-(5)股市打新：&lt;br&gt;
-A股：5月19日，深市，古麒绒材，别忘记摸奖。&lt;br&gt;
-      5月23日，沪市，中策橡胶。&lt;br&gt;
-港股：5月15日~20日，MIRXES-B，招股价23.30，1手需要2352.49港币，可10倍融资认购，计划放弃；&lt;br&gt;
-      5月15日~20日， 恒瑞医药，招股价41.45~44.05，1手需要8898.85港币，可10倍融资认购，10倍认购博一下；&lt;br&gt;
-5月19日~22日， 吉宏股分，招股价7.48~10.68，1手需要5393.85港币，可10倍融资认购；&lt;br&gt;
-5月19日~22日，派格生物医药B，招股价15.6，1手需要7878.66港币，可10倍融资认购；&lt;br&gt;
-港股打新，属于那种甜蜜的负担，打了不一定中，中了还有可能亏，没打又感觉损失很大，有点像《辟邪剑法》，割了不一定成，没割也能成，你不练还有别人练。&lt;br&gt;
-（6）其它--2025版中国龙银币&lt;br&gt;
-中国银行:预约2025年5月16日20:00至5月22日14:00，每人最多可预约2枚。&lt;br&gt;
-农业银行:预约2025年5月16日9:00至5月23日14:00，每人限预约1枚。&lt;br&gt;
-金币云商:预约2025年5月16日22:00至5月22日14:00，每位实名会员限购2枚。&lt;br&gt;
-利润:每个人可以预约5枚，几百~1000大肉。前几天吉祥文化的30克心形银币一枚可赚1000元。&lt;br&gt;
-2、可转债：&lt;br&gt;
-可转债等权指数今日+0.19%，今年来+5.68%。中位数价格120.74元，中位数转股溢价率30.7%。转债市场今日成交额为559.8亿元。&lt;br&gt;
-中位数价格距离130元有9.3元左右，距离2024年8月22日最低值104元超过16.7元左右，中高等风险。可转债仓位，占总体1层。&lt;br&gt;
-目前有9支待发转债，依据规模小、含权量高、可用1手策略、低于转股价10%的选择标准，重点关注路维光电；恒帅已经涨成买不起的样子。&lt;br&gt;
-110063，有一期下修转股化债成功的经验和0.57年到期。今日收盘111.907元，开始小幅上涨，涨0.58%，转股溢价10.65%，税后收益-4.90%，无操作。&lt;br&gt;
-127047，水华智云及其一致行动人增持公司转债和股票，权益达到5%形成举牌。问题债被举牌对公司和转债来说自然是利好，前有思创获苍南县思加物联智能合伙企业举牌，转债完成强赎，现有帝欧被举牌正股直接涨停，转债涨6.19%，转股溢价率7.3%，T+0吃点肉。&lt;br&gt;
-3、股市&lt;br&gt;
-上证收3367.58，0.12点，0.00%，深证收10171.09，-8.51，-0.08%，两市成交量11190亿，较上一日缩量52亿，继续小强大弱，指数虽没怎么涨，小盘股涨得不错。&lt;br&gt;
-121家涨停，较昨日68家增加53家，0家跌停，下跌：上涨为1692：3564。&lt;br&gt;
-600567，属110063的正股，收盘1.78，上涨7分，在1.70~1.79波动。5月18日融资余额4.176亿，净买入为-907万元，融券0.08万股。MACD指标底背离，红柱在0轴上方再次开始伸长；KDJ上穿5日、10日均线，回补关税战的缺口，价涨量增形态；周末出重组政策利好，ST股、低价股涨势不错，叠加宜宾纸业的涨停，造纸版块涨幅2%；看这月是否有机会冲过上一波平台的高点1.88元，是小鸡还是老鹰，飞两步。去年10月8日，当日成交10亿，其中有1.2亿为融资盘净买入，不少人套在1.90元左右，后面有两波上涨，最高点2.53元，1.9元、2.1元、2.3元为压力位。&lt;br&gt;
-603070，超跌战法，筹码高度集中，前十大股东持有占比78.6%，上市发行价9.42元，3年过去，今日收盘12.96元，2月底大宗交易价格14.4元左右，收盘时减仓一半。&lt;br&gt;
-000736，中交集团唯一地产上市公司，今年披星带帽，有央企背景及控股股东兜底，上涨3.26%，收4.44元，重点观注。&lt;br&gt;
-HK00357，港股全面要约，要约方海南机场，要约价10.62元，在10.32~10.46之间波动，等打新资金回笼。
-
-
-</description><link>https://www.jisilu.cn/question/509605</link><guid isPermaLink="false">https://www.jisilu.cn/question/509605</guid><pubDate>Mon, 19 May 2025 09:40:00 GMT</pubDate><dc:creator>稳定变富之路</dc:creator><category>其他</category></item><item><title>韭菜：杂货商操作记录2025至2026</title><description>历年收益：&lt;br&gt;
-2022年总市值亏损53万，其中股指期货类亏损40多万。&lt;br&gt;
-2023年总市值盈15.05万，期末总资产收益率2.8%，两年累计亏损38万。其中股指期货类当年亏18.4万。&lt;br&gt;
-2024年总市值盈25.55万，期末总资产收益率4.8%，三年累计亏损12.4万。其中衍生品当年亏39.59万，累计亏87.88万（修正）。衍生品的亏损触目惊心，大大拖累市值。&lt;br&gt;
-2025年总市值盈130.23万，期末总资产收益率23.4%，四年累计盈117.83万。其中本年衍生品盈47.88万，衍生品累计亏损缩至40万。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/509652</link><guid isPermaLink="false">https://www.jisilu.cn/question/509652</guid><pubDate>Tue, 20 May 2025 23:38:00 GMT</pubDate><dc:creator>有木石心</dc:creator><category>其他</category></item><item><title>一个韭菜的A股无脑轮动实盘（2025年重新出发）</title><description>2021匆匆走了，不给你停下来总结的机会，2022匆匆来了，不管你是否准备好迎接它的到来。&lt;br&gt;
+2022匆匆走了，不给你停下来总结的机会，2023匆匆来了，不管你是否准备好迎接它的到来。&lt;br&gt;
+2023匆匆走了，不给你停下来总结的机会，2024匆匆来了，不管你是否准备好迎接它的到来。&lt;br&gt;
+2024匆匆走了，不给你停下来总结的机会，2025匆匆来了，不管你是否准备好迎接它的到来。&lt;br&gt;
+2025匆匆走了，不给你停下来总结的机会，2025匆匆来了，不管你是否准备好迎接它的到来。&lt;br&gt;
+新年新气象，继续原帖记录自己的韭菜生活。&lt;br&gt;
 &lt;br&gt;
-2025年：仍乐观积极，持仓分为三大类：&lt;br&gt;
-一是股票类，以港股、美股、B股长持为主，A股主要是门票。&lt;br&gt;
-二是转债类，摊大饼为主，当前有40多支。&lt;br&gt;
-三是衍生品类，多头为股指期货，用期权对冲部分下跌风险。&lt;br&gt;
-主要想法：股票以抄作业为主，转债尝试积极交易，其他边作边学。&lt;br&gt;
-股票类有：A股有中国巨石、TCL科技、京东方A等等，B股有京东方B､杭汽轮B，港美股有腾讯、快手、长和、美团、中移动、华能国际、联邦制药、绿叶制药、可口可乐。可转债大饼以三低为主，有的跌成了低价债。衍生品目前是1手IC，1张MO买沽，1张MO卖沽用来降低买沽的成本。&lt;br&gt;
-&lt;br&gt;
-2026年：目前持仓仍是三大类，大A以转债为主，股票大头在港股，衍生品只持有1手IM。人说学会套利、富足一生，年中尝试了一段时间ETF套利，可是一直不得其法，以亏损告终，期望2026年在套利方面有所收获。&lt;br&gt;
-&lt;br&gt;
-希望新的一年财源广进，万事胜意！
-
-
-</description><link>https://www.jisilu.cn/question/504594</link><guid isPermaLink="false">https://www.jisilu.cn/question/504594</guid><pubDate>Tue, 31 Dec 2024 13:23:00 GMT</pubDate><dc:creator>蓝河谷</dc:creator><category>可转债</category><category>股指期货</category><category>期权</category><category>港股</category><category>债券/可转债</category></item><item><title>eflikai第一个十年尾声,业绩总结,--我双手插兜，不知道什么叫做对手--下个十年私募见</title><description>最近看了一下自己的业绩，看了一下外面的业绩，自信心有点爆炸，以下说的每句话都带有狂妄之感。。。提前告知,不喜可关闭看其他贴。&lt;br&gt;
-&lt;br&gt;
+2019年底持仓：&lt;br&gt;
 &lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20230423/08fc7a2f4ca0e41627c19d8d8617d514.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20230423/08fc7a2f4ca0e41627c19d8d8617d514.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20220104/5f1879913d30c5afea70896f78a28a0a.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20220104/5f1879913d30c5afea70896f78a28a0a.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
-先用一个，去年11月24日在国金证券新开的一个专做套利的账户资金曲线镇楼。5个月，收益14.49%跑赢上证6.8%，中途最大连续回撤3.8%，收益回撤比3.8 &lt;br&gt;
-绝对收益不高，相对收益尚可，回撤幅度完美。&lt;br&gt;
 &lt;br&gt;
-十年还剩半年时间，吹一吹我双手插兜，不知道什么叫做对手的业绩&lt;br&gt;
+2020年底持仓：&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20220104/179d2d2321e8af1f5dfddf7c5d8629d2.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20220104/179d2d2321e8af1f5dfddf7c5d8629d2.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
 &lt;br&gt;
-一. 十年低风险投资70倍收益（预计年底至少能做到80+）&lt;br&gt;
-    相当于净值法算就是70的净值，我感觉光这一点就已经不知道什么叫做对手了。但是我还要狂妄一点说，这个收益是做低风险投资赚的，这一点市场上应该少有。&lt;br&gt;
 &lt;br&gt;
-二.十年无亏损，低回撤，资金曲线完美&lt;br&gt;
-     按年是无回撤，最差的是2018年年化5%，第二差的是2022年年化22%，其余年份都是高收益。&lt;br&gt;
-     按月是低回撤，2022年2-4月底连续回撤大约6%，之后按月连续盈利，一年之中经常是连续数月，十几个月的稳步上升，少数几个月的回撤幅度也比较小。&lt;br&gt;
-     然后和别人聊天的时候我说如果我做私募，要把夏普值先做到好看，起码做到3的样子，在这个基础上承担风险追求收益。我没意识到这个口气有多大，后来我才知道，市面上2以上的产品都没有多少。主流产品很多只有1.3,1.7就被被认为很好的了。 有点-_-||&lt;br&gt;
+2021年底持仓：&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20220104/0723a05a222ee9616b73453271206327.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20220104/0723a05a222ee9616b73453271206327.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
 &lt;br&gt;
-三.股票基本面投资，股票交易胜率&lt;br&gt;
-    我经常喜欢跟人说我股票也做的好，属于深度基本面研究不择时，之前门票打新的几个阶段长期轮动持有2-4股票。十年下来14个股票交易胜率100%。以后不想再多说了，因为听我说的人多半难以理解，确实有点运气吧，强调这个胜率有点口气太大了，除了巴菲特，如果说其他人有这样的胜率我也感觉不可相信-_-||。&lt;br&gt;
 &lt;br&gt;
-现在做的这么好，说出来，网上也多半有人不相信。下一个阶段准备做一个私募产品展示自己的能力。&lt;br&gt;
-初步预想：&lt;br&gt;
-1.只发一个产品，单产品以我现在投资风格和风险偏好长时间延续。不搞多产品，不做其他风险偏好的产品，不迎合市场。&lt;br&gt;
-2.保持初心，限定规模，我现在可用的策略在规模上适当放大几倍应该是没问题，初步设想以5年为限把募集金额限定在3亿。以产品投资收益优先（不为了个人提成收益扩大规模），保持低风险方向。不做大规模的平庸产品，不做赌方向的产品。做出一个完美的产品收益。&lt;br&gt;
-3.产品内容，多套利策略并行混合偏股票多头策略。控制优化理论最大损失风险范围在10%，在整个运行过程中避免亏损和浮亏。减小回撤保持高（3+）收益回撤比，在前面前提下尽力获取最大收益，并不追求中性策略，不去做完全对冲。&lt;br&gt;
+2022年底持仓：&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20221230/49d15da76d6c61713b6caaa16c7d7f1e.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20221230/49d15da76d6c61713b6caaa16c7d7f1e.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
 &lt;br&gt;
-现在还在初步谋划，但如果以入职某公司以基金经理身份发新产品或者直接某平台下发一个私募产品的话也是基本一下就可以启动了，还剩下的问题就是设定一个多久募集期，选择哪个时间点开始作为起点，对这5年一段的资金曲线会更有利。暂时没想到很多问题。 各位JSL朋友也可以帮我提一提，看我计划的这个产品还有哪些需要调整的地方，可以在下面回复或者私信我。&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;br&gt;
+2023年底持仓：&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20231229/554e7f6426541a182bf5ab5a273fdbe6.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20231229/554e7f6426541a182bf5ab5a273fdbe6.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+2024年底持仓：&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20250103/30376835dec203168181b5fd56e3f2c1.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20250103/30376835dec203168181b5fd56e3f2c1.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+2025年底持仓：&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20251231/15b85d5f5924d4faaa96b6f074b13542.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251231/15b85d5f5924d4faaa96b6f074b13542.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+开始记录炒股以来的历年战绩如下，虽然不好，但我一直在努力。&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20251231/bf271d9b2d542c671840d5c4efa13a7f.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251231/bf271d9b2d542c671840d5c4efa13a7f.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/476450</link><guid isPermaLink="false">https://www.jisilu.cn/question/476450</guid><pubDate>Sun, 23 Apr 2023 00:33:00 GMT</pubDate><dc:creator>eflikai</dc:creator><category>基金</category></item><item><title>国金证券量化交易qmt/ptrade免费开通，交易佣金优惠</title><description>1、  提供极具竞争力的佣金及交易服务vip体验。交易品种涉及：股票、基金、沪深可转债港股通等交易品种，详询&lt;strong&gt;@国金证券&lt;/strong&gt;；电话028-82741083&lt;br&gt;
-2、  &lt;strong&gt;量化交易服务&lt;/strong&gt;&lt;br&gt;
-提供&lt;strong&gt;迅投qmt&lt;/strong&gt;（支持股票、可转债、场内基金、期货、期权等品种）、&lt;strong&gt;恒生ptrade&lt;/strong&gt;、&lt;strong&gt;万得宏汇&lt;/strong&gt;等量化交易软件&lt;br&gt;
-3、  &lt;strong&gt;底仓增强策略&lt;/strong&gt;&lt;br&gt;
-国金底仓增强策略算法是一款日内回转算法。基于客户持有的股票持仓，利用机器学习等技术，根据股票横截面和时序数据做短周期预测，有概率为机构和个人投资者增厚产品收益。&lt;br&gt;
-4、  交易速度&lt;br&gt;
-提供交易服务vip体验和极速柜台，具体可私信或者电话联系&lt;br&gt;
-5、  &lt;strong&gt;融资&lt;/strong&gt;利率更优惠，支持多业务的&lt;strong&gt;线上&lt;/strong&gt;、线下&lt;strong&gt;办理&lt;/strong&gt;，为您的投资提供更多便利。&lt;br&gt;
-6、  &lt;strong&gt;选号&lt;/strong&gt;：新开户可选号，根据自己喜好&lt;strong&gt;定制资金账号&lt;/strong&gt;&lt;br&gt;
-7、  &lt;strong&gt;货币基金：0交易手续费&lt;/strong&gt;，&lt;strong&gt;赎回T+1日15点之前到账&lt;/strong&gt;。&lt;strong&gt;债券ETF：目前0交易手续费&lt;/strong&gt;，&lt;strong&gt;511360&lt;/strong&gt; T日卖出，T日可用，T+1日可取；&lt;strong&gt;T日赎回后，T+2日可用可取&lt;/strong&gt;&lt;br&gt;
-8、  选择国金开户入金且交易，还可享&lt;strong&gt;其他权益&lt;/strong&gt; &lt;br&gt;
-温馨提示：部分业务/产品为中风险或中高风险等级，适配中或中高及以上风险承受能力客户，其中融资融券交易具有财务杠杆放大效应，投资有风险，入市需谨慎&lt;br&gt;
-&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20241009/5aa4b8746c20979632dc29462effeabb.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20241009/5aa4b8746c20979632dc29462effeabb.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+</description><link>https://www.jisilu.cn/question/448040</link><guid isPermaLink="false">https://www.jisilu.cn/question/448040</guid><pubDate>Tue, 04 Jan 2022 13:08:00 GMT</pubDate><dc:creator>天地玄黄宇宙洪</dc:creator><category>其他</category></item><item><title>80后今年10W，明年100W，后年1000W！</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20260101/f74bff098291e59291103e7a31fcbbed.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260101/f74bff098291e59291103e7a31fcbbed.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
 &lt;br&gt;
-开户流程、会员服务等咨询方式：&lt;br&gt;
-私信@国金证券，或者扫码添加微信，或者点击下方链接添加微信，咨询电话028-82741083（工作日9:00-17:00均有人及时回复）&lt;br&gt;
-&lt;a href="https://work.weixin.qq.com/ca/cawcde0ede9785f32f"&gt;点我咨询&lt;/a&gt;&lt;br&gt;
+初入的新奇——朦胧的梦想——不懈的努力——逐渐的迷茫——无比的消沉——闪现的灵光——神奇的操作——无限的膨胀——慢慢的降温——接近的期许——到达的兴奋——日常的平淡——怅然的若失&lt;br&gt;
+十四年的历程，种种新奇、梦想、努力、迷茫、消沉、灵光、神奇、膨胀、降温、期许、兴奋、平淡，已成过往，曾经遥不可及的梦想，竟然已在我的脚下。&lt;br&gt;
+&lt;br&gt;
+然而辉煌过后竟然会是黯淡？为何我会觉得若有所失？也许超越一个又一个的目标，以及为了理想努力的风雨兼程，才是我最快乐的事情。&lt;br&gt;
+&lt;br&gt;
+---------------------------------------------------------------------------&lt;br&gt;
 &lt;br&gt;
 &lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20210421/ccd7c51b93de5c8f75170a6c74f7b1c4.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20210421/ccd7c51b93de5c8f75170a6c74f7b1c4.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20260101/6bac494cb8e2bc27e445f4248a0808a9.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260101/6bac494cb8e2bc27e445f4248a0808a9.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
 &lt;br&gt;
-注意事项&lt;br&gt;
-交易手续费在客户经理确认调整之后才会生效，生效前按默认佣金收取&lt;div class="aw-comment-upload-img-list"&gt;
+我的退休计划（20210517）：&lt;br&gt;
+&lt;br&gt;
+虽然现在有了一定的资金积累，但是农村出身、稳定的事业单位、无法面对亲友等等原因，让现在的我不可能辞职。况且即使有更多的时间，我也不太可能取得更好的收益。因为我认为真正的高手，应该适当远离市场，而不是沉迷于无法预测的K线的短期涨跌。&lt;br&gt;
+&lt;br&gt;
+但是我不能等到自然退休，这样会让我一生的努力毫无意义。&lt;br&gt;
+&lt;br&gt;
+实现退休计划的前提条件是，赚到足够多的钱！&lt;br&gt;
+&lt;br&gt;
+人生除了房车娃，还应该有梦想，和为实现梦想的努力拼搏！&lt;br&gt;
+人生之大幸运不过理想路上风雨兼程！&lt;br&gt;
+人生之最痛快不过能主宰自己的命运！&lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/420067</link><guid isPermaLink="false">https://www.jisilu.cn/question/420067</guid><pubDate>Wed, 21 Apr 2021 07:15:00 GMT</pubDate><dc:creator>国金证券</dc:creator><category>广告</category><category>融资融券</category><category>level 2</category><category>国金证券</category><category>开户有礼</category><category>会员服务</category><category>其他</category></item></channel></rss>
+</description><link>https://www.jisilu.cn/question/387056</link><guid isPermaLink="false">https://www.jisilu.cn/question/387056</guid><pubDate>Wed, 29 Jul 2020 03:12:00 GMT</pubDate><dc:creator>dingo49</dc:creator><category>实盘</category><category>其他</category></item><item><title>近期调整评级的转债</title><description>记录近期上调或者下调评级的转债
+
+
+</description><link>https://www.jisilu.cn/question/386853</link><guid isPermaLink="false">https://www.jisilu.cn/question/386853</guid><pubDate>Mon, 27 Jul 2020 23:12:00 GMT</pubDate><dc:creator>四季</dc:creator><category>债券/可转债</category></item><item><title>我来梳理一下现在A股的要约收购股吧</title><description>&lt;strong&gt;（主贴内容已不再更新，当前要约信息请参考最新回帖）&lt;/strong&gt;&lt;br&gt;
+最近市场和转债低迷，要约收购股却时有增加，几乎已经到了可摊大饼的程度，那我来梳理和点评一下现在的要约收购股吧：&lt;br&gt;
+先说集思录已登记的：&lt;br&gt;
+&lt;a href="https://www.jisilu.cn/data/taoligu/#cna"&gt;https://www.jisilu.cn/data/taoligu/#cna&lt;/a&gt;&lt;br&gt;
+1. 东风科技， 溢价太高，时间太久，价格不定，暂不考虑。&lt;br&gt;
+2. 中百集团， 太久无进展，风险较大，但我仍觉得希望尚存，风险收益相当。&lt;br&gt;
+3. 聚隆科技， 还有10天左右结束，折价较少，大概率全收走，但不全收可能会亏损。&lt;br&gt;
+4. 汇通能源， 还有10天左右结束，折价较少，大概率全收走，但不全收可能会亏损。&lt;br&gt;
+5. 重庆百货， 全面要约大概率通过，肉不太多。&lt;br&gt;
+6. *ST人乐，  全面要约较大概率通过，肉不太多。&lt;br&gt;
+再说几个集思录未登记的：&lt;br&gt;
+7. 哈药集团，全面要约大概率通过，已溢价，如回到要约价附近可考虑。&lt;br&gt;
+8. 人民同泰，全面要约大概率通过，已大幅溢价，如回到要约价附近可考虑。&lt;br&gt;
+9. ST康达，  公告触发全面要约收购，去年要约过的老熟人了，较大概率通过，可能会私有化退市。&lt;br&gt;
+就这些吧，欢迎补充。&lt;br&gt;
+  &lt;a href="https://www.jisilu.cn/people/%E9%BC%8E%E7%BA%A7%E5%A4%96%E6%98%9F%E4%BA%BA" class="aw-user-name" data-id="17099"&gt;@鼎级外星人&lt;/a&gt;    补充 沧州大化 （可能要约）&lt;br&gt;
+  &lt;a href="https://www.jisilu.cn/people/Stars" class="aw-user-name" data-id="49250"&gt;@Stars&lt;/a&gt;             补充 申通快递 （可能要约）&lt;br&gt;
+  &lt;a href="https://www.jisilu.cn/people/mingmingniu" class="aw-user-name" data-id="148863"&gt;@mingmingniu&lt;/a&gt;   补充 金科股份 （可能要约）&lt;br&gt;
+其实我还收藏了不少可能会实施要约的股，比如顾地科技因未履行要约收购义务被证监会责令改正，但大股东估计没钱了所以一直没有下文，我都准备删自选了。&lt;br&gt;
+目前看来2-9摊个大饼，然后根据进展和折价率的情况进行高抛低吸应该是不错的策略。&lt;br&gt;
+如果你比较保守可以3、4、5、6先入一些，2、7、8、9视折价率和进展情况再买吧。
+
+
+</description><link>https://www.jisilu.cn/question/327776</link><guid isPermaLink="false">https://www.jisilu.cn/question/327776</guid><pubDate>Fri, 16 Aug 2019 02:00:00 GMT</pubDate><dc:creator>孔曼子</dc:creator><category>要约收购</category><category>套利</category></item></channel></rss>

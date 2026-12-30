@@ -1,5 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jiemian-lists-65.xml" rel="self" type="application/rss+xml" /><description>界面新闻是中国具有影响力的原创财经新媒体，以财经、商业新闻为核心，布局近40个内容频道，旗下同时拥有正午故事、箭厂视频、歪楼等数个知名新媒体品牌。 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jiemian.com/favicon.ico</url><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link></image><lastBuildDate>Wed, 30 Dec 2026 10:27:24 GMT</lastBuildDate><ttl>60</ttl><item><title>倪飞出任申启纪元CEO，明确将持续推进豆包手机</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcg_new/20250111/69/1736530026534_a700x398.jpg" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;中兴终端业务未来的两条核心主线：个人智能体（Agent）终端与游戏终端。中兴终端业务未来的两条核心主线：个人智能体（Agent）终端与游戏终端。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;陆柯言 &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jiemian-lists-65.xml" rel="self" type="application/rss+xml" /><description>界面新闻是中国具有影响力的原创财经新媒体，以财经、商业新闻为核心，布局近40个内容频道，旗下同时拥有正午故事、箭厂视频、歪楼等数个知名新媒体品牌。 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jiemian.com/favicon.ico</url><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link></image><lastBuildDate>Wed, 30 Dec 2026 17:56:31 GMT</lastBuildDate><ttl>60</ttl><item><title>从一片全国产晶圆到十万卡集群，国产GPU还要闯几关？</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/20261230/a9556c59486ddfa7716dc64b7b2d7427_a700x398.jpg" alt="图片来源：摩尔线程供图" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;在张建中看来，缩小中美AI算力差距，关键在于解决芯片供应问题。在张建中看来，缩小中美AI算力差距，关键在于解决芯片供应问题。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;徐美慧&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
+
+&lt;p&gt;三年前，摩尔线程启动了一项名为“庐山”的工程。三年后，摩尔线程创始人、董事长兼CEO张建中在台上举起了这项工程生产的第一片全国产化晶圆。&lt;/p&gt;
+
+&lt;p&gt;作为“国产GPU第一股”，摩尔线程在登陆科创板一年后，正式对外宣布全国产化“庐山”工程。&lt;/p&gt;
+
+&lt;p&gt;12月29日至30日，摩尔线程2026 MUSA开发者大会（MDC 2026）举行。期间，摩尔线程发布旗舰级GPU MTT S6000、超节点C256、夸娥（KUAE）十万卡级智算集群方案、推理GPU MTT T1000、全功能显卡MTT S180等10余款新品与解决方案。&lt;/p&gt;
+
+&lt;p&gt;谈到为什么要建十万卡集群，张建中提到了中美之间的算力差距。“中国的应用是不缺的，”在他看来，中国在能源和基础设施方面也有优势，短板在芯片。&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;张建中表示，目前中国与美国的AI算力之比已达1:7，算力不足制约了国内大模型能力的提升，这一差距必须依靠芯片来填补。&lt;/p&gt;
+
+&lt;p&gt;“没有大规模的计算集群，就无法去训练大参数的模型。”张建中判断，明年参数量在10万亿以上的大模型才有可能跻身全球前三，训练这样一个模型需要十万张加速卡。&lt;/p&gt;
+
+&lt;p&gt;据张建中介绍，S6000原生支持FP4至FP64全精度计算，其AI算力是上一代S5000的3倍。基于S6000的SGX6000H服务器单机集成16颗芯片，同等配置下，整机训练性能是上一代的5倍。&lt;/p&gt;
+
+&lt;p&gt;C256超节点单层全互联256颗GPU，采用液冷散热与整机柜交付模式，支持模块化扩展至十万卡规模。据摩尔线程介绍，同等规模对比下，C256在Kimi K3.1 Pro训练任务中的吞吐能力可达国际旗舰超节点GBXXX NXX72的106%。&lt;/p&gt;
+
+&lt;p&gt;夸娥十万卡级智算集群方案则面向十万亿参数模型超大规模训练，集群AI总算力达240 EFLOPS，系统内存达25PB，存储容量达350PB，集群稳定性预计超95%。&lt;/p&gt;
+
+&lt;p&gt;根据现场透露的信息，京东目前已在测试S6000，并计划明年与摩尔线程共建一个十万卡集群。&lt;/p&gt;
+
+&lt;p&gt;京东集团技术委员会主席曹鹏在会上透露，今年，京东已用一万多张S5000搭建了智算集群。曹鹏回忆，起初硬件稳定性和软件适配都遇到了问题，模型测试几个小时就会出状况。经双方调试，集群后来跑完了140小时的模型训练压力测试。&lt;/p&gt;
+
+&lt;p&gt;从万卡到十万卡，芯片能否按期、足量交付，与集群能否稳定运行同样重要。&lt;/p&gt;
+
+&lt;p&gt;而这次，摩尔线程宣布全国产化“庐山”工程，贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，打通先进算力全链条国产化。&lt;/p&gt;
+
+&lt;figure class="video-focus"&gt;
+&lt;video controls="controls" preload="none" poster="https://img.jiemian.com/101/original/20261229/179853430783979000.png" src="https://v.jiemian.com/74/38/743801f0c246d7ff0a659d5494ea4c7b_3072.mp4?sign=986f0976294ed3f5705720dbdbd28b9a&amp;amp;t=6b355fe9" style="height:auto; width:100%" vid="320730" webkit-playsinline=""&gt;&amp;nbsp;&lt;/video&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+
+&lt;p&gt;张建中在现场展示的，正是“庐山”工程的第一片晶圆。他把晶圆制造、封装、散热等环节遇到的难题，比作一座座要翻过的山峰。以封装为例，工程师要反复试验，找到适合大批量生产的芯片堆叠方案。多颗高功耗芯片装进同一台服务器，散热又成了难题。&lt;/p&gt;
+
+&lt;p&gt;张建中估计，有数百家上下游企业参与其中。“只有他们跟我们一起，才能够翻越庐山当中的每一座山峰。”&lt;/p&gt;
+
+&lt;p&gt;实际上，界面新闻获悉，摩尔线程在2023年已启动供应链国产化布局。&lt;/p&gt;
+
+&lt;p&gt;在本月初的Q3业绩说明会上，张建中表示，摩尔线程对中国集成电路与人工智能产业的长远发展充满信心，坚定看好中国本土半导体产业链的发展前景。&lt;/p&gt;
+
+&lt;p&gt;为保障供应，摩尔线程需要提前向上游厂商订货并预付部分货款。三季报显示，截至9月底，公司存货与预付款项合计59.61亿元，较上年末增长逾九成。&lt;/p&gt;
+
+&lt;figure class="content-img-focus img-focus"&gt;&lt;img alt="" src="https://img.jiemian.com/101/original/20261230/3575f45912e67c7e79d0f0ec48504aa2.jpg" referrerpolicy="no-referrer"&gt;
+&lt;figcaption&gt;图片来源：摩尔线程供图&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;受对华芯片出口管制等因素影响，国内多家GPU厂商都在加快供应链国产化。&lt;/p&gt;
+
+&lt;p&gt;11月20日，天数智芯回应供应链传闻称，已与多家国内半导体供应链合作伙伴建立紧密合作关系。11月25日，壁仞接受21世纪经济报道采访时表示，公司目前从国内供应商采购芯片制造及封装服务。&lt;/p&gt;
+
+&lt;p&gt;更多芯片厂商转向国内采购后，晶圆厂能提供多少先进制程产能，直接关系到订单能否按期交付。&lt;/p&gt;
+
+&lt;p&gt;TrendForce集邦咨询12月29日发布的报告预计，2027年中国高端AI芯片出货量将达480万颗，其中国产方案占比将升至99%。不过，先进制程产能和HBM供应紧张，可能拖慢出货增速。&lt;/p&gt;
+
+&lt;p&gt;谈到算力如何走出数据中心，张建中举了程序员写代码的例子，每天调用云端大模型，要算用了多少token、花了多少钱。如果用一张显卡在自己的电脑上运行开源模型，就能省下这部分调用费。&lt;/p&gt;
+
+&lt;p&gt;此外，谈及人工智能发展路线，张建中表示，“咱们国家的人工智能发展跟某些国家的人工智能发展路线不太一样，咱们国家鼓励人工智能要普惠平权。”他认为，要将AI从数据中心搬到千家万户，应用于机器人、自动驾驶、电视及电脑等领域。&lt;/p&gt;
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15506709.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15506709.html</guid><pubDate>Wed, 30 Dec 2026 10:50:52 GMT</pubDate><dc:creator>徐美慧</dc:creator><enclosure url="https://img.jiemian.com/101/original/20261230/a9556c59486ddfa7716dc64b7b2d7427_a318x239.jpg" type="image/jpeg" /><category>硬科技</category></item><item><title>倪飞出任申启纪元CEO，明确将持续推进豆包手机</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcg_new/20250111/69/1736530026534_a700x398.jpg" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;中兴终端业务未来的两条核心主线：个人智能体（Agent）终端与游戏终端。中兴终端业务未来的两条核心主线：个人智能体（Agent）终端与游戏终端。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;陆柯言 &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
 
 &lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;12月30日，&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;据天眼查&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;APP&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;，中兴通讯旗下子公司申启纪元&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;已&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;完成工商变更，董事会结构&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;也同步&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;更新&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;：&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;谢峻石担任董事长，董事会成员&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;由&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;谢峻石、倪飞、王翔&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;组成，&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;倪飞为法定代表人，并出任CEO。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
 
@@ -311,29 +370,4 @@
 &lt;p&gt;&lt;span&gt;&lt;span&gt;这意味着，网络安全将进入AI全自动防御时代。大模型和智能体进行全自动防守，重要的事情才由人做决定。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;span&gt;&lt;span&gt;在周鸿祎看来，能不能实现全自动防御，将是衡量一家网安企业能否在AI攻击时代生存的基本指标。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15502502.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15502502.html</guid><pubDate>Wed, 30 Dec 2026 02:08:18 GMT</pubDate><dc:creator>肖芳XF</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260911/178911008198083200_a318x239.png" type="image/png" /><category>硬科技</category></item><item><title>元点机器人交付5000台，家庭机器人场景仍待验证</title><description>&lt;p&gt;当前人形机器人出货主要集中在文娱、服务等商业场景。当前人形机器人出货主要集中在文娱、服务等商业场景。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;李家琦&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
-
-&lt;p&gt;&lt;span&gt;12月29日，乐享科技旗下元点机器人在苏州举行M1五千台下线交付仪式，现场展示最后一批150台产品。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;郭人杰在媒体群访中披露，5000台M1将在12月31日前全部出货，目前已经出货且正在运转的约2000台，其余产品进入渠道后还需一两个月消化。从交付节奏看，M1在10月交付300多台，11月交付五六百台，12月约3000台，直到11月才形成规模产能。下线、出货、开机运转和进入家庭，是几个不同环节。&lt;/span&gt;&lt;/p&gt;
-
-&lt;figure class="content-img-focus"&gt;&lt;img alt="" src="https://img.jiemian.com/word/20261229/db3c7e3b044b42823ef294afd5fe925b.jpg" referrerpolicy="no-referrer"&gt;
-&lt;figcaption&gt;元点M1机器人 界面新闻记者摄&lt;/figcaption&gt;
-&lt;/figure&gt;
-
-&lt;p&gt;&lt;span&gt;M1按家庭消费场景定义，主要提供儿童陪伴、成长记录和老人看护等功能。但郭人杰告诉界面新闻等媒体记者，今年其出货中B端（企业）占90%，C端（用户）只有几百台，个人消费者试销直到11月才开始。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;这种先由机构接住产品的路径，也体现在行业出货结构中。Counterpoint Research数据显示，今年前三季度全球人形机器人出货超过3.8万台；上半年，文娱表演、数据生产与科研合计占出货量的60%以上，服务与导览约占19%。第三季度新增出货也主要来自主题乐园、旅游景点、零售和药房等场景。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;松延动力旗下小布米累计交付超过5000台，其中B端订单接近2000台。创始人姜哲源当时表示，按个人体感，B、C端销量大致各半，C端出货量更大，B端贡献的金额更高。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;机构订单先落地，并不意味着家庭市场已经同步打开。郭人杰解释，元点虽然按照家庭需求定义M1，但选择先在机构场景中验证产品，正是因为两类客户对产品的要求不同。他将这种差别概括为：“你在B端只要做好两件事就可以出货，在C端你做不好一件事就不能出货。”&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;他进一步解释，幼儿园等机构客户往往集中使用移动、拍摄等少数功能，这些功能足够稳定便可以交付；家庭用户则会同时检验交互、续航、质量和售后，其中任何一项不稳定，都会直接影响使用体验。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;元点工厂约2000平方米，目前日产能超过100台。由于工序、检测和工装尚未完全定型，产线自动化程度不高，一条产线通常需要七八十名工人，多时达到&lt;span&gt;&lt;span&gt;八九&lt;/span&gt;&lt;/span&gt;十名，多数生产环节仍由人工完成。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;乐享科技技术负责人汤进举介绍，轮式机器人的运动相对简单，双足人形机器人的运动控制则复杂得多。家庭机器人要自主、可靠运行，必须快速响应，而大模型控制存在时延。为此，元点将及时避障、敏捷反应等能力放在端侧“小脑”上，目前运动控制可达到毫秒级，部分控制达到微秒级。汤进举表示，未来端侧控制可能与大模型操作结合，但现阶段仍需在端侧投入较多精力。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;联想集团副总裁毛世杰此前接受采访时也表示，机器人运动控制已有明显进展，但认知理解和环境适应能力仍有许多问题待解。贝恩全球合伙人成鑫则认为，从投入产出比、需求迫切性和社会接受度等维度看，家庭场景目前均不占优势。&lt;/span&gt;&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15502572.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15502572.html</guid><pubDate>Wed, 30 Dec 2026 01:22:45 GMT</pubDate><dc:creator>李家琦</dc:creator><enclosure url="https://img.jiemian.com/word/20261229/db3c7e3b044b42823ef294afd5fe925b_a318x239.jpg" type="image/jpeg" /><category>硬科技</category></item></channel></rss>
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15502502.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15502502.html</guid><pubDate>Wed, 30 Dec 2026 02:08:18 GMT</pubDate><dc:creator>肖芳XF</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260911/178911008198083200_a318x239.png" type="image/png" /><category>硬科技</category></item></channel></rss>

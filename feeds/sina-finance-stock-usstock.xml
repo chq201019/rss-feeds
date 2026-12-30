@@ -1,27 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>美股|美股行情|美股新闻 - 新浪财经</title><link>https://finance.sina.com.cn/stock/usstock/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/sina-finance-stock-usstock.xml" rel="self" type="application/rss+xml" /><description>美股|美股行情|美股新闻 - 新浪财经 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Wed, 30 Dec 2026 10:28:03 GMT</lastBuildDate><ttl>60</ttl><item><title>甲骨文借款最高160亿美元，用于购买OpenAI的Jalapeño芯片</title><description>&lt;p&gt;　　这是 OpenAI 定制设计芯片的首笔融资。OpenAI 的合作伙伴博通将向&lt;span id="usstock_ORCL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/ORCL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;甲骨文&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_ORCL"&gt;&lt;/span&gt;提供贷款。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/a615-4d745c4176a423a99beaa6406ccbaa6c.png" alt="博通首席执行官 Hock Tan 与 OpenAI 首席执行官 Sam Altman" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;博通首席执行官 Hock Tan 与 OpenAI 首席执行官 Sam Altman&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　据两名知情人士透露，甲骨文已安排借款近 &lt;strong&gt;160 亿美元&lt;/strong&gt;，用于购买 OpenAI 定制设计的数据中心芯片。这是该 AI 开发商的首笔此类融资安排。&lt;/p&gt;
-&lt;p&gt;　　知情人士称，贷款来自 OpenAI 开发 AI 芯片的合作伙伴博通。这款芯片名为 Jalapeño。&lt;/p&gt;
-&lt;p&gt;　　博通和甲骨文分别在监管文件中披露了部分贷款细节。贷款金额最高可达 &lt;strong&gt;157 亿美元&lt;/strong&gt;，可在数年内分期提取。但两家公司均未说明资金将用于购买哪些芯片。&lt;/p&gt;
-&lt;p&gt;　　Jalapeño 的目标是减少 OpenAI 对英伟达高价图形处理器的依赖。英伟达 GPU 一直占其训练和运行模型所需巨额算力支出的最大份额。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 不断上升的算力成本，也使其 IPO 面临压力。公司目前正准备上市，高管此前讨论过在春季启动 IPO。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 与博通于 6 月公布 Jalapeño。两家公司提出了雄心勃勃的计划：部署足够多的 Jalapeño 及后续代际定制芯片，使总功耗达到 &lt;strong&gt;10 吉瓦&lt;/strong&gt;。与英伟达 GPU 不同，OpenAI 的芯片专为运行 AI 模型设计，而非训练模型。&lt;/p&gt;
-&lt;p&gt;　　定制芯片项目本身成本高昂。The Information 此前报道称，该项目可能耗资约 &lt;strong&gt;1800 亿美元&lt;/strong&gt;，而 OpenAI 如何为项目融资一直存在障碍。不过，如果成功，OpenAI 或许能够获得比英伟达芯片更便宜的算力，从而缩小亏损。英伟达 GPU 的毛利率可超过 70%。&lt;/p&gt;
-&lt;p&gt;　　作为融资安排的一部分，甲骨文可能直接拥有这些芯片，再由 OpenAI 租回。&lt;/p&gt;
-&lt;p&gt;　　甲骨文采购总额可能高于贷款金额。OpenAI 和甲骨文拒绝置评，博通未回应置评请求。&lt;/p&gt;
-&lt;p&gt;　　甲骨文与 OpenAI 已有广泛合作。甲骨文承诺投入数千亿美元建设数据中心，供 OpenAI 使用。两家公司的 “星际之门” 项目正在得克萨斯州、密歇根州、威斯康星州和新墨西哥州建设数据中心。其中位于得克萨斯州阿比林的一处设施已经投入运营。&lt;/p&gt;
-&lt;p&gt;　　据其中一名知情人士称，目前尚不清楚博通贷款所覆盖的 Jalapeño 芯片将进入哪个具体数据中心，但这些芯片将部署在甲骨文的设施中。另一名熟悉 OpenAI 芯片计划的人士表示，公司计划在 Jalapeño 芯片的安装地点上广泛布局。&lt;/p&gt;
-&lt;p&gt;　　The Information 此前报道称，OpenAI 正在谈判，希望将约 &lt;strong&gt;300 兆瓦&lt;/strong&gt;算力规模的 Jalapeño 芯片部署在 SB Energy 于得克萨斯州开发的数据中心内。&lt;/p&gt;
-&lt;p&gt;　　甲骨文的数据中心迄今主要使用英伟达芯片。过去几个月，甲骨文和英伟达曾分别讨论为 OpenAI 采购更多英伟达芯片提供融资，但多名知情人士表示，双方在融资性质上存在分歧。&lt;/p&gt;
-&lt;p&gt;　　甲骨文希望英伟达通过直接供应商融资提供更强的财务支持，类似于甲骨文与博通的交易。&lt;/p&gt;
-&lt;p&gt;　　但英伟达倾向于另一种方案：由外部投资者举债，并由英伟达提供信用担保。这样不会直接影响英伟达的资产负债表。&lt;/p&gt;
-&lt;p&gt;　　一名了解相关讨论的人士称，在谈判过程中的某个阶段，甲骨文告诉英伟达高管：如果英伟达不提供融资，博通会提供。目前无法确认英伟达与甲骨文谈判的最新状态，但英伟达曾为甲骨文的其他项目提供财务担保。&lt;/p&gt;
-&lt;p&gt;　　英伟达未回应置评请求。&lt;/p&gt;
-&lt;p&gt;　　甲骨文和博通几乎没有披露这笔贷款交易的更多信息。&lt;/p&gt;
-&lt;p&gt;　　甲骨文本月早些时候在证券文件中披露，公司与一家未具名供应商签订了延迟提取定期贷款协议，最高借款额为 &lt;strong&gt;157 亿美元&lt;/strong&gt;。贷款可分为多个批次，从现在到 2029 年的任何时间提取。不过文件显示，截至 11 月 30 日，甲骨文尚未提取任何资金。&lt;/p&gt;
-&lt;p&gt;　　贷款年利率为 &lt;strong&gt;5.5%&lt;/strong&gt;，低于其他芯片交易的利率。这可能是因为该交易是买卖双方之间的直接交易。甲骨文表示，贷款由 “融资设备上的第一顺位留置权” 担保；这意味着如果甲骨文违约，博通可以收回芯片。&lt;/p&gt;
-&lt;p&gt;　　博通也作出了类似披露。其在自己的文件中表示，已于 10 月签订延迟提取定期贷款协议，最高金额为 157 亿美元，用于支持一名客户 “为数据中心部署购买 AI 机架”。博通没有点名该客户。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,ORCL --&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>美股|美股行情|美股新闻 - 新浪财经</title><link>https://finance.sina.com.cn/stock/usstock/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/sina-finance-stock-usstock.xml" rel="self" type="application/rss+xml" /><description>美股|美股行情|美股新闻 - 新浪财经 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Wed, 30 Dec 2026 17:57:15 GMT</lastBuildDate><ttl>60</ttl><item><title>SpaceX据报秘密使用Anthropic模型训练Grok 访问权限已遭切断</title><description>&lt;p&gt;　　马斯克旗下SpaceX的员工秘密使用Anthropic的人工智能（AI）模型训练自家竞争性产品，直到这家Claude开发商切断了它们的访问权限。&lt;/p&gt;
+&lt;p&gt;　　SpaceX工程师一直依赖Anthropic的模型开发自动化编程等功能，并训练AI聊天机器人Grok。Anthropic在发现这一问题后向SpaceX提出抗议，切断了SpaceX及&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;员工访问其模型的权限。&lt;/p&gt;
+&lt;p&gt;　　马斯克已投入大量资源，力图使SpaceX在前沿AI模型开发领域具备与Anthropic、OpenAI、&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;竞争的实力。特斯拉也在开发自己的AI系统，用于自动驾驶等服务。&lt;/p&gt;
+&lt;p&gt;　　今年6月，SpaceX通过IPO筹资约860亿美元，这家公司的未来增长很大程度上将依赖AI。&lt;/p&gt;
+&lt;p&gt;　　马斯克尤其执着于击败Anthropic。今年早些时候，他要求Grok开发商xAI的高管超越Anthropic的Claude，并抢夺后者的客户。&lt;/p&gt;
+&lt;p&gt;　　Grok工程师利用Anthropic的模型改进自家模型已有一年多时间。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;TSLA --&gt;
 
 
 
@@ -65,15 +48,14 @@
 
 &lt;!-- 编辑姓名及工作代码 --&gt;
 
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0837773.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0837773.shtml</guid><pubDate>Wed, 30 Dec 2026 10:18:25 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>世界经济论坛创始人施瓦布称不会出席2027年达沃斯年会</title><description>&lt;p&gt;　　世界经济论坛创始人施瓦布在Neue Zuercher Zeitung上发表的一篇评论文章中表示，随着该组织进入新阶段，他将不会出席下月在瑞士阿尔卑斯山举行的达沃斯论坛。&lt;/p&gt;
-&lt;p&gt;　　“我特别高兴的是，基金会理事会于2026年12月4日一致决定，向克里斯蒂娜·拉加德提出邀请，请她出任论坛未来的领导者，”他写道。“出于对这一过渡的尊重，我和我的妻子将不会出席2027年年会。”&lt;/p&gt;
-&lt;p&gt;　　拉加德将于2月7日离开欧洲央行。多年来，外界一直认为她可能是施瓦布的继任者，但在施瓦布2025年4月突然离职后，关于她是否会接替施瓦布的猜测愈演愈烈。&lt;/p&gt;
-&lt;p&gt;　　这位前德国管理学教授在上世纪70年代初创立了该论坛，他是在一项针对其涉嫌财务不当行为的调查期间离开的。他后来被认定没有任何不当行为，但他与该组织之间的紧张关系依然存在。&lt;/p&gt;
-&lt;p&gt;　　“我并不寻求重返论坛的领导层，”施瓦布在NZZ上撰文写道。“我真心希望的是，对过去三年进行一次反思，并以相互尊重和历史准确性为基调。”&lt;/p&gt;
-&lt;p&gt;　　他没有具体说明希望通过“反思”实现哪些改变。7月，他在宣称发现日内瓦家中办公室被人安装秘密窃听装置后，针对身份不明者提起了刑事诉讼。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0568432.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyafw0568432.shtml</guid><pubDate>Wed, 30 Dec 2026 17:39:39 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>古巴驻联合国大使：遭美国打击的仓库属于古巴军方</title><description>&lt;p&gt;　　古巴驻联合国大使Ernesto Soberón Guzmán表示，遭美国军事打击的仓库属于古巴军方。&lt;/p&gt;
+&lt;p&gt;　　Soberón Guzmán表示，古巴有权自卫，并称美国没有拿出证据证明古巴构成威胁。&lt;/p&gt;
+&lt;p&gt;　　古巴希望与美国建立建设性关系，但目前没有在进行任何谈判，古巴也不会在压力下谈判。&lt;/p&gt;
+&lt;p&gt;　　该大使称，古巴从未以攻击美国为目的获取武器。&lt;/p&gt;
+&lt;p&gt;　　Soberón Guzmán表示，古巴领导人中没有人考虑流亡。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
 
 
 
@@ -117,1467 +99,17 @@
 
 &lt;!-- 编辑姓名及工作代码 --&gt;
 
-&lt;p class="article-editor"&gt;责任编辑：龙运翔 &lt;/p&gt;
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5210670.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5210670.shtml</guid><pubDate>Wed, 30 Dec 2026 10:16:38 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>一种被放弃的药物、一位Thiel门徒，以及科技与科学的美好结合</title><description>&lt;p&gt;　　在关于成熟研究人员与科技创业者如何共存的讨论日益激烈之际，一种罕见病治疗方法的复活，提供了一条潜在路径。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/ffad-0a0d7a221a92e1e6ef8d29fe9f020d8f.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　Jason Camm 是 Peter Thiel 的门徒。十多年来，他帮助这位亿万富翁寻找有前景的生物技术和科学投资。他曾投资从肽类到迷幻药等在科技精英中流行的概念。&lt;/p&gt;
-&lt;p&gt;　　但 Camm 把自己的初创公司 Beren Therapeutics 投入了截然不同的领域：超罕见的尼曼 - 皮克病 C 型（Niemann-Pick disease Type C），以及为治疗该病的药物争取 FDA 批准的漫长斗争。&lt;/p&gt;
-&lt;p&gt;　　Beren 于 2021 年从第三家持有该药物的公司 Mallinckrodt Pharmaceuticals 手中买下它。Camm 对导致 Mallinckrodt 停止研发的传统行业思维抱有他所说的 “深深的犬儒主义”。他认为自己可以做得更好。上个月，他赢得了 FDA 批准。&lt;/p&gt;
-&lt;p&gt;　　Lembaz 是 FDA 批准的首个能够延长尼曼 - 皮克病 C 型患者生命的治疗药物。这是一种遗传病，会导致胆固醇在细胞内积聚，损害大脑和其他器官。被诊断出该病的儿童通常在 25 岁前死亡；据信美国患者不足 1000 人。&lt;/p&gt;
-&lt;p&gt;　　虽然 Lembaz 预计不会像 Ozempic 那样成为重磅药物，但它确实具有现实的商业潜力。服用者必须终身用药，因此会带来持续收入。此外，Beren 还获得了一张 FDA 优先审查凭证，可用于另一种药物的加速审评。公司也可能将这张凭证以数亿美元的价格卖给希望加快药物审评的制药公司。&lt;/p&gt;
-&lt;p&gt;　　Beren 希望把从 Lembaz 中获得的经验，用于开发其他更常见疾病的治疗方法；这些疾病同样与胆固醇有关，例如阿尔茨海默病和心脏病。&lt;/p&gt;
-&lt;p&gt;　　2021 年收购该药物时，Beren 已筹集近 3000 万美元。今年 6 月，公司宣布又获得 3 亿美元融资，投资方包括 Thiel 的 Founders Fund，以及由 Marc Andreessen、Eric Schmidt 等知名投资者支持的 Narya Capital。&lt;/p&gt;
-&lt;p&gt;　　Camm 如何赢得 FDA 对 Lembaz 的批准，也可能为硅谷科学与传统医学的结合提供一种模式。这是当前科技圈最重要的话题之一。&lt;/p&gt;
-&lt;p&gt;　　随着硅谷开始关注 AI 能否在五年内治愈重大疾病，或将人类寿命延长至 150 岁，科技与科学之间的冲突也越来越多。Camm 等科技创业者反对传统做法和制度，因为它们可能抑制创新、拖慢寻找疗法的速度。而以美国国立卫生研究院（NIH）和学术医学中心为代表的科学体系，并不总是欢迎外来者的新思想，认为 “什么都可以试” 的方法可能伤害患者。&lt;/p&gt;
-&lt;p&gt;　　要让 Lembaz 获批，两个群体必须合作。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/4399-291f493fff76a379ab4f440ec02b0b5f.png" alt="Jason Camm 与拉什大学的 Elizabeth Berry-Kravis 监督首剂商业化 Lembaz 的使用。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;Jason Camm 与拉什大学的 Elizabeth Berry-Kravis 监督首剂商业化 Lembaz 的使用。&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　Camm 表示，在 2024 年 FDA 的一次关键会议上，合作的重要性显而易见。他邀请了 NIH 高级研究员、儿科医生 Forbes D． Porter，以及拉什大学医学中心儿科神经科医生 Elizabeth Berry-Kravis 参加。Porter 拥有尼曼 - 皮克病患者数据库，Berry-Kravis 则治疗过许多患者。&lt;/p&gt;
-&lt;p&gt;　　Camm 的团队介绍了如何运用机器学习分析与 Lembaz 相关的数据，并展示了初步结果。Porter 和 Berry-Kravis 则描述了他们在接受药物治疗的儿童身上看到的改善，其中一些孩子已经用药十多年。经过长时间讨论，FDA 同意 Beren 继续推进。&lt;/p&gt;
-&lt;p&gt;　　会议结束后，Camm 和同事们在室外合影留念：他们的药物也许真的能成功。Camm 回忆说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“那一刻，我认为所有人都相信了。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　&lt;strong&gt;一种药物的隐藏秘密&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　38 岁的 Camm 在英国德文郡长大，父亲是微生物学家。大学期间，他学习整骨疗法、遗传学和营养学，同时也是运动员。毕业后，他创办了一家为精英运动员优化表现的公司。第二家公司则把同样的理念带给希望改善认知功能、最大化营养和延长寿命的富裕精英。&lt;/p&gt;
-&lt;p&gt;　　一位共同朋友建议 Camm 在 Thiel 访问伦敦时与他见面。Thiel 长期关注这些话题。Camm 回忆：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我们一次都没有谈投资。我们谈的是未来会是什么样子？生物技术有什么魅力？”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　六个月后，Camm 登上飞往加利福尼亚的飞机，开始与 Thiel 合作。&lt;/p&gt;
-&lt;p&gt;　　2012 年，Camm 加入 Thiel 旗下众多投资公司之一 Thiel Capital，担任医疗健康主管，后来成为董事总经理兼首席医疗官。2023 年，他创立了规模 1 亿美元的 Thiel Bio 基金，投资 AI 生物技术和其他医疗科技公司。他表示自己仍与 Thiel Bio 有关联，但现在全部时间都投入 Beren。&lt;/p&gt;
-&lt;p&gt;　　2015 年，在一位亲近的人被诊断出神经退行性疾病之前，Camm 并没有太关注阿尔茨海默病和痴呆等疾病的投资。此后，他开始研究有哪些方法可以改变或至少延缓疾病进程。当时已有治疗症状的药物，但没有药物能够真正阻止神经元损伤。&lt;/p&gt;
-&lt;p&gt;　　Camm 认为，治疗成年痴呆患者的医生通常出于善意，但他逐渐相信，医学体系被困在若干关于阿尔茨海默病的既有理论中，而这些理论并未带来突破性药物。&lt;/p&gt;
-&lt;p&gt;　　在研究过程中，他了解到尼曼 - 皮克病 C 型有时被称为 “儿童阿尔茨海默病”，因为患病儿童会出现类似成年阿尔茨海默病患者的认知衰退和痴呆。他还发现，患儿家庭正在与科学家密切合作，推进一种名为环糊精的有前景疗法。这种化学物质曾被用作许多药物的添加剂。2000 年代，寻找尼曼 - 皮克病疗法的科学家意识到，环糊精本身也可以作为药物。&lt;/p&gt;
-&lt;p&gt;　　环糊精有许多不同版本。Camm 收购的配方在多次转手过程中经历了一系列更名。Camm 将其命名为 Lembaz，灵感来自《指环王》中一种能够维持生命的神奇面包。&lt;/p&gt;
-&lt;p&gt;　　Camm 把这些父母视为志同道合者：他们是传统医学体系之外的人，愿意为拯救濒临死亡的孩子承担风险。&lt;/p&gt;
-&lt;p&gt;　　多年来，我也一直在关注这些父母的努力，并在 2023 年出版了《我们是科学家》一书。Camm 联系了 Chris Hempel 和 Hugh Hempel 夫妇。他们的双胞胎女儿患有该病，也是美国首批通过 FDA 同情用药项目让孩子使用环糊精的家庭。该项目允许致命疾病患者使用尚未获批的药物。Camm 还通过同一项目，帮助一位患有神经退行性疾病的朋友获得了这种药物。&lt;/p&gt;
-&lt;p&gt;　　2019 年，Camm 创立 Beren。他相信该药物能够释放被困在细胞中的胆固醇，也相信从罕见病中获得的经验可能催生适用于更常见疾病的药物。Camm 回忆自己当时想：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“这里一定有一些还没有人注意到的秘密。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　&lt;strong&gt;破产与智囊团&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　2018 年，Mallinckrodt 制药宣布，一项针对尼曼 - 皮克病 C 型患者的 52 周环糊精试验失败，公司将研究结果后再决定下一步。Camm 于 2020 年联系该公司，表示希望购买这种药物，但谈判没有取得进展。&lt;/p&gt;
-&lt;p&gt;　　2020 年，Mallinckrodt 进入破产程序。2021 年 1 月，公司宣布放弃其环糊精版本。Camm 加倍努力收购。&lt;/p&gt;
-&lt;p&gt;　　到那时，家庭的经历以及 NIH 研究员 Porter 和拉什大学神经科医生 Berry-Kravis 发表的数据已经让他相信药物有效。他认为问题出在试验设计上。Mallinckrodt 愿意低价出售：2021 年 5 月，Camm 以 &lt;strong&gt;100 万美元首付款&lt;/strong&gt;、最高 &lt;strong&gt;200 万美元里程碑付款&lt;/strong&gt;以及未来特许权使用费分成的条件买下该药物。&lt;/p&gt;
-&lt;p&gt;　　收购后，Camm 联系了 Berry-Kravis 和其他使用环糊精治疗患儿的医生。Berry-Kravis 提出一个想法：虽然 Mallinckrodt 的试验只持续了一年，但她拥有多年患者用药数据。她认为，服药儿童比未服药儿童活得更久。她告诉 Camm，这种获益在 5 岁前确诊的儿童中尤其明显，而这些孩子的症状通常更严重。&lt;/p&gt;
-&lt;p&gt;　　Berry-Kravis 说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“这些小孩子很早就会死去，而我们的研究已经进行了很长时间，他们已经活过了原本预期的死亡年龄。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Camm 和 Beren 与 Berry-Kravis、Porter 合作，在全球范围内寻找所有曾治疗、研究或照护该病患者的数据。Beren 随后设计了一种利用机器学习的新型统计方法，判断服药儿童是否比未服药儿童寿命更长。&lt;/p&gt;
-&lt;p&gt;　　Camm 表示，经过多年讨论和 FDA 反馈，机构才在 2024 年同意公司提交生存分析及其他支持数据。这是最终获得 FDA 批准的关键一步。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;当患者成为专家&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　Camm 认为，未来 AI 和基因检测或许能够从出生时预测哪些儿童携带基因突变，使其病情更快恶化，而另一些儿童的衰退速度较慢。这些信息可以帮助医生决定是否推迟治疗，因为该药物可能导致严重副作用：永久性听力损失。&lt;/p&gt;
-&lt;p&gt;　　许多患儿父母告诉我，他们愿意接受这种权衡，因为最终可以通过助听器解决听力问题，而孩子能活得更久。&lt;/p&gt;
-&lt;p&gt;　　今年 9 月，Beren 与 GeneDx 建立基因测序项目，使疑似患病儿童无需经过保险流程即可立即确诊。Camm 继续推动硅谷接受这样一种理念：患者和父母不仅是被治疗者，也是专家。&lt;/p&gt;
-&lt;p&gt;　　10 月的一场神经学会议上，Beren 公布了一项研究的新数据。研究对象是一对已经服药十年的姐妹。她们的母亲 Pam Crowley Andrews 被列为共同作者之一。&lt;/p&gt;
-&lt;p&gt;　　Andrews 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“药物获批是一个里程碑，但并不意味着我们已经完成。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　11 月 FDA 批准 Lembaz 三天后，NIH 举行庆祝活动，纪念一个有些人认为可能永远不会实现的时刻。约 80 人亲自出席，包括父母、科学家、医生、企业人士和资助者，他们都在过去 20 年的胜利中发挥了作用。Berry-Kravis 因全天接诊患者未能到场。NIH 医生、首个环糊精试验的首席研究员 Porter 致祝酒词。作为最后几位发言者之一，Camm 通过 &lt;span id="usstock_ZM"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/ZM.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Zoom&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_ZM"&gt;&lt;/span&gt; 出席，情绪激动。&lt;/p&gt;
-&lt;p&gt;　　他谈到了 Lembaz，但他的话同样适用于硅谷科学的未来。&lt;/p&gt;
-&lt;p&gt;　　Camm 说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“回顾这一周，我认为我们谁都没有意识到这件事需要付出多少。没有任何事情能让我们为此做好准备。”&lt;/p&gt;
-&lt;/blockquote&gt;&lt;!-- news_keyword_pub,usstock,ZM --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0836122.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0836122.shtml</guid><pubDate>Wed, 30 Dec 2026 10:15:59 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>OpenAI的IPO会成为加州的税收意外之财吗？</title><description>&lt;p&gt;　　Anthropic 上个月的重磅 IPO 对投资者来说是一次大获成功，也让许多员工一夜暴富。加州和纽约市同样受益。&lt;/p&gt;
-&lt;p&gt;　　加州立法分析师办公室表示，此次 IPO 为加州带来了 &lt;strong&gt;10 亿美元&lt;/strong&gt;的所得税增量，这些税款由公司代表员工缴纳。纽约市审计长称，由于多名 Anthropic 员工居住在纽约，IPO 在 11 月为该市带来约 &lt;strong&gt;6000 万美元&lt;/strong&gt;的额外税收。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 自身的公开上市可能也会为投资者、员工和地方政府带来类似的意外收益。但由于 OpenAI 不同寻常的公司历史，它对税收的即时影响可能不会完全相同。&lt;/p&gt;
-&lt;p&gt;　　直到 2025 年 10 月，OpenAI 还是一家非营利研究实验室。公司没有向投资者和员工授予股权，而是发放利润参与单位；当公司最终产生收入时，这些单位会按上限兑付。这种瀑布式结构曾承诺让&lt;span id="usstock_MSFT"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MSFT.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;微软&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MSFT"&gt;&lt;/span&gt;等早期投资者获得高额回报，但也使公司上市变得更加困难。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 后来重组为公共利益公司，类似 Anthropic 以使命为导向的营利性结构。OpenAI 将这些利润参与单位转换为股权，使现任和前任员工，以及购买这些单位的投资者获得公司股票。&lt;/p&gt;
-&lt;p&gt;　　这一变化取消了原先的利润上限，并使股票价值能够随公司估值成比例增长。现任和前任员工持有公司相当大比例的股份：去年 OpenAI 估值达到 5000 亿美元时，“OpenAI 员工持股载体” 持有约 10% 的股份。&lt;/p&gt;
-&lt;p&gt;　　当 OpenAI 上市时，这些新股东无需就转换后的利润参与单位缴纳所得税，至少不会立即缴纳。相反，他们预计将在出售股票时缴纳资本利得税，而 OpenAI 很可能会在数月内限制此类出售。&lt;/p&gt;
-&lt;p&gt;　　这与 Anthropic 员工及其他公司员工在上市时面临的税单不同，原因在于股权激励的性质。Anthropic 员工获得的是限制性股票单位（RSU）。这类股票会将纳税时间推迟到归属时 ——Anthropic 通常为四年 —— 并发生 IPO 或收购等流动性事件。&lt;/p&gt;
-&lt;p&gt;　　在 Anthropic 上市时，已经归属的限制性股票单位持有人需要按股票全部价值缴纳所得税。财富管理和税务顾问表示，持有利润参与单位的 OpenAI 员工不会就股票缴纳同样的所得税。不过，从 2026 年开始，他们获得了限制性股票单位，这会在 OpenAI 上市时触发所得税预扣。&lt;/p&gt;
-&lt;p&gt;　　财富管理公司 IEQ Capital 合伙人 Jenny Kowal 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“利润参与单位通常被理解为类似于合伙企业的利润权益，在授予或归属时通常不会产生薪酬扣除。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　OpenAI 发言人拒绝就本文置评。&lt;/p&gt;
-&lt;p&gt;　　对于希望从 OpenAI IPO 中再获一笔税收红利的州和城市来说，也并非完全没有收获。当 OpenAI 员工最终出售由利润参与单位转换而来的股票时，需要缴纳长期资本利得税。联邦资本利得税率通常低于所得税：资本利得税为 20%，而所得税最高边际税率为 37%。&lt;/p&gt;
-&lt;p&gt;　　但加州对资本利得按与所得税相同的累进税率征税。此外，这些股票的成本基础很可能沿用其作为利润参与单位时的成本，这意味着应税收益可能相当可观。最终，税务机关也会对 OpenAI 股票征税。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,MSFT --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5206459.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5206459.shtml</guid><pubDate>Wed, 30 Dec 2026 10:11:51 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>AI首席执行官们将赴国会接受质询</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/3fc5-3a1a0e489302dbbe40d9d095b3fc298c.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　今年对 AI 行业来说是一连串令人震撼的时刻，最近的一幕是：12 月，英伟达首席执行官 Jensen Huang 坐在参议院小组委员会面前，承受了一连串令人难堪的提问。看起来，2027 年这类质询还会继续。&lt;/p&gt;
-&lt;p&gt;　　周二，众议院一个重要委员会宣布举行新国会的首场重磅听证。民主党控制的国会将邀请五位 AI 行业顶级高管作为明星证人：Anthropic 的 Dario Amodei、OpenAI 的 Sam Altman、Meta 的 Mark Zuckerberg、SpaceX 的 Elon Musk，以及&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;的 Sundar Pichai。&lt;/p&gt;
-&lt;p&gt;　　表面上，这场活动的基调会与对黄仁勋的交叉质询有所不同。听证由众议院能源与商业委员会主办。明年 1 月，该委员会将处于 AI 监管立法辩论的核心位置。候任主席、新泽西州民主党人 Frank Pallone 在声明中表示，听证的目的是向 “美国前沿 AI 公司” 的领导者了解，如何安全地建立 AI 的 “治理规则”。&lt;/p&gt;
-&lt;p&gt;　　尽管新闻稿语气友好，但至少可以肯定，Pallone 委员会中的部分议员很难克制通过表演式提问博眼球的冲动。此前，对黄仁勋的质询者甚至被做成了网络恶搞视频。&lt;/p&gt;
-&lt;p&gt;　　这五位首席执行官的公众好感度或许高于黄仁勋，但在近期一系列头条新闻面前，这也算不上什么优势：他们要么被报道正在为 “末日” 做准备，要么其副手在私下场合把人类称为带有侮辱性的词汇，并表示 AI 最终将取代人类。&lt;/p&gt;
-&lt;p&gt;　　周二，佛蒙特州独立参议员 Bernie Sanders 也致信同一批高管，要求他们出席自己的委员会听证。他称，“大型科技寡头似乎正在公开为末日做准备”。&lt;/p&gt;
-&lt;p&gt;　　国会还将有更多与科技相关的质询。英伟达董事会成员最早可能在 1 月出席参议院银行委员会，接受提问。民主党议员还计划调查科技公司与特朗普政府之间的关系。&lt;/p&gt;
-&lt;p&gt;　　归根结底，这些出席对科技领导者究竟有多大影响，目前很难判断。中期选举和民主党压倒性胜利之前，一位行业游说人士告诉我，监督听证可能让企业感到痛苦，但它们往往高估了实际影响。&lt;/p&gt;
-&lt;p&gt;　　新国会无疑将检验这一理论。新年伊始，AI 高管在华盛顿花费的时间可能不亚于在硅谷。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;谷歌的 “权重” 之谜&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　网络窃贼究竟从谷歌偷走了什么？周二，谷歌披露 12 月 24 日和 25 日发生入侵事件，攻击者带走了两款谷歌 AI 模型版本的 “代码副本”，即 Gemini 4 Hydrogen 和 Gemini 4 Carbon。这一问题成为互联网上最受关注的话题。&lt;/p&gt;
-&lt;p&gt;　　谷歌的声明相当模糊，引发了大量猜测：被窃取的东西到底是什么？&lt;/p&gt;
-&lt;p&gt;　　被盗代码是否包含模型的权重，也就是模型最核心的数值资产？掌握权重后，他人可以移除模型的安全限制，或自行构建模型。如果权重没有被盗，谷歌为什么不直接说明？也许公司自己也还不知道答案。在谷歌披露更多事件细节之前，这些问题不会消失。——Nick Wingfield&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;Alexandr Wang 的 “自我伤害”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　给科技高管的提醒：如果不想让公众认为你们是一群无可救药的怪人，也许就不要在私人小组场合用侮辱性词汇称呼人类，也不要表达 “科技巨头会慢慢吸走人类社会和经济的全部，就像吸食骨髓一样” 的担忧。&lt;/p&gt;
-&lt;p&gt;　　这是 Meta 首席 AI 官 Alexandr Wang 去年夏天在一场面向初创企业创始人的活动中发表的言论。《纽约时报》获得了相关录音。&lt;/p&gt;
-&lt;p&gt;　　周二下午，Wang 在 X 上道歉，称自己使用的语言 “非常愚蠢且错误”，同时表示《纽约时报》断章取义。风险投资公司 Greenoaks 创始人 Neil Mehta 也为 Wang 辩护，称这些言论是 “一场刻意练习的一部分，目的是探讨故意具有挑衅性的假设性结果”，与 AI 的未来有关。&lt;/p&gt;
-&lt;p&gt;　　目的达到了！下个月这些科技首席执行官前往华盛顿出席听证时，Wang 的言论很可能会被当面念给包括 Zuckerberg 在内的高管听，对此不必感到意外。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0829996.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0829996.shtml</guid><pubDate>Wed, 30 Dec 2026 10:09:16 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Anthropic下线秘密收集用户设备数据的争议功能</title><description>&lt;p&gt;　　Anthropic称，该 Claude 功能用于欺诈防范和识别账户滥用。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 撤回了一项会收集部分用户设备信息的功能，收集内容包括硬件、系统和网络设置。公司就未提前通知客户便上线该功能致歉。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 将其描述为 “欺诈防范测试”。该功能本月早些时候在部分 Claude 应用中运行，后被外部开发者发现，引发外界对公司缺乏透明度以及可能侵犯用户隐私的批评。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 周二在支持页面表示，12 月 15 日至 27 日期间，该功能覆盖不到 10% 的个人用户，团队版和企业版计划不包含该功能。公司称，此后已删除所收集的数据。&lt;/p&gt;
-&lt;p&gt;　　负责 Claude Code 的 Anthropic 工程师 Addy Osmani 于 12 月 29 日发帖称：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“Claude 应用中的这项系统指纹检测，我们本应更加透明地说明，而且相关代码的范围超出了实际需要。无论出于什么原因，这都完全不合适。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Anthropic 禁止位于被美国视为对手的国家（如中国和俄罗斯）的用户使用其服务。中国 AI 模型开发商一直在提取 Claude 的能力，通常通过 Claude 账户转售商获取访问权限。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 表示，这项短期功能旨在防止批量创建虚假账户并转售账户的行为。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5199774.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5199774.shtml</guid><pubDate>Wed, 30 Dec 2026 10:04:36 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>SpaceX申请FCC批准建设由605颗卫星组成的月球网络</title><description>&lt;p&gt;　　SpaceX 已向美国联邦通信委员会（FCC）申请许可，发射并运营 &lt;strong&gt;Lunarlink&lt;/strong&gt;。这是一个由 605 颗卫星组成的网络，公司称其将成为 “月球表面的通信骨干”。&lt;/p&gt;
-&lt;p&gt;　　根据申请文件，其中 &lt;strong&gt;288 颗卫星&lt;/strong&gt;将环绕月球运行，为月球表面提供连接；另外 &lt;strong&gt;317 颗卫星&lt;/strong&gt;将位于地球与月球之间的轨道，为乘坐星舰（Starship）及其他航天器往返途中的人员提供服务。&lt;/p&gt;
-&lt;p&gt;　　大部分流量将通过激光链路传输至环绕地球运行的 SpaceX 星链（Starlink）星座。申请称，部分卫星还将搭载相机，回传近乎实时的月球表面图像。&lt;/p&gt;
-&lt;p&gt;　　SpaceX 表示，Lunarlink 将降低月球任务的成本和难度。文件还提出了更长期的设想，包括月球 “质量投射器”（mass drivers），利用月球较低的重力部署计算基础设施。&lt;/p&gt;
-&lt;p&gt;　　SpaceX 申请了部分规则豁免，并敦促 FCC 尽快批准，同时表示将与美国国家航空航天局（NASA）协调。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5198010.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5198010.shtml</guid><pubDate>Wed, 30 Dec 2026 10:02:39 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Anthropic针对Opus模型的新数据政策引发反弹</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/1fba-f9a964430baebb7c83a1f0be3bffaf89.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　Anthropic 此前已因最新 AI 模型的使用限制引发争议。如今，其在 Claude Opus 5.6 上的另一项做法也引发不满：公司如何处理用户数据。&lt;/p&gt;
-&lt;p&gt;　　此前，Anthropic 向使用 Opus 系列 Claude 模型的广泛企业客户提供 “零数据保留” 保证，即模型提供商不会存储客户如何使用模型的信息。Opus 是 Anthropic 广泛提供这一选项的最强模型系列。这不仅关系到一般性的数据隐私，也因为部分客户担心，Anthropic 可能从他们的数据中学习，并复制其商业模式。&lt;/p&gt;
-&lt;p&gt;　　随着 Opus 5.6 推出，情况发生了变化。现在，对于通过 Anthropic 应用程序编程接口（API）使用该模型的客户，公司默认会将使用数据保留 &lt;strong&gt;30 天&lt;/strong&gt;。API 是让软件系统相互通信的标准接口。直接使用 Claude 应用、而非通过 API 接入的客户不会受到影响。&lt;/p&gt;
-&lt;p&gt;　　这一变化对在自身应用中使用 Anthropic 模型、并已向自家客户承诺不存储数据的软件提供商构成问题。AI 初创公司 Day.ai 的首席执行官 Christopher O’Donnell 表示，由于公司向数百家企业客户提供零数据保留政策，因此无法普遍推出搭载新版 Opus 模型的产品。客户必须单独向 Anthropic 申请，才能获得数据保留政策的例外。&lt;/p&gt;
-&lt;p&gt;　　O’Donnell 表示，像他这样的初创公司依赖最强模型来运行产品，而不断变化的数据保留政策可能削弱其竞争力。&lt;/p&gt;
-&lt;p&gt;　　总部位于纳什维尔、为企业定制软件开发的 Twin Sun 公司首席执行官 Dave Lane 表示，Anthropic 的决定标志着模型提供商的 “信任受损”。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“他们可以在几乎没有预警的情况下调整零数据保留政策，这令人担忧。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　他表示，正因如此，他建议客户不要依赖单一模型提供商。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 表示，新的数据政策对安全至关重要，能够帮助公司识别并阻断跨越多个会话、单独看可能毫无异常的复杂网络攻击。公司还重申，未经商业客户明确许可，不会使用其数据训练 Claude；并提到一项名为 “企业前沿保障”（Enterprise Frontier Safeguards）的计划，允许客户将数据加密并存储在自己的服务器上，而不是 Anthropic 的服务器。&lt;/p&gt;
-&lt;p&gt;　　此外，Anthropic 还因限制 Opus 5.6 协助训练 AI 模型及相关任务的能力而受到批评。公司同样将此举归因于安全担忧。此前，Anthropic 还因一项旨在识别违反使用政策者的测试而引发争议。&lt;/p&gt;
-&lt;p&gt;　　数据保留政策重新点燃了 Anthropic 此前面临的批评。今年 6 月，公司表示将对当时能力最强的 Mythos 和 Fable 模型要求保留数据 30 天。这导致英伟达、Palantir 和博思艾伦等公司要求 Anthropic 提供新的保证，或限制自身对 Fable 模型的使用。Palantir 的软件不提供访问缺乏零数据保留保证的 Anthropic 模型的权限，其中包括 Opus 5.6。&lt;/p&gt;
-&lt;p&gt;　　此事发生之际，开发者和企业对模型提供商可能如何从客户使用 AI 的过程中学习变得更加警惕。OpenAI 于 8 月推出一项计划，允许符合条件的企业将员工使用 OpenAI 模型时可能涉及安全问题的日志存储在企业自己的服务器上，而非 OpenAI 的服务器。Anthropic 则于 9 月推出类似的 “企业前沿保障” 计划。&lt;/p&gt;
-&lt;p&gt;　　此后，OpenAI 又预览了一项名为 “私有推理”（Private Inference）的新计划，目前正由少数客户测试。该计划本质上会在 AI 模型处理客户数据时进行加密，使 OpenAI 无法看到数据。&lt;/p&gt;
-&lt;p&gt;　　这表明 OpenAI 正在利用对 Anthropic 的批评吸引客户，类似其此前争夺市场份额的做法。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 发言人 Shane Bauer 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“企业不应被迫在使用最先进 AI 和保护知识产权之间二选一。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　他将 “私有推理” 描述为：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“在处理过程中为企业提供可验证的数据保护，使它们能够把前沿 AI 用于过去认为过于敏感的工作。”&lt;/p&gt;
-&lt;/blockquote&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfaa9349051.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfaa9349051.shtml</guid><pubDate>Wed, 30 Dec 2026 10:00:31 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>SEC在IPO前就Anthropic算力交易提出大量问题</title><description>&lt;p&gt;　　这些问题凸显了监管机构对 AI 模型开发商与云服务商之间多重关系的担忧：后者既是投资者、供应商，也是客户。&lt;/p&gt;
-&lt;p&gt;　　最新证券文件显示，美国证券交易委员会（SEC）多次要求 Anthropic 在 IPO 招股书中扩大披露，说明其算力承诺以及与云服务商的关系。&lt;/p&gt;
-&lt;p&gt;　　监管机构的问题和 Anthropic 的回复于上周公开。这凸显了监管机构的担忧：AI 模型开发商与相关公司之间存在复杂关系，这些公司既提供 AI 服务器，又进行投资、建立销售合作，同时还是开发商的客户。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 于 6 月秘密提交 IPO 申请后，必须先解决证券监管机构提出的这些问题，才能在 10 月公开 IPO 文件。&lt;/p&gt;
-&lt;p&gt;　　SEC 工作人员至少就此类算力和云服务安排提出了 &lt;strong&gt;35 条意见&lt;/strong&gt;。他们要求 Anthropic 明确说明：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;已承诺在算力方面投入多少资金；&lt;/li&gt;
-&lt;li&gt;对少数云公司的依赖程度有多高；&lt;/li&gt;
-&lt;li&gt;与 SpaceX 的云计算交易细节；&lt;/li&gt;
-&lt;li&gt;全部算力交易清单及开始提供服务的时间；&lt;/li&gt;
-&lt;li&gt;未来 12 个月需要为算力容量支付多少费用。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　　此外，SEC 还多次要求 Anthropic 披露为其提供云计算服务的&lt;span id="usstock_AMZN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亚马逊&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMZN"&gt;&lt;/span&gt;和&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;分别持有该初创公司多少股份。例如，在 6 月和 7 月，SEC 工作人员要求 Anthropic 列出其 N 类股票的持有人。该类股票主要面向战略商业伙伴，且没有投票权。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 最初拒绝披露，理由是披露规则不适用于无投票权股份。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 并未接受 SEC 的全部要求，但最终披露：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;总承诺金额为 &lt;strong&gt;9000 亿美元&lt;/strong&gt;；&lt;/li&gt;
-&lt;li&gt;其中约 &lt;strong&gt;710 亿美元&lt;/strong&gt;将在 2026 年第三季度结束后的 12 个月内到期；&lt;/li&gt;
-&lt;li&gt;另有预计超过 &lt;strong&gt;1500 亿美元&lt;/strong&gt;的潜在交易；&lt;/li&gt;
-&lt;li&gt;以及其他相关细节。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　　Anthropic 在最终招股书中还表示，如果没有公司自行设定的持股上限，亚马逊和谷歌在 IPO 后将分别持有总股本的 &lt;strong&gt;14.6%&lt;/strong&gt; 和 &lt;strong&gt;13.4%&lt;/strong&gt;。目前，亚马逊的持股上限为 12%，谷歌为 14.99%。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;AMZN --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0821408.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0821408.shtml</guid><pubDate>Wed, 30 Dec 2026 09:58:44 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美国法院叫停Kalshi、Coinbase的单只股票衍生品交易</title><description>&lt;p&gt;　　一名联邦法官下令，要求美国监管机构暂时停止批准 Kalshi、Coinbase 以及 Kraken 旗下 Bitnomial 开展单只股票永续合约交易。&lt;/p&gt;
-&lt;p&gt;　　一家联邦法院要求美国监管机构暂时停止 Kalshi、Coinbase 以及 Kraken 旗下 Bitnomial 的单只股票永续期货交易。法院正在审议一项法律挑战，以决定是否最终撤销近期获批的相关产品。&lt;/p&gt;
-&lt;p&gt;　　美国地区法院法官 Lorna Schofield 周二下令，商品期货交易委员会（CFTC）须在 &lt;strong&gt;7 天内暂停&lt;/strong&gt;批准 Kalshi、Coinbase 和 Bitnomial 提供基于单只股票的永续期货。这是一种高杠杆衍生品，没有到期日。&lt;/p&gt;
-&lt;p&gt;　　她表示，CFTC 批准此类产品 “很可能” 属于违法且越权行为；停止相关交易符合公共利益，因为该交易 “会对个人投资者和更广泛的股票市场构成重大风险”。&lt;/p&gt;
-&lt;p&gt;　　CFTC 主席 Michael Selig 表示，该机构将对这一裁决提起上诉。&lt;/p&gt;
-&lt;p&gt;　　这起诉讼由代表 Citadel Securities、Cboe 等机构的行业协会 Capital Markets Alliance 于上月提起。原告认为，批准股票永续合约规避了现有监管框架和投资者保护规则，使他们处于不利地位。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 拒绝对法院命令置评；Coinbase 和 Kraken 未立即回应置评请求。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0820474.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0820474.shtml</guid><pubDate>Wed, 30 Dec 2026 09:56:45 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>SK海力士拟斥资约70亿美元向阿斯麦采购光刻设备 扩产以对抗三星</title><description>&lt;p&gt;　　SK海力士将斥资约70亿美元向阿斯麦采购深紫外光刻设备，反映出该公司正在扩大产能，以与本土竞争对手三星电子竞争。&lt;/p&gt;
-&lt;p&gt;　　这家韩国芯片制造商周三在监管文件中表示，该协议有效期为两年。公司还称，款项将随单台设备的购入分笔支付。&lt;/p&gt;
-&lt;p&gt;　　这些设备将帮助这家韩国公司在2027年提高AI芯片产量，预计三星也将在这一年取得重大进展。&lt;/p&gt;
-&lt;p&gt;　　韩国这两家市值最高的公司与总部位于爱达荷州的&lt;span id="usstock_MU"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MU.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;美光&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MU"&gt;&lt;/span&gt;科技正竞相弥补内存供应缺口，这一缺口已推高电子产业链中的零部件价格。三家公司均致力于在未来几年扩大产能，既要满足数据中心运营商的大规模订单，也要缓解消费领域的短缺。&lt;/p&gt;
-&lt;p&gt;　　SK海力士周日表示，已提前开始大规模生产其下一代HBM4E存储芯片。该公司补充说，正在生产的是采用12纳米基础裸片的八层、32GB版本HBM4E。&lt;/p&gt;
-&lt;p&gt;　　与此同时，阿斯麦面临从2027年起增加营收的压力，届时设备销售限制收紧预计将拖累公司利润。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,MU --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：龙运翔 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfak1387856.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfak1387856.shtml</guid><pubDate>Wed, 30 Dec 2026 09:41:32 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Anthropic、OpenAI等AI公司首席执行官将出席2月听证会</title><description>&lt;p&gt;　　众议院民主党人宣布，能源与商业委员会听证会将聚焦 AI 安全。&lt;/p&gt;
-&lt;p&gt;　　美国众议院候任能源与商业委员会主席、新泽西州民主党人 Frank Pallone 周二宣布，五家头部 AI 公司的高管将于 2 月出席众议院委员会听证会。&lt;/p&gt;
-&lt;p&gt;　　听证会将聚焦 “强有力且可执行” 的 AI 保障措施。民主党人将于 1 月接管国会，并讨论多项旨在建立 AI 行业监管框架的提案。由于能源与商业委员会对消费者保护和州际商业拥有管辖权，该委员会很可能成为相关讨论的核心。&lt;/p&gt;
-&lt;p&gt;　　马萨诸塞州民主党众议员 Lori Trahan 和加利福尼亚州共和党众议员 Jay Obernolte 均为该委员会成员，他们提出了本届国会最全面的法案之一《前沿法案》（Frontier Act）。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 首席执行官 Dario Amodei、OpenAI 首席执行官 Sam Altman、Alphabet 首席执行官 Sundar Pichai、SpaceX 首席执行官 Elon Musk 以及 Meta 首席执行官 Mark Zuckerberg 都将出席定于 &lt;strong&gt;2 月 9 日&lt;/strong&gt;举行的听证会。&lt;/p&gt;
-&lt;p&gt;　　Pallone 在声明中表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“国会有责任为 AI 建立治理规则。我希望这些公司能够成为这一进程中富有建设性的一部分。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Anthropic 发言人确认 Amodei 将参加，但未进一步置评。其余四家公司未立即回应置评请求。众议院能源与商业委员会发言人也未作进一步评论。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfak1385435.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfak1385435.shtml</guid><pubDate>Wed, 30 Dec 2026 09:38:58 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>这位分析师精准预判了伊朗战争对油价的影响。她认为接下来会怎样？</title><description>&lt;p&gt;　　&lt;strong&gt;原油仍在通过霍尔木兹海峡运输，预计明年将出现供应过剩&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;快速摘要&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　石油分析师 Kathleen Kelley 正确预测，今年早些时候霍尔木兹海峡关闭后，世界会迅速适应。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/300/w550h550/20261230/4529-847e0fc86241b28d12fcb5932c7a07aa.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　今年早些时候，当伊朗实际关闭霍尔木兹海峡时，华尔街最聪明的头脑都在急于判断这对全球石油市场意味着什么。&lt;/p&gt;
-&lt;p&gt;　　这条战略水道此前从未关闭过。绝大多数分析师都警告称，若冲突不能迅速解决，将出现严峻局面，油价可能升至每桶约 200 美元。&lt;/p&gt;
-&lt;p&gt;　　如今战争仍在持续，但原油期货最高仅触及约 126 美元，并在很大程度上维持在每桶 80 至 110 美元区间。&lt;/p&gt;
-&lt;p&gt;　　虽然价格出现飙升，但现实并未符合末日式共识，促使一些分析师修正预测。在此过程中，一些人注意到一位低调却备受推崇的顾问，她的判断是正确的。&lt;/p&gt;
-&lt;p&gt;　　纽约石油分析师 Kathleen Kelley 在战争爆发之初就预测，世界会迅速适应海峡关闭。她还正确地推断，中国将大幅削减原油进口，从而缓解价格压力。&lt;/p&gt;
-&lt;p&gt;　　3 月油价升至 110 美元时，她告诉客户不要恐慌：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“石油和天然气的过剩规模虽然缩小，但仍然存在。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　支撑她信心的核心逻辑是：石油总能找到出路。&lt;/p&gt;
-&lt;p&gt;　　Kelley 再次成为少数派。她预测，明年的供应过剩规模将大于多数分析师的预期。&lt;/p&gt;
-&lt;p&gt;　　多年来，她逐渐把中东产油国视为精明的生意人。他们会运用创造性方式运输和储存石油，包括非法手段，例如将伊拉克原油与伊朗原油混合，再把混合物作为纯伊拉克原油出售。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“玩笑话是，最后一桶储存空间就是你的游泳池。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　她说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“你会找到储存石油的方法，也会找到运输石油的方法，因为石油有价值。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Kelley 预计世界会迅速适应霍尔木兹海峡关闭。&lt;/p&gt;
-&lt;p&gt;　　此外，她表示，近期中国的石油需求中有很大一部分并非真实需求，而是为了储备形成的 “幽灵需求”。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“这让我们认为，他们已经准备好替代方案。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/359/w540h619/20261230/2a1e-821ec413600467301108f276a26ec7fc.png" alt="纽约石油分析师 Kathleen Kelley&amp;nbsp;" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;纽约石油分析师 Kathleen Kelley&amp;nbsp;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　不过，她并不完全清楚中国石油储备的规模。&lt;/p&gt;
-&lt;p&gt;　　61 岁的 Kelley 表示，中国买家对价格非常敏感，油价高企时会直接削减进口。&lt;/p&gt;
-&lt;p&gt;　　即使在正常时期，油价也以难以预测著称。在一个由政府、交易员和卫星密切追踪的市场中，船只关闭定位信号、通过 “暗航” 方式离开霍尔木兹海峡，以及伊朗对关键石油运输生命线发动袭击，都可能使真实情况变得模糊。&lt;/p&gt;
-&lt;p&gt;　　Kelley 的预测并非每次都正确。2022 年，她曾预测俄罗斯入侵乌克兰并受到国际制裁后，石油产量会迅速下降。她和其他一些人认为，制裁、前线年轻劳动力流失，以及生产原油所需的外国设备和技术服务被切断，将重创俄罗斯产量。&lt;/p&gt;
-&lt;p&gt;　　她在一次采访中说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我当时坚信俄罗斯产量会下降，但显然它没有。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　在导弹飞射期间，预测者严重依赖基于过去石油库存和价格表现建立的成熟模型，却没有考虑中国因素、伊朗袭击下石油仍可能持续从波斯湾流出，以及消费者削减需求等情况。&lt;/p&gt;
-&lt;p&gt;　　在创立三人大宗商品咨询公司 Queen Anne’s Gate Capital Management 之前，Kelley 于 1987 年在纽约联邦储备银行担任经济学家。该公司向对冲基金和资产管理公司出售研究报告。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/116/w550h366/20261230/c344-a95984a7c343b51cc82427ac199e35b0.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　三年后，她离开美联储，最终创办了自己的咨询公司。在此期间，她曾担任沙特阿拉伯能源部长的独立顾问三年，并曾与该国东西输油管道的管理者共进晚餐。这条管道建于 20 世纪 80 年代，是为霍尔木兹海峡一旦关闭而准备的备用通道，属于罕见的高层接触机会。&lt;/p&gt;
-&lt;p&gt;　　Luxottica 前董事长兼首席执行官 Jide Zeitlin 与 Kelley 是同一朋友圈。当时 Kelley 在史密斯学院，Zeitlin 在阿默斯特学院，两所都是马萨诸塞州的私立学校。Zeitlin 回忆称，Kelley 当时 “务实、成熟、热情，而且人脉广泛”。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“她破解了如何找到最聪明教授的密码。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Kelley 还担任 Zeitlin 旗下专注能源脱碳的公司 Integrated Energy Materials 的董事。&lt;/p&gt;
-&lt;p&gt;　　Zeitlin 表示，伊朗冲突爆发后，Kelley 是他最先联系的人之一。&lt;/p&gt;
-&lt;p&gt;　　其他人也给她打了电话。天然气公司 Cheniere 和 Tellurian 的前高管 Meg Gentle 表示，她当时试图理解，为什么市场在 6 月没有计入额外的风险溢价。&lt;/p&gt;
-&lt;p&gt;　　Gentle 十多年前在中东认识 Kelley。她表示，Kelley 确信全球其他地区的供应过剩将帮助缓解石油市场压力。&lt;/p&gt;
-&lt;p&gt;　　如今，Kelley 同样确信石油供应明年还会继续增加。&lt;/p&gt;
-&lt;p&gt;　　她预测，2027 年大部分时间内，供应过剩规模将接近&lt;strong&gt;每日 500 万桶&lt;/strong&gt;，即便世界各国都在补充已经耗尽的库存。这远高于主要银行和研究机构预测的每日 200 万至 400 万桶过剩。&lt;/p&gt;
-&lt;p&gt;　　Kelley 预计过剩规模更大的原因之一是：中东国家正在竞相建设基础设施，以绕开霍尔木兹海峡。她还表示，如有需要，管道输送能力可以轻松超过公布的设计容量。&lt;/p&gt;
-&lt;p&gt;　　Kelley 早在 4 月就致信客户写道：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“这场战争既扼杀了石油需求，也刺激了石油供应。”&lt;/p&gt;
-&lt;/blockquote&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5175253.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfae5175253.shtml</guid><pubDate>Wed, 30 Dec 2026 09:34:50 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>揭秘“真相机器”：Kalshi没有告诉你的事</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/365/w550h615/20261230/ed2e-fee685e983df0d17f77e14f82700fd62.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　随着这家初创公司迅速崛起，它悄悄向做市商提供工具，以避开精明投注者；同时，它还扩大了 “华尔街客户” 的定义。&lt;/p&gt;
-&lt;p&gt;　　今年，博彩以前所未有的方式进入美国主流文化，Kalshi 也迎来了惊人增长。&lt;/p&gt;
-&lt;p&gt;　　2 月，当飞机在超级碗上空拉出 “KALSHI KALSHI KALSHI” 的文字横幅时，这家预测市场公司仍是一家由两名麻省理工学院毕业生创立、成立仅八年的新锐企业。到今年圣诞季，当它的绿黑广告出现在火箭女郎（Rockettes）身后时，其估值已经超过美国三家最大上市博彩公司的市值总和。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 在体育博彩竞争者中脱颖而出后，开始瞄准更大的市场、更富有的客户和更强的金融影响力。尽管 Kalshi 一直努力吸引华尔街，但大型成熟机构仍难以在其平台上交易，导致公司高度依赖一个存在法律不确定性的体育博彩市场。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 崛起的背后，是一个简单易懂的叙事：它根本不像赌场，而是一台 “真相机器”。首席执行官 Tarek Mansour 表示，公司利用市场反映无偏的现实。用户是在交易，而不是赌博。与 DraftKings、FanDuel 等体育博彩平台不同，Kalshi 不会封禁赢家。&lt;/p&gt;
-&lt;p&gt;　　但为了发展到如今的规模，Kalshi 也在倾斜竞争环境。它悄悄向部分最大交易商提供优势，帮助他们赢得体育博彩公司所称的 “串关”（parlays），而 Kalshi 称之为 “组合交易”（combos）。平台最大的交易商可以获得免费、高速的数据馈送，而其他用户购买这些数据可能需要花费数百万美元，从而获得相对于散户投注者的毫秒级优势。&lt;/p&gt;
-&lt;p&gt;　　据六家做市公司称，Kalshi 还允许大型交易公司进行交易员所谓的 “拉黑”：识别并追踪成功投注者，避免与他们交易。&lt;/p&gt;
-&lt;p&gt;　　对于大多数在应用上下注的 Kalshi 用户来说，这些功能完全不可见。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/190/w550h440/20261230/e5e8-d5e2559c0e08e548e13e31e292b99153.png" alt="Kalshi 首席执行官 Tarek Mansour 在纽约办公室。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;Kalshi 首席执行官 Tarek Mansour 在纽约办公室。&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　体育投注者、如今在 Kalshi 交易的 Zack Price 说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“如果我持续打出漂亮的收益数字，而他们又有我的身份信息，他们能容忍我多久，才开始限制我？这就是我们离开体育博彩平台的原因。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Kalshi 表示，其最大交易商，即做市商，并没有获得特殊优势。公司称，对谁可以追踪串关投注者没有限制；允许用户选择交易对手是金融交易所的常见做法，而且公司不会禁止任何人交易。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 发言人 Elisabeth Diana 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“‘拉黑’是一个荒谬的说法。任何人都可以在 Kalshi 做市，任何人都可以获取信息来决定如何交易。如果我喝&lt;span id="usstock_KO"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/KO.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;可口可乐&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_KO"&gt;&lt;/span&gt;，并不等于我在‘拉黑’&lt;span id="usstock_PEP"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/PEP.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;百事可乐&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_PEP"&gt;&lt;/span&gt;。任何交易对手都不存在结构性优势。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　知情人士称，Kalshi 高管内部担心，如果没有结构性优势，做市商可能会像当初蜂拥而至一样迅速离开，带走支撑公司增长的交易流动性。如果 Kalshi 想与它视为同行的大型交易所竞争，就必须继续增长。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;拉黑机器&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　今年 10 月，拉斯维加斯职业投注者、后来成为 Kalshi 做市商的 Rufus Peabody 遭遇一笔大额亏损。&lt;/p&gt;
-&lt;p&gt;　　凌晨 2 点，Peabody 公司的交易系统接受了一小群投注者针对一场高尔夫比赛的 18.5 万美元串关投注。这些串关风险很高：只有在 PGA 巴特菲尔德百慕大锦标赛第三轮结束后，排名前 20 的高尔夫球手名次基本保持不变，投注才能兑现。&lt;/p&gt;
-&lt;p&gt;　　几小时后，这些投注背后的逻辑被风速每小时 40 英里的风暴吹散。原本晴朗的天气转为暴风雨，PGA 取消了最后一轮比赛。排名没有变化，Peabody 必须赔付。&lt;/p&gt;
-&lt;p&gt;　　Peabody 表示，作为回应，他把赢家的身份信息加入了内部黑名单。他还称，如果 Kalshi 不允许用户屏蔽精明投注者，会更加公平；但只要公司允许，他就会继续这样做。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 的串关市场主要由散户交易，过去一年散户至少亏损 15 亿美元。这一市场已经改变了公司的收入结构。数据平台 Predict Charts 的数据显示，串关手续费几乎全部来自体育投注，如今已占 Kalshi 今年 27.6 亿美元投注手续费收入的 20% 以上；而一年前，这项业务几乎不存在。&lt;/p&gt;
-&lt;p&gt;　　这与 2024 年美国大选前后让预测市场进入公众视野的交易类型有所不同。当时，Kalshi 还落后于 Polymarket。两家公司都提供事件合约，对各种严肃或轻松的结果进行二元押注，例如 Timothée Chalamet 和 Kylie Jenner 是否会在 2026 年订婚，以及美联储会加息多少。&lt;/p&gt;
-&lt;p&gt;　　到 2024 年，DraftKings 等竞争对手已经推出串关产品。用户可以把多个事件或 “腿” 组合成一个高度具体的投注，潜在回报非常可观。Kalshi 当年也在天气、文化等少数类别中推出串关，用高赔率下的巨额回报吸引投注者。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 员工 Noah Zingler-Sternig 在 2025 年初的 Kalshi Discord 聊天中写道：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“各位，周一下午是时候搞一个凶狠的四腿串关了！”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　他还问一名用户是否会 “登录你的 401 （k），把最后一笔工资押在天气串关上”。已离职的 Zingler-Sternig 表示，这些话只是玩笑。&lt;/p&gt;
-&lt;p&gt;　　对于 “是 / 否” 投注，Kalshi 撮合买方和卖方。但在串关交易中，投注者可以选择任意数量的赛场结果。投注者通过一套系统提交订单，由愿意承接对手盘的人报价。&lt;/p&gt;
-&lt;p&gt;　　做市公司接受串关时，使用的是一个只有约 3% 用户能够访问的渠道，其中主要是其他大型交易商。这使他们能够获得更完整的市场数据流，包括串关发起者永久固定、半匿名的身份标识，尽管有些人会隐藏这些信息。&lt;/p&gt;
-&lt;p&gt;　　做市商设有程序追踪用户并评估其命中率，从而筛掉赢家。三家公司表示，他们认为隐藏身份的人是 “有毒的”，会避免与其交易。&lt;/p&gt;
-&lt;p&gt;　　大多数 Kalshi 用户无法获得这些信息。Kalshi 今年春季的内部数据显示，约 97% 的投注者通过公司应用或网站下注，在那里看不到身份信息，也看不到更广泛市场的报价。&lt;/p&gt;
-&lt;p&gt;　　因此，过于成功的投注者会发现自己找不到愿意承接其投注的人，或者被要求支付越来越高的价格。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 发言人 Diana 表示，在串关投注中，盈利超过 1 万美元的用户有 80% 仍会继续交易。&lt;/p&gt;
-&lt;p&gt;　　从两家大型做市商的角度看，他们每月承接数十亿美元的串关投注，选择不与谁交易是公平的。在结算前，他们需要垫付大部分现金，而结算可能需要数天；这是为了满足 Kalshi 以尽可能好的价格承接大量投注的要求。&lt;/p&gt;
-&lt;p&gt;　　Susquehanna International Group 预测市场联合主管 Ric Best 表示，拥有更优数据或策略的精明信息型投注者，具有不公平地从做市商处获利的优势。&lt;/p&gt;
-&lt;p&gt;　　大型做市商 White Swan Predicts 创始人 Bernard Marantelli 说：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“当交易在经济上不再划算时，你就会停止与某人交易。至于他们是通过什么行为或道德情境获得盈利，其实并不重要。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　知情人士称，为了规避黑名单，一些获胜交易员会购买新的 Kalshi 账户，把精明交易与 “傻钱” 投注穿插进行，或者通过代理交易。&lt;/p&gt;
-&lt;p&gt;　　在 12 月中旬就其询价系统如何呈现信息联系 Kalshi 后，公司修改了网站，更清楚地展示做市商能够看到的内容。&lt;/p&gt;
-&lt;p&gt;　　今年秋天，Kalshi 与 TxODDS 达成协议。TxODDS 销售大学体育比赛的超高速数据馈送，交易员可借此争取比市场其他参与者快毫秒级的优势。&lt;/p&gt;
-&lt;p&gt;　　根据协议，Kalshi 向部分最大做市公司免费分发这些数据。知情人士称，额外的微秒级速度能让做市商更快砍掉亏损头寸，或迅速抓住高利润投注机会。&lt;/p&gt;
-&lt;p&gt;　　主要面向专业投资者的金融交易所允许用户选择交易对手，并不罕见。但在 Kalshi 上，大多数用户并没有那么专业。&lt;/p&gt;
-&lt;p&gt;　　并非所有预测市场都允许用户看到交易对手。仅聚焦体育的预测市场 Novig 以 Sydney Sweeney 代言广告闻名，它会为部分交易提供更丰厚的返佣，以激励做市商留在平台。&lt;/p&gt;
-&lt;p&gt;　　Novig 首席技术官 Kelechi Ukah 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我们不想做这样的生意：‘你作为做市商非常厉害，所以我们要不惜一切代价保护你。’”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　&lt;strong&gt;机构客户的幻象&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　在曼哈顿标准酒店，Kalshi 机构业务负责人 Andy Ross 10 月走上临时舞台，宣传平台在华尔街的受欢迎程度。&lt;/p&gt;
-&lt;p&gt;　　他表示，Kalshi 上已有 822 家机构，较 1 月增长六倍，其中包括对冲基金、资产管理公司和经纪商。&lt;/p&gt;
-&lt;p&gt;　　但 Ross 没有说明的是：Kalshi 把任何通过企业实体交易的用户都算作机构，包括中小型企业，例如纽约的一家体育酒吧、加利福尼亚的一名山羊养殖户和芝加哥的一名园林经营者。&lt;/p&gt;
-&lt;p&gt;　　这一区别对 Kalshi 拓展体育投注之外业务的计划至关重要。体育投注是公司的核心收入来源。&lt;/p&gt;
-&lt;p&gt;　　发言人 Diana 表示，这些实体企业约占 Kalshi 机构客户的 10%。平台上的大多数机构交易方是中小型交易初创公司，包括做市商。&lt;/p&gt;
-&lt;p&gt;　　在 Kalshi 内部，“机构” 的定义已经宽泛到各团队对哪些公司符合条件存在分歧。一份内部消息称，按 “每月交易额超过 100 万美元、且剔除做市商” 的公司计算，平台真正的机构数量约为 200 家。&lt;/p&gt;
-&lt;p&gt;　　今年投资 Kalshi 的 &lt;span id="usstock_TW"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TW.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Tradeweb&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TW"&gt;&lt;/span&gt; 全球市场战略与解决方案主管 Izzy Conlin 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“当预测市场说‘机构’时，我们需要弄清楚这到底是什么意思。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　她表示，Tradeweb 不会把小企业，或通过企业实体交易的交易员联合体算作机构。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 小企业业务负责人 Nelson Bellows 在 12 月的一场会议上表示，这些小公司通常会进行与其业务相关的小额交易，作为防范损失的保险。&lt;/p&gt;
-&lt;p&gt;　　拉斯维加斯连锁影院 Brenden Theaters 曾使用 Kalshi 对冲宽银幕电影票房下滑风险。该公司首席运营官 Robert Lytle 表示，他喜欢这个产品的想法，但质疑其长期是否合理。Lytle 称，与标准保险产品不同，他认为自己无法从税款中扣除 Kalshi 投注损失，而且他只下注了 1000 美元。与 Kalshi 上几乎所有小企业一样，Lytle 使用个人 Kalshi 账户下注，而非机构账户。&lt;/p&gt;
-&lt;p&gt;　　平台上也有大型公司，包括 Cantor Fitzgerald。但知情人士称，华尔街真正入场后，实际交易很少。公司表示，与经纪商 StoneX 零售业务在 2024 年达成的合作目前已不再活跃。知情人士称，与纽约梅隆银行和 Raymond James 的初步会议没有达成任何交易。Kalshi 联合创始人 Luana Lopes Lara 于 12 月中旬会见了 Jamie Dimon，但双方没有讨论基金产品计划。&lt;/p&gt;
-&lt;p&gt;　　一些大型对冲基金和银行有禁止在该平台交易的政策。Point72 Asset Management 和 Saba Capital 免费使用 Kalshi 的数据流进行研究，但没有交易。SIG、Jump Trading 等做市商因承接散户投注的对手盘而获得补偿，包括津贴、手续费返佣等，并被计入 Kalshi 的机构客户。&lt;/p&gt;
-&lt;p&gt;　　Diana 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“向机构支付津贴以提供市场流动性是正常做法，Kalshi 所有激励计划都是公开的。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　大型交易公司不愿进入的原因之一，是流动性不足以及与博彩行业的关联。美国最高法院最早可能在 2027 年作出裁决，因此合规负责人和监管事务官员也建议高管保持观望。&lt;/p&gt;
-&lt;p&gt;　　Kalshi 高管内部已经承认，吸引大型机构存在难度。今年秋天，Lopes Lara 要求员工开始向银行和资产管理公司销售数据。她写道：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我希望数据业务带来 3 亿至 10 亿美元收入。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Diana 表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“Kalshi 在吸引机构客户方面没有遇到问题，我们也在探索对数据收费。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　在努力吸引华尔街的同时，Kalshi 还从体育博彩公司挖来 VIP 接待人员，为高净值客户组织奢华旅行，以留住大型交易商。&lt;/p&gt;
-&lt;p&gt;　　相关福利包括公司所称的 “精选社交活动”。根据最近发给一名大额投注者的邮件，其中一场活动于今年 12 月在无线电城音乐厅举行，包含晚餐、开放式酒吧，以及 “与火箭女郎和圣诞老人见面的机会”。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,PEP&amp;KO&amp;TW --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0797506.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0797506.shtml</guid><pubDate>Wed, 30 Dec 2026 09:30:20 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>苹果接受三星约30%的手机内存涨价，AI服务器挤压移动DRAM供应</title><description>&lt;p&gt;　　随着全球存储芯片制造商将更多产能转向利润率较高的人工智能服务器产品，智能手机制造商正面临新一轮内存成本上涨。据外媒12月30日报道，三星电子已要求&lt;span id="usstock_AAPL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AAPL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;苹果&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AAPL"&gt;&lt;/span&gt;将移动DRAM采购价格提高约30%，苹果已接受这一涨价要求。&lt;/p&gt;
-&lt;p&gt;　　SK海力士也正在与客户就移动DRAM供应合同展开谈判，部分客户已表现出接受类似涨价幅度的意愿。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;&lt;span&gt;&lt;strong&gt;移动DRAM价格将重回两位数增长&lt;/strong&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　市场研究机构预计，2027年第一季度，LPDDR4X 4GB和LPDDR5X 12GB移动内存芯片的合约价格将分别环比上涨21%和13%，继今年第四季度涨幅放缓后，重新录得两位数增长。&lt;/p&gt;
-&lt;p&gt;　　此次涨价主要源于供应端收缩。目前，主要存储芯片制造商正将生产资源集中于高带宽内存（HBM）和服务器级DDR5产品，导致移动DRAM及传统DRAM的可用产能减少。预计明年第一季度，DDR4 2GB和16GB芯片的合约价格也将分别上涨8%和6%。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/755/w411h344/20261230/8684-a91e8fa10b61df9324e1f63ef183fb50.png" alt="" referrerpolicy="no-referrer"&gt;&lt;/div&gt;
-&lt;p&gt;　　苹果此前已着手扩大存储芯片供应渠道。12月16日，&lt;span id="usstock_MU"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MU.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;美光&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MU"&gt;&lt;/span&gt;科技宣布与苹果扩大合作，双方达成涉及约85亿美元直接财务承诺的协议，将为苹果自研5G基带芯片开发专用内存解决方案，相关LPDDR5X产品预计于2028年开始生产。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;&lt;span&gt;&lt;strong&gt;NAND闪存市场面临供应过剩&lt;/strong&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　与DRAM市场不同，NAND闪存价格预计将在2027年初转跌。由于智能手机制造商减少新增采购并优先消化现有库存，预计明年第一季度，智能手机采用的UFS 3.1 256GB闪存芯片合约价格将环比下降8%，主要用于电视及入门级电子设备的eMMC 5.1 16GB芯片价格将下降16%，消费级512GB固态硬盘价格也将下降4%。&lt;/p&gt;
-&lt;p&gt;　　另一份行业研究报告预计，2027年第一季度，全球传统DRAM合约价格将环比上涨3%至8%，NAND闪存合约价格则将下降3%至8%，企业级固态硬盘预计是NAND闪存市场中唯一能够维持价格稳定的主要产品类别。&lt;/p&gt;
-&lt;p&gt;　　人工智能服务器对高性能内存的持续需求，以及消费电子市场需求疲软所带来的库存压力，将成为2027年DRAM与NAND闪存价格分化的主要原因。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,AAPL&amp;MU --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：龙运翔 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0795696.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0795696.shtml</guid><pubDate>Wed, 30 Dec 2026 09:27:09 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美联储会议纪要公布前，美债收益率小幅上行，交易员权衡1月加息可能</title><description>&lt;p&gt;　　周三，美国国债收益率小幅走高。投资者正在等待美联储 12 月会议纪要，以判断政策制定者是否准备在 1 月再次加息。&lt;/p&gt;
-&lt;p&gt;　　作为抵押贷款、汽车贷款和信用卡债务的关键基准，&lt;strong&gt;10 年期美债收益率上涨逾 1 个基点，报 5.0785%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　通常对美联储短期利率决议更敏感的&lt;strong&gt;2 年期美债收益率持平于 4.8703%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　与更广泛地缘政治风险走势相关的&lt;strong&gt;30 年期美债收益率上涨 1 个基点，报 5.4739%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　1 个基点等于 0.01%；债券收益率与价格呈反向变动。&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;品种&lt;/th&gt;
-&lt;th&gt;收益率&lt;/th&gt;
-&lt;th&gt;变动&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;10 年期&lt;/td&gt;
-&lt;td&gt;5.078%&lt;/td&gt;
-&lt;td&gt;+0.014&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;1 个月期&lt;/td&gt;
-&lt;td&gt;4.215%&lt;/td&gt;
-&lt;td&gt;+0.020&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;1 年期&lt;/td&gt;
-&lt;td&gt;4.756%&lt;/td&gt;
-&lt;td&gt;+0.005&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;2 年期&lt;/td&gt;
-&lt;td&gt;4.864%&lt;/td&gt;
-&lt;td&gt;持平&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;30 年期&lt;/td&gt;
-&lt;td&gt;5.478%&lt;/td&gt;
-&lt;td&gt;+0.018&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;3 个月期&lt;/td&gt;
-&lt;td&gt;4.462%&lt;/td&gt;
-&lt;td&gt;+0.023&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;6 个月期&lt;/td&gt;
-&lt;td&gt;4.687%&lt;/td&gt;
-&lt;td&gt;+0.018&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;　　此前周二交易时段，美债收益率已经上行：10 年期和 30 年期收益率均收涨 2 个基点，2 年期收益率上涨近 1 个基点。&lt;/p&gt;
-&lt;p&gt;　　美联储将于周三晚些时候公布 12 月 8 日至 9 日联邦公开市场委员会会议纪要。当时，美联储一致决定将主要政策利率上调 25 个基点至 &lt;strong&gt;4%—4.25%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　在市场预期 2027 年仍可能继续加息的背景下，交易员将从会议纪要中寻找央行利率路径的线索。&lt;/p&gt;
-&lt;p&gt;　　据 CME FedWatch 工具显示，投资者认为美联储在 &lt;strong&gt;1 月 26 日至 27 日&lt;/strong&gt;利率会议上加息 25 个基点的概率为 &lt;strong&gt;85%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　美联储收紧货币政策的预期也使抵押贷款成本受到关注。美国抵押贷款银行家协会将于稍后公布最新一周 30 年期固定抵押贷款平均利率。截至 12 月 18 日的一周，该利率降至 &lt;strong&gt;7.30%&lt;/strong&gt;，为连续第二周下降，较 10 月 9 日创下的三年高点 7.5% 有所回落。&lt;/p&gt;
-&lt;p&gt;　　另外，在美国能源信息署公布最新一周库存数据前，油价下跌。上一份报告显示，截至 12 月 18 日的一周，美国商业原油库存增加 82.8 万桶至 &lt;strong&gt;4.233 亿桶&lt;/strong&gt;，而市场原本预期下降。&lt;/p&gt;
-&lt;p&gt;　　美国 WTI 原油期货下跌 1.25%，报每桶 &lt;strong&gt;77.90 美元&lt;/strong&gt;；国际原油基准布伦特原油下跌 1.37%，最新报每桶 &lt;strong&gt;88.15 美元&lt;/strong&gt;。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfaa9319692.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfaa9319692.shtml</guid><pubDate>Wed, 30 Dec 2026 09:23:43 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>甲骨文拟从博通融资157亿美元，用于采购OpenAI芯片</title><description>&lt;p&gt;　　&lt;strong&gt;核心要点&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;据 The Information 报道，&lt;span id="usstock_ORCL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/ORCL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;甲骨文&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_ORCL"&gt;&lt;/span&gt;可能采购 “Jalapeño” 芯片并出租给 OpenAI，采购总额可能超过贷款金额。&lt;/li&gt;
-&lt;li&gt;甲骨文与博通分别在监管文件中披露了一致的融资条款，但均未点名交易对手，也未说明芯片类型。&lt;/li&gt;
-&lt;li&gt;甲骨文可在 2029 年 3 月前以 5.5% 的固定利率提取资金。截至 11 月 30 日，该协议项下尚无未偿借款。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/aff7-d2f2de5d1af667511bbdf40e9cd87d5f.png" alt="2025 年 9 月 23 日，甲骨文首席执行官 Clay Magouyrk 在参观得克萨斯州阿比林的 OpenAI 数据中心后出席问答环节。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;2025 年 9 月 23 日，甲骨文首席执行官 Clay Magouyrk 在参观得克萨斯州阿比林的 OpenAI 数据中心后出席问答环节。&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　据 The Information 援引两名知情人士的消息，甲骨文已安排从博通借款最高 &lt;strong&gt;157 亿美元&lt;/strong&gt;，用于购买 OpenAI 的定制 “Jalapeño” 芯片。按照该安排，甲骨文可能先采购芯片，再将其出租给 OpenAI。&lt;/p&gt;
-&lt;p&gt;　　甲骨文和博通分别在监管文件中披露了相互对应的融资条款，但文件没有点名另一方，也没有说明所涉芯片。&lt;/p&gt;
-&lt;p&gt;　　甲骨文可在 &lt;strong&gt;2029 年 3 月 29 日前&lt;/strong&gt;提取资金，固定年利率为 &lt;strong&gt;5.5%&lt;/strong&gt;；每笔提款将在五年内按季度分期偿还。截至 11 月 30 日，该协议项下没有未偿借款。&lt;/p&gt;
-&lt;p&gt;　　不过，据 The Information 报道，芯片采购总额可能超过贷款规模。&lt;/p&gt;
-&lt;p&gt;　　甲骨文首席财务官 Hilary Maxson 此前表示，公司已通过多种方式获得数据中心扩建所需资金，但不包括现有债务再融资。相关计划部分依赖客户预付款、供应商融资，以及客户自行提供硬件。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 与博通于 6 月公布了 OpenAI 首款定制 AI 芯片 “Jalapeño”。该芯片专为推理设计，即运行已训练完成的 AI 模型。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 在 8 月公布首批测试结果后，Yole Group 分析师 Adrien Sanchez 表示，这款芯片表明：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“超大规模云厂商设计的芯片，如今在推理效率上已经能够媲美甚至超越英伟达 Blackwell 级 GPU。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Sanchez 补充称，Jalapeño 可能对英伟达在最先进 AI 芯片领域近乎垄断的地位形成压力。&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;、Meta 和&lt;span id="usstock_AMZN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亚马逊&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMZN"&gt;&lt;/span&gt;也在为各自的数据中心开发芯片。&lt;/p&gt;
-&lt;p&gt;　　此前报道称，OpenAI 已同意在约五年内从甲骨文采购价值约 &lt;strong&gt;3000 亿美元&lt;/strong&gt;的算力。甲骨文本月表示，已提前完成位于得克萨斯州阿比林、面向 OpenAI 的 “星际之门” 园区建设。&lt;/p&gt;
-&lt;p&gt;　　截至 11 月 30 日，甲骨文披露的新增租赁承诺为 &lt;strong&gt;2630 亿美元&lt;/strong&gt;，几乎全部与数据中心有关。&lt;/p&gt;
-&lt;p&gt;　　据 The Information 报道，目前甲骨文数据中心中的大部分芯片仍是英伟达图形处理器。该媒体还报道称，双方另有谈判，讨论为 OpenAI 采购更多英伟达芯片提供融资。&lt;/p&gt;
-&lt;p&gt;　　12 月初，The Information 报道称，OpenAI 正与&lt;span id="usstock_SFTBY"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/SFTBY.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;软银&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_SFTBY"&gt;&lt;/span&gt;旗下 SB Energy 洽谈，计划在 OpenAI 将向该公司租赁的数据中心内部署约 &lt;strong&gt;300 兆瓦&lt;/strong&gt;算力规模的 Jalapeño 芯片。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;AMZN&amp;ORCL&amp;SFTBY --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0791461.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0791461.shtml</guid><pubDate>Wed, 30 Dec 2026 09:22:00 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>2027年比特币最大胆预测出炉：2.5万美元至15万美元</title><description>&lt;p&gt;　　&lt;strong&gt;核心要点&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;接受采访的加密行业人士对 2027 年比特币价格预测区间为 &lt;strong&gt;2.5 万美元至 15 万美元&lt;/strong&gt;。&lt;/li&gt;
-&lt;li&gt;许多评论人士原本预计比特币会在 2026 年创出新高，但由于安全问题和宏观因素压制市场，这一预期并未实现。&lt;/li&gt;
-&lt;li&gt;对于 2027 年，评论人士认为货币政策收紧将限制比特币涨幅。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/f0f8-e5d06f0d44605f9be2c86d5578a38e96.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　对全球最大加密货币比特币而言，生存威胁、全球最大加密货币交易所遭遇巨额黑客攻击，以及残酷的价格重置，共同定义了 2026 年的加密市场。&lt;/p&gt;
-&lt;p&gt;　　比特币年初约为 87，562 美元，但截至 12 月 30 日，交易价格为 48，799 美元。&lt;/p&gt;
-&lt;p&gt;　　多重因素压制了价格：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;投资者将资金涌入人工智能股票，而非加密资产。&lt;/li&gt;
-&lt;li&gt;利率上升等宏观事件冲击比特币等风险资产。&lt;/li&gt;
-&lt;li&gt;全球最大加密货币交易所币安遭遇行业史上规模最大的黑客攻击。&lt;/li&gt;
-&lt;li&gt;市场对量子计算发展可能威胁加密安全的担忧不断增加。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　　在去年的 2026 年比特币价格预测汇总中，几乎所有评论人士都预计比特币将创新高，但这一预测并未兑现。&lt;/p&gt;
-&lt;p&gt;　　对于 2027 年，接受 采访的行业人士对全球最大加密货币的前景看法明显更加谨慎。&lt;/p&gt;
-&lt;p&gt;　　以下是部分机构和人士对 2027 年比特币价格的预测。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;Maple Finance：15 万美元&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　这份名单中最大胆的预测来自 Maple Finance 首席执行官 Sid Powell。他表示，预计比特币将在 2027 年触及约 15 万美元的高点，并在年底回落至约 12 万美元。&lt;/p&gt;
-&lt;p&gt;　　Powell 预计代币化股票将强劲增长，交易者将开始以其为抵押进行借贷。这会带来更多区块链金融活动，从而提振比特币。&lt;/p&gt;
-&lt;p&gt;　　代币化股票是基于区块链的股票版本。Robinhood、币安等公司已在部分司法辖区向客户提供代币化股票。支持者认为，这将让全球投资者全天候交易美国及其他市场的股票。&lt;/p&gt;
-&lt;p&gt;　　Powell 一直看多比特币。对于 2026 年，他此前曾预测比特币将达到 17.5 万美元。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我错得很离谱。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　他表示，伊朗战争、加息以及加密立法关键法案《清晰法案》（Clarity Act）进展停滞，是预测未能兑现的原因。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;Nexo：7 万至 9.5 万美元&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　Nexo 美国负责人 Neil Steinhardt 表示，2027 年更像是 “筑底之年，而非冲刺之年”。&lt;/p&gt;
-&lt;p&gt;　　他补充称，如果 “政策停止收紧、油价回落且 ETF 资金流入出现转折”，比特币将升至目标区间上端。&lt;/p&gt;
-&lt;p&gt;　　比特币没有首席执行官或中央管理机构，而是由全球各地的开发者群体负责网络维护和升级。部分核心开发者已提出方案，使底层区块链能够抵御量子计算机攻击。Steinhardt 表示，这将消除加密货币的一个不确定性来源。&lt;/p&gt;
-&lt;p&gt;　　他认为，比特币可能已接近底部，因为当前价格接近投资者买入币种的平均成本，而这一水平此前曾标志着熊市低点。不过，一些在更高价位买入的持有者可能会在价格上涨时卖出。因此，任何反弹都未必能出现 100% 至 200% 的涨幅。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“复苏是一个吸收过程，而不是一次性的大幅上涨。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Nexo 对 2026 年的目标价为 15 万至 20 万美元，但同样未能实现。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;CoinShares：6 万至 9 万美元&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　加密资产管理公司 CoinShares 研究主管 James Butterfill 表示，其价格区间基于 “限制性货币政策在通胀回落前限制上涨空间”。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“估值表明，我们正接近熊市尾声，看起来非常有吸引力。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　他认为，2027 年晚些时候可能会更具建设性，因为鲸鱼投资者，即比特币大额持有者，将开始为 2028 年减半事件布局。&lt;/p&gt;
-&lt;p&gt;　　“减半” 是写入比特币代码的事件，大约每四年发生一次。届时，新进入市场的比特币供应量将减半。在以往周期中，比特币价格往往会在减半前上涨。&lt;/p&gt;
-&lt;p&gt;　　Butterfill 此前对 2026 年的目标价为 12 万至 17 万美元，但未能兑现。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我对 2026 年的预测过于乐观。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　他将原因归结为伊朗战争、能源价格冲击和货币紧缩。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;Carol Alexander：2.5 万至 7.5 万美元&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　萨塞克斯大学金融学教授 Carol Alexander 此前预计，比特币今年将在 7.5 万至 15 万美元区间交易。预测上限没有实现，而比特币还跌破了区间下限。&lt;/p&gt;
-&lt;p&gt;　　对于 2027 年，她的预测明显更低。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“比特币正面临来自高波动科技股和 AI 股票的激烈投机资金竞争；与此同时，风险偏好较低的投资者更倾向于持有产生收益的证券。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　她补充称：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“比特币本身不产生收入，因此在高利率环境下相对缺乏吸引力。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Alexander 还表示，币安黑客事件严重削弱了市场对整个加密生态系统的信心。此外，AI 辅助网络攻击日益复杂，也可能影响数字资产的安全信心。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;渣打银行：10 万美元&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　渣打银行全球数字资产研究主管 Geoff Kendrick 将 2027 年比特币预测从 20 万美元下调至 10 万美元。&lt;/p&gt;
-&lt;p&gt;　　他在 12 月的一份报告中表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“我们认为，量子计算风险对比特币的影响，比其他区块链更为直接。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　因此，他预计数字资产内部的跨资产相关性将逐渐与比特币脱钩，比特币占整体加密市场市值的比重也会下降。&lt;/p&gt;
-&lt;p&gt;　　不过，Kendrick 补充称，随着比特币转向抗量子钱包，长期来看仍可能获得机构资金的结构性流入。&lt;/p&gt;
-&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0789761.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0789761.shtml</guid><pubDate>Wed, 30 Dec 2026 09:19:54 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>从钻石到葡萄酒：奢侈品投资进入下行周期，但“情绪红利”仍在兑现</title><description>&lt;p&gt;　　&lt;strong&gt;核心要点&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;部分稀有藏品在拍卖会上仍能拍出天价，但精品葡萄酒、稀有威士忌和天然钻石等奢侈品收藏市场近期表现疲软。&lt;/li&gt;
-&lt;li&gt;今年发布的一项研究发现，在长期维度上，30 个收藏品类中有 24 个的表现落后于一篮子可比投资。&lt;/li&gt;
-&lt;li&gt;研究人员表示，“情绪红利” 已经被计入奢侈品价格。收藏品份额化投资平台可能让投资者为 “拥有并欣赏藏品” 的体验支付过高溢价，却无法真正享受藏品本身。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261230/571e-9eb77e29815a6cb4b7c647b3e0a2e892.png" alt="2018 年 2 月 5 日，以色列拉马特甘国际钻石周上展示的钻石。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;2018 年 2 月 5 日，以色列拉马特甘国际钻石周上展示的钻石。&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　一家博物馆以 720 万美元买下戴安娜王妃的 “复仇裙”，一只腕表拍出 1390 万美元，一位艺术品经销商以 1.9 亿美元购入梵高的《开花的栗树》。&lt;/p&gt;
-&lt;p&gt;　　在许多奢侈品收藏品价值下跌的背景下，这些拍卖价格在今年格外引人注目。&lt;/p&gt;
-&lt;p&gt;　　一项研究参考了从精品葡萄酒到古董家具等资产最长达 110 年的价格回报数据。这些资产通常由投资者长期持有。研究发现，它们的表现落后于风险特征相近、流动性更好的投资。&lt;/p&gt;
-&lt;p&gt;　　研究人员称，人们拥有这些物品所获得的私人享受和社交身份信号，即所谓的 “情绪收益”，有助于解释这一回报差距。&lt;/p&gt;
-&lt;p&gt;　　在利率上升以及中国买家退潮的背景下，威士忌、汽车和当代艺术等投资级藏品近期表现承压。高端钻石价格也跌至历史低位。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/88/w550h338/20261230/95b8-ca798ea10d7e815c15b857ec99e00d89.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　精品葡萄酒已经抹去了 2020 年至 2022 年的强劲涨幅。当时，新冠疫情封锁期间线上购买激增、利率处于低位，市场对另类资产的兴趣上升。&lt;/p&gt;
-&lt;p&gt;　　全球葡萄酒交易平台 Liv-ex 市场分析师 Sophia Gilmour表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“自 2023 年以来，精品葡萄酒投资并没有带来特别丰厚的回报。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/174/w505h469/20261230/aea4-b88beff4f107fe1f62fa55b8fd46d143.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　她表示，今年市场依靠 “稳妥的选择” 实现了缓慢扩大的复苏。&lt;/p&gt;
-&lt;p&gt;　　房地产咨询公司莱坊（Knight Frank）已连续 15 年追踪奢侈品价格。其研究主管 Liam Bailey 表示，新冠疫情引发了更广泛的市场转变。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“2020 年、2021 年前后，收藏品市场非常火爆。人们把封锁期间没有花出去的钱用于消费或投资。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　但他指出，价格从 2023 年开始下跌，成本上升和通胀也对该行业造成明显冲击。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;收藏家重新评估价值&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　Bailey 表示，收藏家正在重新判断价值所在，并寻找 “更新、更有趣的领域”。&lt;/p&gt;
-&lt;p&gt;　　他称，艺术市场经历了艰难的几年，但年轻投资者推动了收藏版画以及 5 万美元以下 “入门级” 画作的增长。在钻石市场，人们更关注传承宝石和切工类型；在手袋市场，收藏家则寻找真正的工艺和品质，以支撑高昂价格。&lt;/p&gt;
-&lt;p&gt;　　市场中也有一些亮点。莱坊数据显示，奢侈腕表市场在 2025 年上涨 5.1%，WatchCharts 价格指数今年也表现稳健。&lt;/p&gt;
-&lt;p&gt;　　截至 2025 年底的十年间，莱坊奢侈品投资指数上涨 38.6%。其中酒类表现较强，艺术表现较弱。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/178/w507h471/20261230/61c6-7cd6a5351c00f1427d51d89354435626.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　&lt;strong&gt;什么是 “情绪红利”？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　Gilmour 表示，对于并不打算饮用葡萄酒的投资者而言，需要理解葡萄酒对其他人的价值来源。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“花 2 万英镑买一瓶葡萄酒的人，并不认为这瓶酒本身比超市葡萄酒好喝 200 倍。真正的乐趣在于了解葡萄酒的历史、瓶中所蕴含的酒庄基因，以及有机会体验一段历史。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　今年 4 月发布的一项研究建立了一种新方法，用于量化收藏品投资为所有者提供的 “情绪红利”，涵盖葡萄酒、绘画、邮票、硬币和小提琴等品类。&lt;/p&gt;
-&lt;p&gt;　　作者发现，具有正向情绪回报的资产，其均衡金融回报更低。这一结论也与环境、社会和治理（ESG）投资以及份额化投资有关。&lt;/p&gt;
-&lt;p&gt;　　研究比较了 30 个收藏品指数的价格回报，以及股票、债券等流动性证券组合的总回报。后者不仅提供资本增值，还会产生股息或利息。每个基准组合都按照对应收藏品对广泛市场风险的暴露程度进行构建。&lt;/p&gt;
-&lt;p&gt;　　在 24 个案例中，收藏品表现落后于基准。作者利用这一差距，估算买家愿意为拥有藏品带来的愉悦感或声望放弃多少金融回报。&lt;/p&gt;
-&lt;p&gt;　　剑桥大学贾奇商学院金融学教授、研究负责人 Elroy Dimson 是论文作者之一。他表示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“两者之间的差距不是金融收益，而是愉悦感。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　&lt;strong&gt;回报更低，满足感更高&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　估算出的 “情绪收益率” 中位数约为每年 2.5%，但不同品类差异很大。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/170/w498h472/20261230/9dab-a1ad5c56cb9957582d0ac4594e48877e.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　情绪收益最高的往往是人们放在家中欣赏的奢侈品。18 世纪英国家具的情绪收益率达到每年 12.59%；古典大师画作的情绪收益率为 8.31%，高于钻石的 5.29%。&lt;/p&gt;
-&lt;p&gt;　　蓝筹画作和经典汽车的表现超过基准，但 Dimson 表示，这可能是因为这些物品可能意外走红，从而带来买家最初没有预料到的价值上涨。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“你可能买一辆收藏车，它可能生锈、老化；但也可能变得极其受欢迎，人们投入热爱、关注和金钱。因此，这是一种不寻常的资产。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　研究认为，买家愿意为拥有收藏品的快乐或声望牺牲更高金融回报，这一因素已经被计入市场价格。&lt;/p&gt;
-&lt;p&gt;　　因此，作者得出结论：收藏品市场中份额化投资和碎片化投资的兴起，可能让投资者获得 “低于市场水平的金融回报”，同时又无法享受真正拥有藏品所带来的乐趣。&lt;/p&gt;
-&lt;p&gt;　　研究指出，这类平台需要找到将情绪收益变现的方式，才能与股票等投资形成有竞争力的价值主张，例如通过企业租赁或博物馆租借等方式。&lt;/p&gt;
-&lt;p&gt;　　与此同时，研究结果表明：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“在均衡状态下，ESG 投资会带来不可忽视的非货币收益，因此金融回报可能更低。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　论文补充称：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“这一点很重要，因为资产管理机构经常将可持续投资宣传为能够提供更优风险调整后回报，但我们的证据并不支持这一说法。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　Dimson 表示，他对奢侈品市场的研究显示：&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“与购买指数基金、获得企业支付的股息相比，真正能让你赚钱的珍宝资产只在少数情况下或较短时期内出现。”&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;　　不过他补充说，越来越多的上市公司并不提供金融股息，而是提供 “希望价值”，这与奢侈品的 “情绪收益” 有些相似。&lt;/p&gt;
-&lt;blockquote class="fin_reference"&gt;
-&lt;p&gt;“拥有一家太空探索公司的股份，是否也能带来类似拥有艺术品的愉悦感？可能会。”&lt;/p&gt;
-&lt;/blockquote&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0788065.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfah0788065.shtml</guid><pubDate>Wed, 30 Dec 2026 09:17:23 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>4000点狂飙、9000点见顶、5000点收官：韩国股市走过历史性的一年</title><description>&lt;p&gt;&lt;a href="https://finance.sina.com.cn/zt_d/subject-1797937098" target="_blank"&gt;专题：新浪国际财经2026年度盘点&lt;/a&gt;&lt;/p&gt;
-&lt;!-- 相关专题top end--&gt;
-&lt;!-- 期货推广begin --&gt;
-
-&lt;!-- 期货推广end --&gt;
-
-&lt;!-- 秒拍begin --&gt;
-
-&lt;!-- 秒拍end --&gt;
-
-&lt;!-- 视频播放器start --&gt;
-
-&lt;!-- 视频播放器end --&gt;
-
-&lt;!-- 行情图begin --&gt;
-
-&lt;!-- 行情图end --&gt;
-
-            
-
-    &lt;p&gt;　&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/119/w550h369/20261230/d877-a88752b3cf225678309f44c1ed2170d0.jpg" alt="" data-link="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　今年6月，随着韩国股市不断刷新历史纪录，一则关于“韩国女孩的夏天”的故事在网络上广泛流传。&lt;/p&gt;
-&lt;p cms-style="font-L"&gt;　　“今天有个韩国女孩发信息给我说，这是她成年以来最好的夏天：这一年她找到了工作，把所有的工资都扔进了股市，赚了5年的薪水；机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。”&lt;/p&gt;
-&lt;p cms-style="font-L"&gt;　　“前天在首尔走路，大街上突然所有人停下手头的事，拥抱在一起欢呼。”&lt;/p&gt;
-&lt;p cms-style="font-L"&gt;　　“她说很开心，有种人类黄金时代的错觉。”&lt;/p&gt;
-&lt;p&gt;　　尽管这个故事的真实性无从考证，但当时韩国股市所创造的财富效应却是真实存在的。2026年上半年，韩国综合股价指数（KOSPI）累计上涨超过100%，从年初的4000点附近一路突破9000点，成为全球表现最为亮眼的主要股指之一。&lt;/p&gt;
-&lt;p&gt;　　然而，这场牛市并未持续到年底。12月30日，韩国股市迎来年内最后一个交易日，KOSPI收跌1.16%，报5177.80点，全年累计上涨22.87%，较年内最高收盘点位下跌43.19%，回吐年内最大涨幅的约80%。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/158/w550h408/20261230/b1d1-d8f241af910004b15b70389e44a6dbb3.png" alt="" referrerpolicy="no-referrer"&gt;&lt;/div&gt;
-&lt;p&gt;　　然而，颇具戏剧性的是，如今被视为牛市退潮后水平的5000点，在一年半以前，却是李在明竞选韩国总统期间提出的雄心勃勃的股市目标。彼时，KOSPI仍在2000点区间徘徊。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;&lt;span style="font-size: 18px;"&gt;牛市序章：“韩国折价”与李在明的5000点承诺&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　追溯本轮韩国股市牛市的起点，时间需要拨回2025年6月。&lt;/p&gt;
-&lt;p&gt;　　在2025年以前，长期困扰韩国资本市场的问题之一，便是所谓的“韩国折价”。受财阀主导的企业治理结构、股东回报水平偏低及中小股东权益保护不足等因素影响，韩国上市公司的估值普遍低于海外同类企业，股市表现长期缺乏突破。&lt;/p&gt;
-&lt;p&gt;　　2007年7月，KOSPI首次突破2000点，但在此后的十余年间，该指数始终未能形成持续上涨的趋势。特别是在2011年至2016年期间，KOSPI长期在1800至2100点之间徘徊，韩国市场甚至由此创造了“Boxpi”一词，即将Box（箱体）与KOSPI相结合，用以形容韩国股市长期陷入箱体震荡的现象。&lt;/p&gt;
-&lt;p&gt;　　尽管KOSPI于2021年首次突破3000点，但随后再度回落。直至2024年末，该指数仍仅报2399.49点，较2010年末的2051点累计上涨16.99%，&lt;strong&gt;14年间年化涨幅仅约1.13%&lt;/strong&gt;（不含股息收益）。&lt;/p&gt;
-&lt;p&gt;　　相比之下，2011年至2024年，&lt;strong&gt;韩国10年期国债收益率平均约为2.75%&lt;/strong&gt;，而2024年12月韩国银行新增存款的平均利率仍达到3.21%。仅从资本增值角度来看，韩国股市长期缺乏相较于低风险资产的收益优势，这也削弱了其对居民资金的吸引力。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/221/w550h471/20261230/a34c-da05e31b20ca5464703167ad3c29cce2.png" alt="" referrerpolicy="no-referrer"&gt;&lt;/div&gt;
-&lt;p&gt;　　改变这一局面，成为李在明竞选韩国总统期间提出的重要经济政策目标之一。他承诺通过一系列资本市场改革措施消除“韩国折价”，开启“KOSPI 5000点时代”，并希望通过提高股票市场的吸引力，引导长期集中于房地产市场的韩国居民财富流向资本市场。2025年5月，仍处于竞选阶段的李在明甚至亲自斥资4000万韩元购买韩国股票ETF，以表达其对本国资本市场的信心。&lt;/p&gt;
-&lt;p&gt;　　2025年6月4日，李在明正式就任韩国总统，其政府随即着手推进资本市场改革。韩国于当年通过《商法》修订案，将公司董事的忠实义务明确扩大至全体股东，并通过完善累积投票制度、限制控股股东在审计委员会选举中的投票权等措施，加强对中小股东权益的保护。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/483/w550h733/20261230/d981-49af9155e3d7ae80d509933a2551368e.jpg" alt="" data-link="" referrerpolicy="no-referrer"&gt;
-&lt;p&gt;&lt;span class="img_descr"&gt;韩国总统李在明，促成Kospi一路狂飙的关键人物&lt;/span&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;p&gt;　　进入2026年后，韩国进一步实施库存股注销制度，原则上要求企业在一年内注销新取得的库存股，并在一年半内注销此前持有的库存股。此外，韩国政府还陆续推出降低股息税负的措施，并着手限制母子公司重复上市等长期受到投资者诟病的行为。&lt;/p&gt;
-&lt;p&gt;　　资本市场改革所带来的估值重估预期迅速反映在股市表现上。李在明就任当天，KOSPI收报2770.84点；6月20日，该指数时隔逾三年重返3000点；10月27日，首次突破4000点。到2025年末，KOSPI已升至4214.17点，全年累计上涨75.63%，远超此前14年的累计涨幅。&lt;/p&gt;
-&lt;p&gt;　　2026年1月22日，KOSPI首次在盘中突破5000点，李在明上任仅七个多月便实现了其竞选期间提出的股指目标。&lt;/p&gt;
-&lt;p&gt;　　韩国资本市场研究院今年2月发布的一份研究报告指出，本轮韩国股市上涨的初期动力主要来自新政府推动资本市场改革所带来的估值重估。进入2025年第四季度后，随着半导体产业景气度回升及全球AI基础设施投资迅速增长，企业盈利预期的不断上修逐渐成为推动韩国股市持续上涨的主要力量。&lt;/p&gt;
-&lt;p&gt;　　&lt;span style="font-size: 18px;"&gt;&lt;strong&gt;狂飙开始：&lt;/strong&gt;&lt;strong&gt;存储芯片超级周期叠加全民投资热潮&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;　　进入2026年后，全球AI基础设施建设所带动的存储芯片需求，为韩国股市提供了新的上涨动力。&lt;/p&gt;
-&lt;p&gt;　　随着全球科技巨头不断扩大数据中心建设规模，以及AI应用从大模型训练向大规模推理延伸，市场对高带宽内存（HBM）、服务器DRAM及企业级固态硬盘的需求迅速增长。与此同时，存储芯片制造商将更多产能分配给高附加值的服务器产品，进一步压缩了传统存储芯片的供应。&lt;/p&gt;
-&lt;p&gt;　　集邦咨询（TrendForce）的数据显示，2026年第一季度，传统DRAM合约价格环比上涨约93%至98%，推动全球DRAM行业营收环比增长81%，达到970亿美元。第二季度，该行业营收进一步环比增长59.5%，增至约1547.3亿美元。&lt;/p&gt;
-&lt;p&gt;　　作为全球存储芯片行业的两大龙头，三星电子和SK海力士成为这一轮存储芯片涨价周期的直接受益者。今年第一季度，两家公司的营业利润分别达到57.23万亿韩元和37.61万亿韩元，合计接近95万亿韩元。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/167/w550h417/20261230/ca23-ae64355faff9a32ac3a69b3c7f69fbd2.png" alt="" referrerpolicy="no-referrer"&gt;&lt;/div&gt;
-&lt;p&gt;　　在市场对半导体企业盈利增长的强烈预期下，KOSPI于2月25日首次突破6000点。&lt;/p&gt;
-&lt;p&gt;　　不过，本轮牛市的上涨过程并非一帆风顺。今年3月初，随着中东军事冲突升级，国际能源供应中断及油价上涨的担忧迅速蔓延至韩国金融市场。&lt;/p&gt;
-&lt;p&gt;　　作为高度依赖进口能源的经济体，韩国对于国际油价上涨尤为敏感。原油价格上涨不仅推高企业生产成本，也加剧了市场对通胀、本币贬值及经济增长放缓的担忧。&lt;/p&gt;
-&lt;p&gt;　　3月3日及4日，KOSPI分别下跌7.24%和12.06%，两日累计跌幅超过18%。其中，3月4日的跌幅创下该指数历史最大单日跌幅纪录，韩国交易所一度启动熔断机制。&lt;/p&gt;
-&lt;p&gt;　　然而，随着市场对油价进一步上涨的担忧暂时缓解，KOSPI次日便反弹9.63%。半导体产业的供需格局及盈利增长预期并未因这轮抛售发生根本性改变，韩国股市逐步收复失地，并再度刷新历史纪录。&lt;/p&gt;
-&lt;p&gt;　　5月6日，KOSPI首次突破7000点，5月26日突破8000点，6月18日进一步突破9000点。6月19日，该指数创下9385.59点的历史盘中高位，并于6月22日创下9114.55点的历史最高收盘纪录，较2025年末累计上涨116.28%。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;股市的持续上涨也引发了韩国居民的投资热潮，越来越多的个人投资者开始通过借贷及杠杆产品参与股票交易。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　今年5月27日，韩国首次推出以三星电子和SK海力士为标的的单只股票杠杆ETF，共有16只相关ETF上市，其中14只产品追踪标的股票每日涨跌幅的两倍，为个人投资者提供了进一步放大投资收益的工具。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/119/w550h369/20261230/df76-dc8586b2f1d55ff983831730867450fd.png" alt="KODEX 삼성전자단일종목레버리지（KODEX 三星电子单一股票杠杆 ETF）" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;KODEX 삼성전자단일종목레버리지（KODEX 三星电子单一股票杠杆 ETF）&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　韩国金融投资协会的数据显示，截至6月19日，韩国股票市场融资余额达到创纪录的38.48万亿韩元，其中主板市场融资余额达到29.40万亿韩元。与此同时，今年5月至6月，韩国主板市场日均成交额达到约50万亿韩元，接近1月份的两倍，投资者存放于证券账户中的资金一度接近130万亿韩元。&lt;/p&gt;
-&lt;p&gt;　　牛市所产生的财富效应甚至开始引发韩国政府对社会财富差距的担忧。6月23日，李在明表示，半导体产业及股票市场的繁荣扩大了资产差距，部分未能参与股市上涨的年轻人未能享受到这轮财富增长，并要求政府出台相应的支持政策。&lt;/p&gt;
-&lt;p&gt;　　&lt;span style="font-size: 18px;"&gt;&lt;strong&gt;急转直下：指数一度腰斩，监管随之收紧&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;　　6月22日，KOSPI创下9114.55点的历史最高收盘纪录。然而，仅仅一天之后，随着外资大举抛售半导体及其他大型权重股，KOSPI暴跌9.99%，韩国交易所再度启动熔断机制。&lt;/p&gt;
-&lt;p&gt;　　尽管随后&lt;span id="usstock_MU"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MU.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;美光&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MU"&gt;&lt;/span&gt;科技好于预期的财报一度推动KOSPI重返9000点附近，但市场围绕AI投资可持续性的疑虑已经开始发酵。与3月份主要由地缘政治风险引发的阶段性抛售相比，此轮下跌开始触及支撑韩国股市牛市的核心投资逻辑。&lt;/p&gt;
-&lt;p&gt;　　投资者逐渐将关注重点从AI基础设施投资规模的增长，转向这些投资能否创造足够的实际经济回报，以及存储芯片制造商当前的高利润率能否持续。&lt;/p&gt;
-&lt;p&gt;　　7月28日，受全球半导体板块抛售潮及AI投资前景担忧影响，KOSPI暴跌10.84%。至7月30日，该指数已跌至5593.56点，较6月份最高收盘点位下跌近39%。&lt;/p&gt;
-&lt;p&gt;　　7月31日，&lt;span id="usstock_MSFT"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MSFT.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;微软&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MSFT"&gt;&lt;/span&gt;好于预期的财报暂时缓解了市场对AI支出的担忧，KOSPI单日暴涨17.91%，创下历史最大单日涨幅纪录，但这轮反弹并未扭转股市的整体下跌趋势。&lt;/p&gt;
-&lt;p&gt;　　进入第四季度后，市场对于AI投资回报率的担忧与通胀压力回升、美联储货币政策收紧等因素相互叠加。10月15日，KOSPI下跌7.57%，收报5554.22点，连续第七个交易日下跌。11月23日，该指数盘中最低触及4586.80点，较6月的历史盘中高位下跌51.13%。&lt;/p&gt;
-&lt;p&gt;　　值得关注的是，韩国股市下半年的暴跌恰恰发生在两大半导体巨头盈利能力达到历史高位的时期。&lt;/p&gt;
-&lt;table&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;th&gt;&lt;span&gt;营业利润（万亿韩元）&lt;/span&gt;&lt;/th&gt;
-&lt;th&gt;&lt;span&gt;第一季度&lt;/span&gt;&lt;/th&gt;
-&lt;th&gt;&lt;span&gt;第二季度&lt;/span&gt;&lt;/th&gt;
-&lt;th&gt;&lt;span&gt;第三季度&lt;/span&gt;&lt;/th&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;span&gt;三星电子&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;57.23&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;89.50&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;107.40&lt;/span&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;span&gt;SK海力士&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;37.61&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;60.54&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;83.33&lt;/span&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;span&gt;合计&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;94.84&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;150.04&lt;/span&gt;&lt;/td&gt;
-&lt;td&gt;&lt;span&gt;190.73&lt;/span&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;　　今年第三季度，三星电子营业利润首次突破100万亿韩元，达到107.4万亿韩元；SK海力士营业利润进一步增至83.33万亿韩元，营业利润率升至80%。两家公司单季度营业利润合计达到190.73万亿韩元，较第一季度翻了一倍。&lt;/p&gt;
-&lt;p&gt;　　然而，截至12月30日收盘，三星电子和SK海力士分别报17.61万韩元和112.4万韩元，较各自年内最高盘中股价分别下跌约53%和62%。&lt;/p&gt;
-&lt;p&gt;　　企业盈利与股价表现的背离，反映出投资者对于存储芯片行业未来盈利能力的预期已经发生变化。随着市场对AI产业长期增长前景的信心减弱，即便两家公司的当期盈利仍在快速增长，也难以支撑此前的股价水平。&lt;/p&gt;
-&lt;p&gt;　　此前不断涌入股市的杠杆资金亦加剧了下跌过程中的市场波动。随着股价持续下跌，杠杆交易所带来的保证金压力及被动卖盘进一步放大了部分交易日的跌幅。&lt;/p&gt;
-&lt;p&gt;　　7月16日，韩国金融监管部门宣布暂停新单只股票杠杆产品上市，并禁止相关产品的广告及营销活动。7月31日，个人投资者参与此类产品所需的最低保证金由1000万韩元上调至3000万韩元。韩国政府随后还决定扩大股市稳定基金规模，以应对持续加剧的市场波动。&lt;/p&gt;
-&lt;p&gt;　　随着牛市逐渐消退，韩国股市的交易活跃度也明显下降。12月份，韩国主板市场日均成交额已降至约17万亿韩元，仅为今年5月至6月日均成交额的三分之一左右。&lt;/p&gt;
-&lt;p&gt;　　&lt;span style="font-size: 18px;"&gt;&lt;strong&gt;一地鸡毛：外资获利离场，留下散户接盘&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;　　尽管KOSPI全年录得超过22%的涨幅，但对于今年大举涌入股票市场的韩国个人投资者而言，这场历史性牛市所带来的投资收益，可能远没有指数表现那般乐观。&lt;/p&gt;
-&lt;p&gt;　　12月29日，韩国企业研究机构Leaders Index公布了一项基于韩国交易所交易数据的研究结果。该机构估算，今年1月2日至12月21日期间，韩国个人投资者在主板市场的累计亏损达到28.69万亿韩元，机构投资者累计亏损7.61万亿韩元，而外资累计收益则达到48.31万亿韩元。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/792/w550h242/20261230/d060-065ca35d061758f0d1b5e2a21d22105e.png" alt="" referrerpolicy="no-referrer"&gt;&lt;/div&gt;
-&lt;p&gt;　　这一差异与不同类型投资者在年内的交易时点密切相关。&lt;/p&gt;
-&lt;p&gt;　　数据显示，今年5月至7月，在韩国股市加速上涨并随后见顶的三个月内，个人投资者累计净买入82.87万亿韩元的股票，占其截至12月21日年内净买入总额的约92%。而在同一时期，外资累计净卖出103.23万亿韩元的股票。&lt;/p&gt;
-&lt;p&gt;　　从全年资金流向来看，截至12月28日，外资累计净卖出约231.2万亿韩元的韩国主板股票，创下有统计记录以来的年度最高净卖出规模，其中三星电子和SK海力士是外资主要的减持对象。&lt;/p&gt;
-&lt;p&gt;　　韩国个人投资者的买入资金则高度集中于上述两家半导体企业。截至12月下旬，个人投资者在三星电子和SK海力士上的累计净买入规模合计达到83.1万亿韩元。&lt;/p&gt;
-&lt;p&gt;　　根据Leaders Index的进一步测算，即便KOSPI重新上涨至6000点，韩国个人投资者仍将面临约20.46万亿韩元的估算亏损；即便指数重返7000点，个人投资者的估算亏损仍将达到8.86万亿韩元。只有当KOSPI回升至7764点附近，个人投资者整体才能达到盈亏平衡。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/691/w550h141/20261230/267d-d5512fedc70bc6d562a7c127a7e1742c.png" alt="" referrerpolicy="no-referrer"&gt;&lt;/div&gt;
-&lt;p&gt;　　以2026年末5177.80点的收盘点位计算，这意味着&lt;strong&gt;KOSPI仍需上涨49.95%&lt;/strong&gt;，韩国散户才有望解套。&lt;/p&gt;
-&lt;p&gt;　　而随着韩国股市在今年下半年持续下跌，年中广泛流传的“韩国女孩的夏天”也出现了一个截然不同的版本：故事中的女孩遭遇了股票市场熔断和杠杆爆仓，不仅失去了此前赚取的财富，还倒赔了数年的工资。&lt;/p&gt;
-&lt;p&gt;　　最终，KOSPI收于5177.80点，仍然高于李在明在竞选期间提出的5000点目标。但在这个目标提前实现、股指一度冲上9000点的年份里，许多韩国个人投资者却在高位入场后遭遇了严重亏损。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;对于他们而言，那个他们所期待的黄金时代，或许在这个夏天就已经结束。&lt;/strong&gt;&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,MSFT&amp;MU --&gt;&lt;!-- 开户二维码 start --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1273876.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1273876.shtml</guid><pubDate>Wed, 30 Dec 2026 17:21:20 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>欧洲股市连涨九日 有望连续第四年上涨</title><description>&lt;p&gt;　　欧洲股市在2026年最后一个完整交易日连续第九日上涨，有望连续第四年录得年度涨幅，为十多年来首次。&lt;/p&gt;
+&lt;p&gt;　　斯托克欧洲600指数收盘上涨0.2%，较早盘涨幅有所收窄，早前该指数一度升穿11月13日创下的纪录高位。旅游股表现最为突出，房地产和零售股表现落后。&lt;/p&gt;
+&lt;p&gt;　　这一欧洲基准指数已从12月早些时候的跌幅中反弹。目前的连涨行情是2025年5月以来最长的一波。斯托克欧洲600指数今年累计上涨12%，按当地货币计算有望跑赢标普500指数。&lt;/p&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/113/w550h363/20261231/e5b8-1c0250e7fcdf311e91a387fede65bec5.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　Global Gate Asset Management首席投资策略师Patrik Lang表示，近期美元走强以及对2027年仍具支撑的盈利增长提振了欧洲股市。&lt;/p&gt;
+&lt;p&gt;　　“人们正在为年初的上涨行情布局，”Lang说。&lt;/p&gt;
+&lt;p&gt;　　个股方面，开&lt;span id="usstock_YJ"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/YJ.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;云集&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_YJ"&gt;&lt;/span&gt;团下跌2.1%，此前其首席执行官在最近一次员工会议上被拍到，将这家奢侈品公司的部分高消费客户形容为“疯子”和“待挤的奶牛”。&lt;/p&gt;
+&lt;p&gt;　　根据汇编的数据，周三的成交量约为30日均值的一半。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,YJ --&gt;&lt;!-- 开户二维码 start --&gt;
 &lt;div id="app-kaihu-stock"&gt;&lt;/div&gt;
 
 &lt;!-- 开户二维码 end --&gt;
@@ -1624,7 +156,1015 @@
 
 &lt;!-- 编辑姓名及工作代码 --&gt;
 
-&lt;p class="article-editor"&gt;责任编辑：龙运翔 &lt;/p&gt;
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfaa9312514.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxfaa9312514.shtml</guid><pubDate>Wed, 30 Dec 2026 09:14:24 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item></channel></rss>
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9219847.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9219847.shtml</guid><pubDate>Wed, 30 Dec 2026 17:20:55 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>人工智能敲响加密安全警钟 全球机构面临技术升级压力</title><description>&lt;p&gt;　　近期有关一些广泛使用的数字安全系统面临威胁的警告，让数学和技术领域一个曾经相对小众的分支成为关注焦点。&lt;/p&gt;
+&lt;p&gt;　　对服务提供商的采访显示，帮助各类机构升级密码技术的初创企业、网络安全公司和咨询机构接到了大量求助电话。&lt;/p&gt;
+&lt;p&gt;　　“我们一周内接到的需求相当于平时一个季度的量，”专注于密码技术的QIZ Security首席执行官Ben Volkow回忆起寻求部署新加密系统的客户数量激增时表示。他形容当时的情况“非常混乱”。&lt;/p&gt;
+&lt;p&gt;　　本月早些时候，OpenAI和Anthropic的人工智能（AI）模型发现现有密码技术存在漏洞，令相关升级成为当务之急。密码技术涵盖加密技术，利用编码算法保护登录凭证、银行账户信息和国家机密等敏感信息。基于这些发现，美国国家安全局及其他政府机构敦促各类组织加快向后量子密码技术过渡，这类技术旨在抵御未来量子计算机的攻击。&lt;/p&gt;
+&lt;p&gt;　　博思艾伦咨询公司高级副总裁JD Dulny表示，近期市场对该公司服务的需求“前所未有”。该公司开发帮助客户适应量子技术的软件。&lt;/p&gt;
+&lt;p&gt;　　“突然之间，所有人都想要这项服务，”他说。&lt;/p&gt;
+&lt;p&gt;　　&lt;span id="usstock_BAC"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/BAC.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;美国银行&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_BAC"&gt;&lt;/span&gt;业正在为此做准备。俄亥俄州&lt;span id="usstock_HBAN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/HBAN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亨廷顿银行&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_HBAN"&gt;&lt;/span&gt;控股公司于12月表示，将把完成后量子技术准备工作的时间从2028年提前一年至2027年。PNC财务服务表示，已将约一半的加密密钥切换至后量子密码技术。&lt;/p&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/116/w550h366/20261231/eaa8-ebdeeafd6eabe3d20d981d741a45b6c1.jpg" alt="美国马里兰州Fort Meade的国家安全局园区" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;美国马里兰州Fort Meade的国家安全局园区&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　多年来，安全专家一直警告有必要升级至后量子密码标准，因为量子计算机最终可能具备破解某些密码技术的能力。美国政府问责局10月发布的一份报告显示，这种情况最早可能在2030年代出现。&lt;/p&gt;
+&lt;p&gt;　　不过，AI企业的发现使升级变得更加紧迫。这意味着许多机构突然面临实施和资金方面的挑战。&lt;/p&gt;
+&lt;p&gt;　　Ponemon Institute和Entrust于1月发布的一份报告显示，全球仅有38%的机构正在积极为后量子威胁做准备。欧洲银行管理局11月表示，欧洲银行业意识到需要为加密技术升级做准备，但仅有8%的银行制定了可付诸实施的路线图。&lt;/p&gt;
+&lt;p&gt;　　近期有关密码技术的警告令人&lt;span id="usstock_LNVGY"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/LNVGY.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;联想&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_LNVGY"&gt;&lt;/span&gt;到“千年虫”问题。当时，人们担心从1999年跨入2000年会导致计算机系统无法正常运行，从而引发大规模技术支出。美国国会2000年2月的一份报告显示，美国政府和企业为应对千年虫问题估计支出了1000亿美元。不过，人们担心的全球技术系统瘫痪最终并未发生。&lt;/p&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/116/w550h366/20261231/857d-627adea68a799e75f1f76f58171b8145.jpg" alt="PNC银行位于芝加哥的一家分行" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;PNC银行位于芝加哥的一家分行&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　AI企业和政府机构近期发出的警告，可能使安全团队更容易获得密码技术升级所需的资金。“如果所有人都在讨论这件事，增加预算就容易多了，”NTT Data英国及爱尔兰银行和金融服务业务首席技术官Vikram Bharwani表示。&lt;/p&gt;
+&lt;p&gt;　　此类升级的成本取决于机构的规模和复杂程度。&lt;/p&gt;
+&lt;p&gt;　　波士顿咨询集团估计，向后量子密码技术过渡的成本将占机构年度信息技术（IT）预算的2.5%至5%。对于一家年度IT预算为10亿美元的企业而言，如果尽早启动过渡工作，成本约为2500万美元；如果推迟行动或被迫仓促完成升级，成本可能高达5000万美元。&lt;/p&gt;
+&lt;p&gt;　　该咨询公司预计，全球银行业加快这一过渡进程的成本约为250亿美元。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,BAC&amp;HBAN&amp;LNVGY --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9219778.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9219778.shtml</guid><pubDate>Wed, 30 Dec 2026 17:20:37 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Snapchat母公司Snap将支付最高5亿美元，和解各州儿童安全索赔</title><description>&lt;p&gt;　　&lt;span id="usstock_SNAP"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Snap&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_SNAP"&gt;&lt;/span&gt; Inc． 是总部位于圣莫尼卡的 &lt;span id="usstock_SNAP"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Snapchat&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_SNAP"&gt;&lt;/span&gt; 母公司，同意向 38 个州及哥伦比亚特区支付约 &lt;strong&gt;3.5 亿美元&lt;/strong&gt;，总金额可能达到 &lt;strong&gt;5 亿美元&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　热门社交媒体平台 Snapchat 的母公司、总部位于圣莫尼卡的 Snap Inc． 已同意支付最高 &lt;strong&gt;5 亿美元&lt;/strong&gt;，并推出新的青少年安全和家长控制功能。这是该公司与包括加利福尼亚州在内的近 40 个州官员达成的和解协议的一部分。&lt;/p&gt;
+&lt;p&gt;　　各州主张，该平台刻意吸引儿童，却没有提供必要保护措施，包括防范侵害者、数据收集以及其他成人内容。&lt;/p&gt;
+&lt;p&gt;　　大约四个月前，Meta 与加利福尼亚州及其他州达成类似的儿童安全和解，支付 &lt;strong&gt;170 亿美元&lt;/strong&gt;，并对 Facebook 和 Instagram 进行安全升级。&lt;/p&gt;
+&lt;p&gt;　　Snap Inc． 在声明中称，这项仍需各法院批准的和解是在线儿童安全领域 “向前迈出的重要一步”。&lt;/p&gt;
+&lt;p&gt;　　公司总法律顾问 Zachary Briers 表示：“今天的协议为青少年提供了更强保护，也让家长拥有更多控制权。我们感谢两党总检察长团队与我们合作达成协议。新的一年，我们将继续与更多州合作，包括即将上任的总检察长所在州，将这些保护措施推广至全美。”&lt;/p&gt;
+&lt;p&gt;　　代表加利福尼亚州处理该协议的加州总检察长 Rob Bonta 办公室表示，此前调查发现，Snap “在年轻用户使用平台的安全性方面误导公众”，同时 “允许成年人轻易与青少年成为好友、向成年人显示青少年的实际位置，并允许青少年在缺乏保护的情况下收发裸照”。&lt;/p&gt;
+&lt;p&gt;　　Bonta 办公室称，这些功能曾被用于 “骚扰、欺凌和勒索青少年”，并 “导致自杀”，如今必须终止。&lt;/p&gt;
+&lt;p&gt;　　Bonta 表示：“我们的和解协议包含许多与 Meta 和解方案相同的变革性措施，例如使用时长限制、屏蔽和禁用有害功能；同时还增加了新的调整，使成年人更难通过应用的消息功能剥削儿童。今天是重要的一步，但我要明确：我们的工作尚未完成。”&lt;/p&gt;
+&lt;p&gt;　　Bonta 表示，作为硅谷所在地，加利福尼亚州是抵御伤害儿童产品的 “强大且重要的防线”，并将 “继续要求行业中的每一家公司做得更好”。&lt;/p&gt;
+&lt;p&gt;　　他的办公室表示：“轮到 TikTok 和 YouTube 了。”&lt;/p&gt;
+&lt;p&gt;　　根据 Snap 周三向美国证券交易委员会提交的文件，该协议与 38 个州及哥伦比亚特区达成。Snap 同意向包括加利福尼亚州在内的参与州合计支付约 &lt;strong&gt;3.5 亿美元&lt;/strong&gt;。文件称，如果更多州同意加入和解，总支付金额最高可能增至 &lt;strong&gt;5 亿美元&lt;/strong&gt;。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,SNAP&amp;SNAP --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9209476.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9209476.shtml</guid><pubDate>Wed, 30 Dec 2026 16:58:39 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Snap同意支付最高5亿美元 就儿童使用社交媒体问题达成和解</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/59/w550h309/20261231/0c98-d50bb7c6c1e0a5ed90c3ef8d1a2b80ea.png" alt="Snap联合创始人兼首CEO埃文·斯皮格尔" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;Snap联合创始人兼首CEO埃文·斯皮格尔&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　&lt;span id="usstock_SNAP"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Snap&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_SNAP"&gt;&lt;/span&gt;同意支付最高5亿美元，作为与一个由各州总检察长组成的联盟就涉及儿童和青少年使用&lt;span id="usstock_SNAP"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/SNAP.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Snapchat&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_SNAP"&gt;&lt;/span&gt;一案达成的和解的一部分。&lt;/p&gt;
+&lt;p&gt;　　根据周三提交的一份文件，根据协议，Snap将向38个州、领地以及华盛顿特区支付总计约3.5亿美元，分八年按年分期支付，但须经各州法院批准。该数字还包括与内华达州就未成年人使用Snapchat达成的另一项“同意判决”中应付的金额。&lt;/p&gt;
+&lt;p&gt;　　如果更多州或领地决定加入该和解协议，总金额可能升至5亿美元。该协议将于2月1日生效。根据文件，各州可将和解资金用于青少年心理健康项目、数字健康倡议以及“其他补救目的”。&lt;/p&gt;
+&lt;p&gt;　　“今天的协议为青少年引入了更强的保护，为家长提供了更多控制权，”Snap总法律顾问扎卡里·布里尔斯在一份新闻稿中表示。“我们感谢两党总检察长团体与我们合作达成这一协议。我们将继续在新的一年与更多州合作，包括那些有新任总检察长上任的州，将这些保护推广至全国。”&lt;/p&gt;
+&lt;p&gt;　　Snap的付款是社交媒体公司就儿童安全问题进行的一系列和解中的最新一起。Meta于8月与一个由各州总检察长组成的联盟就一起具有里程碑意义的案件达成和解，同意支付167亿美元，并扩大应用内保护措施，此前有指控称该公司对其应用造成的儿童心理健康危害作出了虚假陈述。上个月，Snap以保密方式和解了一起以两名青少年指控为中心的案件，他们称该平台具有成瘾性并导致了心理困扰。Meta、YouTube和TikTok在同一诉讼中分别达成和解。&lt;/p&gt;
+&lt;p&gt;　　作为最新和解的一部分，Snap将被迫全面改革Snapchat面向青少年用户的许多标志性功能，并为青少年账户纳入额外的隐私保护。青少年用户的聊天记录将保留七天，并可选调整该期限，而目前默认设置是在24小时后删除聊天记录。根据文件，Snapchat还将推出一项设置，将“开发并默认启用自动模糊处理青少年用户通过Chats和Snaps发送或接收的可能包含裸体的照片”。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,SNAP&amp;SNAP --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxw5051547.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxw5051547.shtml</guid><pubDate>Wed, 30 Dec 2026 16:44:29 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Rubrik首席执行官警告：AI网络攻击将引发2027年“清算”，部分企业可能消亡</title><description>&lt;p&gt;　　有些公司可能无法挺过下一次网络攻击。&lt;/p&gt;
+&lt;p&gt;　　这是 Rubrik 首席执行官 Bipul Sinha 发出的直白警告。他认为，随着人工智能让黑客行动更快、打击更重，2027 年将迎来网络安全的 “清算时刻”。&lt;/p&gt;
+&lt;p&gt;　　Sinha 在一篇新文章中写道：“每个组织都必须转型网络安全战略，否则就会消亡。修补旧战略已经不够。”&lt;/p&gt;
+&lt;p&gt;　　Rubrik 是网络安全技术领域的重要企业，今年股价上涨 &lt;strong&gt;116%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　Sinha 向美国企业界传递的信息相当严峻，而且也越来越难以被忽视。&lt;/p&gt;
+&lt;p&gt;　　截至美国东部时间上午 11：37：45，Rubrik 股价报 &lt;strong&gt;164.74 美元&lt;/strong&gt;，上涨 &lt;strong&gt;15.32 美元（10.25%）&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　怀俄明州在政府系统接连遭遇网络攻击后宣布进入紧急状态。州长 Mark Gordon 调动了国民警卫队人员。州官员表示，个人信息被盗；针对一家金融系统供应商的攻击还导致向政府承包商和供应商付款中断。官员称，圣诞节当天的攻击得到了人工智能协助。&lt;/p&gt;
+&lt;p&gt;　　Sinha 担心的是，企业仍在用昨天的防御手段应对明天的网络威胁。&lt;/p&gt;
+&lt;p&gt;　　多年来，网络安全行业主要围绕搭建数字围墙、监控警报，并试图在入侵者造成严重破坏前发现他们。但当人工智能能够帮助攻击者以机器速度识别并利用弱点时，这种方式正变得越来越脆弱。&lt;/p&gt;
+&lt;p&gt;　　Sinha 将其称为 “网络安全中间地带的崩塌”。他给出的方案是：企业要通过持续测试和修复弱点走在攻击者前面，并确保防御失效后能够快速恢复。&lt;/p&gt;
+&lt;p&gt;　　他说：“赢家不是躲过打击的人，而是最先恢复的人。”&lt;/p&gt;
+&lt;p&gt;　　这会改变高管应当向安全团队提出的问题。Sinha 希望首席执行官们不要只执着于多快能发现入侵，而是要问：“如果我们今天早上瘫痪了，多久能够恢复？”&lt;/p&gt;
+&lt;p&gt;　　他认为，恢复时间应当成为企业的关键指标，与营收和利润率同等重要。&lt;/p&gt;
+&lt;p&gt;　　下一次网络危机可能不会给企业太多反应时间。对于尚未做好恢复准备的企业，后果可能是永久性的。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxw5050502.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxw5050502.shtml</guid><pubDate>Wed, 30 Dec 2026 16:42:04 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>欧洲债市：国债基本持平 油气价格下跌推动短债跑赢</title><description>&lt;p&gt;　　欧洲债券在2026年最后一个完整交易日基本持平，随着石油和天然气价格下跌，短期债券表现相对较好。&lt;/p&gt;
+&lt;p&gt;　　市场：&lt;/p&gt;
+&lt;p&gt;　　德国国债收益率基本持平于3.29%；&lt;/p&gt;
+&lt;p&gt;　　德国国债期货跌8.00点至122.86；&lt;/p&gt;
+&lt;p&gt;　　意大利10年期国债收益率基本持平于4.36%；&lt;/p&gt;
+&lt;p&gt;　　意大利-德国国债利差持平于108基点；&lt;/p&gt;
+&lt;p&gt;　　法国10年期国债收益率涨1个基点至4.72%。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxy0675485.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxy0675485.shtml</guid><pubDate>Wed, 30 Dec 2026 16:39:59 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>特斯拉或将迎来2022年以来最大年度跌幅</title><description>&lt;p&gt;　　&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;预计将以低迷表现结束 2026 年。截至周二收盘，其股价年内下跌近 &lt;strong&gt;15%&lt;/strong&gt;。若这一跌幅保持不变，2026 年将成为特斯拉自 2010 年上市以来第二差的年份，仅次于 2022 年。当时，由于市场担忧电动汽车需求放缓，以及首席执行官埃隆・马斯克收购推特，特斯拉股价暴跌 &lt;strong&gt;65%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　周三早盘，特斯拉股价上涨 &lt;strong&gt;1%&lt;/strong&gt;，年内跌幅收窄至约 &lt;strong&gt;14%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　2026 年可能是特斯拉上市以来表现第二差的一年。&lt;/p&gt;
+&lt;p&gt;　　今年，马斯克旗下另一家公司也在特斯拉股价下跌中扮演了重要角色。12 月，特斯拉与太空探索技术公司（SpaceX）因估值分歧终止合并谈判后，特斯拉股价单日暴跌超过 &lt;strong&gt;10%&lt;/strong&gt;。这笔交易原本将成为史上最大规模的企业合并。&lt;/p&gt;
+&lt;p&gt;　　合并失败为这一年画上句号。在这一年里，特斯拉越来越努力地将自己定位为人工智能和机器人公司，其估值很大程度上依赖自动驾驶技术、机器人出租车和 Optimus 人形机器人。&lt;/p&gt;
+&lt;p&gt;　　这一转变实实在在地发生在工厂车间。今年 1 月，马斯克宣布停止生产 Model S 和 Model X，并将加州弗里蒙特工厂的生产线改造为 Optimus 机器人生产线。&lt;/p&gt;
+&lt;p&gt;　　特斯拉还扩大了机器人出租车服务；就在上周，公司向首位私人用户交付了 Cybercab。&lt;/p&gt;
+&lt;p&gt;　　不过，尽管特斯拉的估值越来越反映其人工智能雄心，其营收却讲述了另一个故事。&lt;/p&gt;
+&lt;p&gt;　　特斯拉本质上仍然是一家汽车公司。今年前九个月，汽车业务贡献了绝大部分营收。而且，该业务终于重新恢复增长。&lt;/p&gt;
+&lt;p&gt;　　分析师预计，特斯拉第四季度交付量将创纪录，同比增长 &lt;strong&gt;15%&lt;/strong&gt;。这将使全年交付量达到约 &lt;strong&gt;181 万辆&lt;/strong&gt;，较 2025 年增长 &lt;strong&gt;10%&lt;/strong&gt;，扭转连续两年下滑的局面。&lt;/p&gt;
+&lt;p&gt;　　即便如此，特斯拉的汽车销量仍大致相当于 2023 年的水平。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,TSLA --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9202103.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvxu9202103.shtml</guid><pubDate>Wed, 30 Dec 2026 16:39:42 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>全球航运ETF今年大涨</title><description>&lt;p&gt;　　BOAT 今年涨幅显著。&lt;/p&gt;
+&lt;p&gt;　　截至目前，该基金年内上涨近 &lt;strong&gt;58%&lt;/strong&gt;。ECO、FRO、INSW 和 NAT 等成分股表现强劲，年内涨幅均超过一倍。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1247396.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1247396.shtml</guid><pubDate>Wed, 30 Dec 2026 16:23:17 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>网络安全ETF周三继续刷新盘中历史新高</title><description>&lt;p&gt;　　BUG 上涨超过 &lt;strong&gt;6%&lt;/strong&gt;，HACK 上涨超过 &lt;strong&gt;5%&lt;/strong&gt;，CIBR 上涨 &lt;strong&gt;4.5%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　包括 Rubrik、Rapid7、SentinelOne、OneSpan、Cloudflare、Okta、Palo Alto Networks、&lt;span id="usstock_FTNT"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/FTNT.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Fortinet&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_FTNT"&gt;&lt;/span&gt;、Check Point 等在内的网络安全个股，纷纷创下 &lt;strong&gt;52 周新高&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　这一板块大涨，是因为 Alphabet 表示其遭遇了一次 “网络入侵”。该公司周二在一篇博客中称，攻击者窃取了 Gemini 人工智能模型的代码，并进入&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;云测试环境。&lt;/p&gt;
+&lt;p&gt;　　这一事件表明，企业必须加强防护，以应对越来越多地利用人工智能工具快速、轻松获取敏感数据的恶意攻击者。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;FTNT --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1246841.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1246841.shtml</guid><pubDate>Wed, 30 Dec 2026 16:22:14 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Anthropic切断SpaceX和特斯拉员工对其模型访问权限</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/116/w550h366/20261231/625b-f536822f5db506d686cb8a0dd5356b07.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　马斯克旗下SpaceX的员工秘密使用Anthropic的人工智能（AI）模型训练自家竞争性产品，直到这家Claude开发商切断了它们的访问权限。&lt;/p&gt;
+&lt;p&gt;　　SpaceX工程师一直依赖Anthropic的模型开发自动化编程等功能，并训练AI聊天机器人Grok。Anthropic在发现这一问题后，切断了SpaceX及&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;员工访问其模型的权限。&lt;/p&gt;
+&lt;p&gt;　　马斯克已投入大量资源，力图使SpaceX在前沿AI模型开发领域具备与Anthropic、OpenAI、&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;竞争的实力。特斯拉也在开发自己的AI系统，用于自动驾驶等服务。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;TSLA --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1243332.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1243332.shtml</guid><pubDate>Wed, 30 Dec 2026 16:13:46 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>克里姆林宫：俄乌或于1月在阿布扎比举行新一轮和谈</title><description>&lt;p&gt;　　俄罗斯总统普京与美国总统特朗普通话后，克里姆林宫助理乌沙科夫在俄官方媒体发布的录音中表示，俄罗斯和乌克兰可能于明年1月在阿布扎比举行新一轮和平谈判。&lt;/p&gt;
+&lt;p&gt;　　乌沙科夫表示，美国谈判代表威特科夫和库什纳将为促成此次谈判作出努力，目前正与欧洲和乌克兰方面保持联系。&lt;/p&gt;
+&lt;p&gt;　　他表示，此次通话由俄方发起。&lt;/p&gt;
+&lt;p&gt;　　乌沙科夫称，特朗普和普京还讨论了缓和古巴紧张局势，但未透露更多细节。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1241492.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1241492.shtml</guid><pubDate>Wed, 30 Dec 2026 16:08:26 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>SpaceX重挫3% 据报其偷偷使用Anthropic模型来训练Grok</title><description>&lt;p&gt;　　SpaceX股价一度下跌3.4%，创12月7日以来最大盘中跌幅，此前有报道称，SpaceX工程师使用Anthropic的人工智能模型训练聊天机器人Grok。&lt;/p&gt;
+&lt;p&gt;　　&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;股价回吐大部分涨幅，此前一度上涨1.6%。&lt;/p&gt;
+&lt;p&gt;　　Anthropic已关闭这两家公司员工的访问权限。&lt;/p&gt;
+&lt;p&gt;　　Anthropic股价一度下跌1.8%，随后转涨。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,TSLA --&gt;&lt;!-- 开户二维码 start --&gt;
+&lt;div id="app-kaihu-stock"&gt;&lt;/div&gt;
+
+&lt;!-- 开户二维码 end --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1238675.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfxvya1238675.shtml</guid><pubDate>Wed, 30 Dec 2026 16:01:04 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>EIA：美国上周原油库存增加496万桶 预估中值为增加50万桶</title><description>&lt;p&gt;　　美国能源信息管理局（EIA）库存报告还显示，上周其他变动如下：&lt;/p&gt;
+&lt;p&gt;　　汽油库存减少46.3万桶，预估为增加200万桶&lt;/p&gt;
+&lt;p&gt;　　馏分油库存增加438.3万桶，预估为增加200万桶&lt;/p&gt;
+&lt;p&gt;　　库欣原油库存减少3.9万桶&lt;/p&gt;
+&lt;p&gt;　　炼油厂产能利用率下降0.9个百分点，预估为下降0.6个百分点&lt;/p&gt;
+&lt;p&gt;　　炼油厂原油日加工量减少22.5万桶&lt;/p&gt;
+&lt;p&gt;　　原油日进口量减少42万桶&lt;/p&gt;
+&lt;p&gt;　　原油&lt;span id="usstock_NSANY"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/NSANY.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;日产&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_NSANY"&gt;&lt;/span&gt;量减少3.8万桶&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,NSANY --&gt;
+&lt;style&gt;
+    .app-kaihu-qr {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .app-kaihu-qr span {
+        font-size: 18px;
+        line-height: 31px;
+        display: block;
+        color: #4D4F53;
+    }
+
+    .app-kaihu-qr img {
+        width: 170px;
+        height: 170px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+&lt;/style&gt;
+
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5030908.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5030908.shtml</guid><pubDate>Wed, 30 Dec 2026 15:57:04 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>意大利遭遇的网络攻击数量激增 大选前网络安全担忧升温</title><description>&lt;p&gt;　　意大利政府官员表示，过去三个月该国遭遇的网络攻击数量为去年同期的十倍以上，并警告称关键行业面临系统性风险。&lt;/p&gt;
+&lt;p&gt;　　意大利总理梅洛尼办公室周三在该国情报和网络安全部门负责人举行会议后发表声明称，政府在10月1日至12月28日期间记录了1422起网络安全事件，远高于去年同期的137起。&lt;/p&gt;
+&lt;p&gt;　　意大利正为明年的大选做准备，最新数据凸显了人工智能（AI）技术进步带来的风险，与法国等其他国家发出的警告相呼应。法国总理塞巴斯蒂安·勒科尔尼周三表示，在AI技术的助推下，法国正面临一波规模和强度前所未有的网络攻击。&lt;/p&gt;
+&lt;p&gt;　　意大利官员尤其担心银行、保险公司、能源和电信企业以及为金融行业提供信息技术服务的企业遭到攻击。意大利政府呼吁立即加强网络防御，并敦促企业加大数字安全领域的投资。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5029962.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5029962.shtml</guid><pubDate>Wed, 30 Dec 2026 15:53:24 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>2026年全美餐厅破产数量创历史新高</title><description>&lt;p&gt;　　&lt;strong&gt;要点&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;据 BankruptcyData 统计，2026 年餐厅破产申请达到新高，至少有 &lt;strong&gt;790 家&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;Salad and Go、奥普拉支持的 True Food Kitchen 等新兴连锁品牌今年申请破产保护。&lt;/li&gt;
+&lt;li&gt;高利率、消费支出疲软和成本上升给经营者带来压力。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/59/w550h309/20261230/1c9c-ac7e1799c1eab5e4bf209549ce837c7c.png" alt="蒙大拿州大瀑布市一家门店的 “停业” 标识。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;蒙大拿州大瀑布市一家门店的 “停业” 标识。&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　2026 年，美国餐厅破产数量创下历史新高。消费者外出就餐频率下降，借贷成本上升。&lt;/p&gt;
+&lt;p&gt;　　据 BankruptcyData 数据，截至 12 月 16 日，2026 年至少有 &lt;strong&gt;790 家餐厅&lt;/strong&gt;申请破产保护。这一数字超过该平台自 2018 年开始追踪以来的任何年度高点，也比 2025 年全年的 &lt;strong&gt;656 起&lt;/strong&gt;增加 &lt;strong&gt;20%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　申请破产保护并不意味着经营者的所有餐厅都会永久关闭，但可能导致关店。据 Restaurant Data 报告，2026 年上半年，全美有近 &lt;strong&gt;7600 家餐厅门店永久关闭&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　今年的破产申请名单包括：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tasty Chick’n LLC&lt;/strong&gt;：申请时拥有 84 家门店的肯德基加盟商；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Meritage Hospitality&lt;/strong&gt;：温蒂汉堡运营商，拥有 300 多家餐厅；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sailormen Inc．&lt;/strong&gt;：大力水手炸鸡加盟商，约有 130 家门店。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;　　BankruptcyData 首席运营官 Ben Schlafman 告诉 ：“今年的情况不只是餐厅破产更多，而是破产规模更大。经营数十家或数百家快餐、休闲餐饮门店的大型加盟商，正以前所未有的速度申请破产。”&lt;/p&gt;
+&lt;p&gt;　　陷入债务压力的并不只有加盟商。Johnny Rockets 的所有者 Fat Brands、新兴连锁 Salad and Go，以及奥普拉支持的 True Food Kitchen 今年也申请了破产保护。&lt;/p&gt;
+&lt;p&gt;　　这一趋势不只限于餐饮业。据标普全球市场情报数据，2026 年上半年，各行业共有 &lt;strong&gt;372 家&lt;/strong&gt;被归类为 “大型” 的公司申请破产保护，略高于上年同期，也是 2010 年以来最高水平。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;消费疲软与高利率&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　从冷冻酸奶回归，到利用人工智能智能体预订餐位，2026 年餐饮业出现了不少新趋势。但普通消费者在过去一年中变化不大。&lt;/p&gt;
+&lt;p&gt;　　与 2025 年一样，注重性价比的食客更看重实惠，导致客流走弱。与此同时，劳动力等成本持续上升。&lt;/p&gt;
+&lt;p&gt;　　这些因素共同推动了餐厅破产潮。&lt;/p&gt;
+&lt;p&gt;　　Schlafman 表示：“这些经营者受到两头挤压。工资、食材、租金和借贷成本都在上涨，客流却在下降。特许权使用费、广告费、租约和债务偿还不会随着销售额下降而减少；当品牌推出低价促销时，经营者还要承担利润损失。”&lt;/p&gt;
+&lt;p&gt;　　债务再融资尤其困难，因为新冠疫情期间签订的贷款陆续到期。&lt;/p&gt;
+&lt;p&gt;　　多伦多&lt;span id="usstock_TD"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TD.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;道明银行&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TD"&gt;&lt;/span&gt;餐饮与加盟融资主管 Mark Wasilefsky 告诉 ：“这些贷款大多期限为五年。很多是在 2021 年、2022 年签订的，当时所有餐厅都关闭堂食，利润率极高、现金流很好…… 现在问题来了，这些贷款正在到期。”&lt;/p&gt;
+&lt;p&gt;　　此外，自 2021 年美联储目标利率处于 &lt;strong&gt;0%–0.25%&lt;/strong&gt; 以来，利率已经攀升。目前美联储利率区间为 &lt;strong&gt;4%–4.25%&lt;/strong&gt;，2027 年可能还有更多加息。&lt;/p&gt;
+&lt;p&gt;　　换句话说，借钱不再像过去那么便宜。一些餐厅经营者试图通过商户现金预付款填补融资缺口；这是一种短期融资方式，企业用未来部分销售额偿还。但 Schlafman 表示，这类融资利率和费用可能很高，还可能加速企业倒闭。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;陷入困境的连锁品牌&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　今年大部分餐厅破产来自单店小型餐馆。不过，大型知名加盟品牌往往更受关注。&lt;/p&gt;
+&lt;p&gt;　　总体而言，加盟餐厅更有可能盈利。美国国家餐馆协会对餐厅经营者的调查显示，&lt;strong&gt;42%&lt;/strong&gt; 的受访者在 2025 年没有盈利。国际特许经营协会首席执行官 Matt Haller 表示，在餐饮加盟领域，2026 年只有约 &lt;strong&gt;16%&lt;/strong&gt; 的企业亏损。&lt;/p&gt;
+&lt;p&gt;　　加入特许经营体系有其优势。全国性加盟连锁的规模可以降低供应链成本，并在第三方外卖平台谈判中获得更有利条件。在疫情等困难时期，特许方还可能临时减免加盟商的特许权使用费或租金。&lt;/p&gt;
+&lt;p&gt;　　但加盟商经营困难，往往是因为母公司在全国范围内表现不佳。Tasty Chick’n LLC 和 Meritage Hospitality 并非仅仅因为肯德基和温蒂汉堡在美国市场份额流失而破产，但这些品牌面临的挑战确实没有帮助。&lt;/p&gt;
+&lt;p&gt;　　对部分特许方而言，给加盟商减免特许权使用费，可能意味着更高的债务评级代价。近年来，达美乐、塔可钟、温蒂汉堡、Jersey Mike’s 和唐恩都乐都采用了 “整体业务证券化”。&lt;/p&gt;
+&lt;p&gt;　　在整体业务证券化中，公司通过发行有担保债务筹集资金，抵押资产包括能产生现金流的资产，例如特许方从加盟商处获得的特许权使用费收入。这种融资结构可以让公司以更低利率借款，在高利率环境下尤其有吸引力。&lt;/p&gt;
+&lt;p&gt;　　但证券化债务也会降低特许方为陷入困境的加盟商减免费用的意愿。&lt;/p&gt;
+&lt;p&gt;　　多伦多道明银行的 Wasilefsky 表示：“如果公开债务有评级，就不能随意削减特许权使用费。这确实限制了一些品牌通过折扣等方式支持加盟商的能力。”&lt;/p&gt;
+&lt;p&gt;　　在某些情况下，整体业务证券化还可能导致特许方自身在现金流萎缩、债务负担难以为继后资不抵债。Fat Brands 今年早些时候就发生了这种情况。&lt;/p&gt;
+&lt;p&gt;　　对于餐厅经营者而言，新一年的破产和关店浪潮不太可能放缓。Wasilefsky 表示，行业挑战、高利率和更严格的放贷标准都支持他的判断：这一趋势还会继续。&lt;/p&gt;
+&lt;p&gt;　　“不幸的是，至少在 2027 年上半年，你仍会看到破产案件增加，” 他说。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,TD --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5029298.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxw5029298.shtml</guid><pubDate>Wed, 30 Dec 2026 15:51:11 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>马斯克旗下SpaceX被曝使用Anthropic模型训练Grok，相关人员访问权限被永久切断</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/116/w550h366/20261230/e041-27e8e4b2108814b00dac0f3e64dfe135.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断。&lt;/p&gt;
+&lt;p&gt;　　上月，马斯克旗下 SpaceX 与&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;的工程师收到通知：他们对 Anthropic 人工智能模型的使用权限将 “立即停用”。六名现任及前员工透露，这些工程师长期依靠 Anthropic 的 Claude 以及其他 AI 辅助日常工作与代码编写；其中两名人士证实，SpaceX 工程师还暗中拿 Anthropic 的模型来训练 Grok。&lt;/p&gt;
+&lt;p&gt;　　三名知情人士称，Anthropic 高层了解 SpaceX 工程师操作的全貌后，向 SpaceX 管理层提出抗议。随后 SpaceX 关闭员工访问通道，特斯拉员工也同步失去权限。六名知情人士表示，SpaceX 叫停了由数百名工作人员参与、借助 Anthropic 模型训练 Grok 的项目。&lt;/p&gt;
+&lt;p&gt;　　这一此前未被报道的事件，只是 SpaceX 与 Anthropic 长期猫鼠博弈的最新一幕。十余名 SpaceX 现任、前员工受访时称，一年多以来，SpaceX 一直借助 Anthropic 的模型优化 Grok，每次被 Anthropic 封禁后都会寻找新的规避办法。&lt;/p&gt;
+&lt;p&gt;　　双方来回拉扯的过程，折射出科技企业在 AI 竞赛中追赶对手的迫切程度，即便彼此深度依存。SpaceX 依靠 Anthropic 的技术补齐 AI 短板，而 Anthropic 则租用马斯克的数据中心算力维持领先地位。&lt;/p&gt;
+&lt;p&gt;　　SpaceX 同样把 OpenAI 当成蒸馏目标。马斯克曾在 4 月称，其 AI 公司已经“部分”利用 OpenAI 模型蒸馏训练 Grok。两名知情人士透露，本月 SpaceX 禁止大部分员工内部使用 OpenAI 模型，并警告擅自使用 OpenAI 或 Anthropic 的 AI 工具可能面临纪律处分。&lt;/p&gt;
+&lt;p&gt;　　Anthropic 的代码工具广受科技高管艳羡，马斯克也多次提醒员工，SpaceX 在 AI 领域已经落后。&lt;/p&gt;
+&lt;p&gt;　　五名熟悉项目的人士透露，一年多以来，SpaceX 内部工程师与数据标注团队持续对比 Grok 和 Anthropic 模型的输出结果；三名人士称，他们有时会直接把 Anthropic 模型的输出导入 Grok。&lt;/p&gt;
+&lt;p&gt;　　AI 企业可以通过异常流量特征识别蒸馏行为，例如大量高度相似的提示词，并借助 IP 等线索追溯使用者。一份内部备忘录显示，SpaceX 人工智能部门联合创始人吴托尼在今年 1 月告知工程师，Anthropic 已经切断该公司的工具访问权限。次月，马斯克在社交平台 X 发文，称 Anthropic“排斥人类、心怀恶意”。&lt;/p&gt;
+&lt;p&gt;　　五名知情人士表示，为绕过限制，部分 SpaceX 工程师改用个人账户调用 Anthropic 模型；个人账户同样被封禁后，SpaceX 转向第三方服务，例如 Blackbox AI，该平台提供加密接入其他公司 AI 模型的通道。知情人士称，SpaceX 工程师之后启动项目，依托 Anthropic 训练 Grok 代码模型，计划收集 Anthropic 完成编码任务的 100 万条分步示例，大约对应 5000 亿 token。据媒体估算，按 Anthropic 标准定价，这笔数据成本可达数百万美元；该项目在收集到 10 万条样本后停止。&lt;/p&gt;
+&lt;p&gt;　　4 月，马斯克和 Anthropic 关系缓和。他告知工程师，SpaceX 首次同意向 Anthropic 出租算力，这份合同可提前 90 天通知取消。两名人士称，当月不少 SpaceX 工程师恢复了 Anthropic 模型访问权限。马斯克之后发文表示自己之前错怪 Anthropic，称它 “目前显然是 AI 领域领头羊”。Anthropic 在致证券监管机构的函件中写道，与 SpaceX 扩大合作，是当时拉动营收增长的几笔新业务之一。&lt;/p&gt;
+&lt;p&gt;　　10 月，马斯克宣布 SpaceX 的 AI 助手 Grok Bot 可将任务分流给表现更优的外部模型，其中包括 Anthropic 的 Claude。一名知情人士称，Claude 很快成为 Grok Bot 背后主要调用模型之一，SpaceX 每次调用 Claude 都要向 Anthropic 付费，成本高昂。&lt;/p&gt;
+&lt;p&gt;　　不到一个月后，Anthropic 高管向 SpaceX 管理层表达担忧：让 Grok Bot 把任务外包给 Claude，会让 SpaceX 拿到 Claude 的完整解题步骤，马斯克的公司可以借此优化自家 AI。&lt;/p&gt;
+&lt;p&gt;　　据内部备忘录以及七名知情人士证实，上月 SpaceX 和特斯拉工程师收到通知：遵照高层指示，Anthropic 模型访问权限被禁用；数百名负责标注数据、训练 Grok 的员工被要求停止使用外部 AI 模型。&lt;/p&gt;
+&lt;p&gt;　　几天后，特斯拉这边恢复了 Claude 及相关工具权限，内部看板显示部分工程师每周在 Anthropic 模型上花费数千美元。部分 SpaceX 工程师也恢复访问，但参与 Grok 训练的人员被永久封禁。另有人士称，Anthropic 获得了审核 SpaceX 模型使用情况的权利。&lt;/p&gt;
+&lt;p&gt;　　管控范围不只针对 Anthropic。两名人士称，本月 SpaceX 同时限制员工内部使用 OpenAI 模型，并表示对 Anthropic、OpenAI 模型的使用情况会严密监控。差不多同一时间，OpenAI 和 SpaceX 达成协议，允许其代码工具 Grok Build（原 Cursor）继续接入 OpenAI 模型，但对模型输出的使用设置更严格限制。&lt;/p&gt;
+&lt;p&gt;　　这份协议推翻了 8 月原计划，当时 OpenAI 宣布要从 SpaceX 这款工具中下架自家模型，理由是基于过往经验，无法确信 SpaceX 会遵守服务条款。&lt;/p&gt;
+&lt;p&gt;　　马斯克转而要求特斯拉与 SpaceX 工程师优先使用 Grok，并施压团队提升 SpaceX 自研 AI 能力，不再需要依靠 Anthropic 辅助 Grok Bot。&lt;/p&gt;
+&lt;p&gt;　　Anthropic 和 SpaceX 的算力合同走向仍不明朗。SpaceX 表示可以轻易找到其他客户替代 Anthropic，Anthropic 则态度模糊。Anthropic 首席执行官达里奥・阿莫代伊上月接受 采访时称赞 SpaceX 数据中心 “质量很高”，但无法确认后续计划。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,TSLA --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxu9181899.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxu9181899.shtml</guid><pubDate>Wed, 30 Dec 2026 15:50:24 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>试图拯救古驰的人表示：最大客户“疯了”</title><description>&lt;p&gt;　　开&lt;span id="usstock_YJ"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/YJ.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;云集&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_YJ"&gt;&lt;/span&gt;团称，泄露片段歪曲了一场关于扭转这家陷入困境的时装屋的更广泛讨论&lt;/p&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/116/w550h366/20261230/9e30-c56164b04080f126d9a930ee4e13fc1e.png" alt="Luca de Meo 目标是到 2030 年将开云集团的营业利润率提高一倍。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;Luca de Meo 目标是到 2030 年将开云集团的营业利润率提高一倍。&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　T&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;简要摘要&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　一段会议视频流出后，开云集团股价周三下跌约 &lt;strong&gt;3%&lt;/strong&gt;。视频中，高管 Luca de Meo 和 Francesca Bellettini 发表了坦率言论。&lt;/p&gt;
+&lt;p&gt;　　奢侈品行业的大额消费者被像奶牛一样挤奶，其他消费者则被坑了。&lt;/p&gt;
+&lt;p&gt;　　至少，负责重振古驰的两位高管在本月初的员工会议上，这样描述了行业中的一些商业做法。&lt;/p&gt;
+&lt;p&gt;　　会议短视频在网上流传，给法国奢侈品集团开云集团带来公关难题。该集团正努力扭转其最大品牌的颓势。&lt;/p&gt;
+&lt;p&gt;　　周三，开云集团股价下跌约 &lt;strong&gt;3%&lt;/strong&gt;，年内累计跌幅约 &lt;strong&gt;50%&lt;/strong&gt;。上周，该股触及十年低点，抹去了开云去年从法国汽车制造商&lt;span id="usstock_RNLSY"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/RNLSY.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;雷诺&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_RNLSY"&gt;&lt;/span&gt;挖来 Luca de Meo 后取得的涨幅。&lt;/p&gt;
+&lt;p&gt;　　de Meo 在汽车行业工作了三十多年，那里的高管习惯在下行周期中管理企业。他重振古驰的方式，在奢侈品行业多少有些不同；奢侈品高管通常说话更加谨慎。他和古驰首席执行官 Francesca Bellettini 对员工异常坦率地说明，这家时装屋是如何迷失方向的。&lt;/p&gt;
+&lt;p&gt;　　据知情人士透露，在 12 月 4 日于佛罗伦萨举行的会议上，Bellettini 和 de Meo 用一个半小时讨论古驰面临的挑战及应对方法。议题包括内部调查显示的员工士气低落，以及公司与客户的关系。&lt;/p&gt;
+&lt;p&gt;　　前开云高管 Carmine Rotondaro 在 Instagram 上发布了会议片段。他曾负责房地产开发和税务规划。开云集团于 2016 年以违反合同为由终止其雇佣关系。Rotondaro 随后起诉该集团，双方此后一直陷入诉讼。&lt;/p&gt;
+&lt;p&gt;　　在 Rotondaro 周二发布的一段视频中，de Meo 将行业所谓的 “非常重要客户” 称为 “疯子”。这些客户每年在奢侈品上的花费可能高达 &lt;strong&gt;10 万欧元&lt;/strong&gt;，约合 &lt;strong&gt;10.6 万美元&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　“会做出这种事，一定有某种病态，但我们非常喜欢他们，” 他说。&lt;/p&gt;
+&lt;p&gt;　　de Meo 描述了奢侈品高管如何与这些客户建立友谊，例如在威尼斯电影节等活动中请他们共进晚餐。公司可以反复找同一批二三十个人，“像挤奶一样把他们榨干，直到精疲力竭”。&lt;/p&gt;
+&lt;p&gt;　　知情人士称，de Meo 针对的是一种让奢侈品行业越来越依赖少数大额消费者的商业模式。他认为，在争取超级富豪和吸引新消费者的过程中，行业忽视了一些最忠诚的客户：那些年复一年购买产品、但并非消费额最高的人。&lt;/p&gt;
+&lt;p&gt;　　Rotondaro 上周发布的 Bellettini 言论，则触及奢侈品繁荣的另一个问题：消费者支付更多，有时得到的却更少。&lt;/p&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/117/w550h367/20261230/1b1d-253e1863c19b509776dd7eec3c764f6a.png" alt="古驰近年销售额持续下滑。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;古驰近年销售额持续下滑。&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　在疫情期间的奢侈品繁荣中，许多行业大牌大幅提价，如今却难以赢回被高价挡在门外的消费者。古驰受到的冲击尤为严重，年销售额已从 2022 年的超过 &lt;strong&gt;100 亿欧元&lt;/strong&gt;降至去年约 &lt;strong&gt;60 亿欧元&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　Bellettini 以 Marmont 手袋为例。这款包带有独特的双 G 搭扣，曾是古驰最成功的商业产品之一。她说，新管理层上任时，古驰已将该包价格从略高于 &lt;strong&gt;1700 欧元&lt;/strong&gt;提高到 &lt;strong&gt;2300 欧元&lt;/strong&gt;；同一时期，制作该包所用皮革的成本却下降了一半。“我们坑了消费者，” 她在视频中说。&lt;/p&gt;
+&lt;p&gt;　　这些言论促使意大利消费者协会 Codacons 要求该国竞争监管机构调查古驰是否在产品质量方面误导消费者。&lt;/p&gt;
+&lt;p&gt;　　开云集团表示，网上流传的视频只是节选，孤立来看并不能反映讨论的实质和精神。集团称会议 “坦诚、直接且富有建设性”，并表示改善产品质量的工作已经在进行。&lt;/p&gt;
+&lt;p&gt;　　在随后发给员工的消息中，de Meo 承认古驰的困境打击了员工士气，但也表示他看到了改变的意愿。&lt;/p&gt;
+&lt;p&gt;　　“我会始终要求我们做得更好，因为我相信你们，也相信我们能够实现的目标，” 他写道。&lt;/p&gt;
+&lt;p&gt;　　Rotondaro 表示，他发布视频是为了长期以来希望揭示奢侈品行业内部运作的想法，让观众自行得出结论。他拒绝就与开云集团的诉讼置评。&lt;/p&gt;
+&lt;p&gt;　　据了解皮诺家族想法的人士透露，控制开云集团的皮诺家族仍对 de Meo 充满信心。&lt;/p&gt;
+&lt;p&gt;　　Bellettini 在周三发表于意大利《晚邮报》的采访中表示，她对自己的措辞感到遗憾。她告诉该报，古驰去年推出了采用更好皮革的 Marmont 版本，但没有提价。&lt;/p&gt;
+&lt;p&gt;　　奢侈品行业正经历多年来最严重的下行周期，投资者对古驰扭转局面的速度越来越不耐烦。第三季度，古驰按可比口径销售额下降 &lt;strong&gt;6%&lt;/strong&gt;，其中自营门店和官网销售额下降 &lt;strong&gt;9%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　上周，开云集团表示，对其 2023 年收购的意大利时装品牌华伦天奴持股计提 &lt;strong&gt;12 亿欧元&lt;/strong&gt;减值。&lt;/p&gt;
+&lt;p&gt;　　de Meo 已启动关闭门店、出售资产和削减成本的计划，目标是到 2030 年将开云集团营业利润率提高约一倍。他能否兑现这一承诺，很大程度上取决于能否让消费者重新购买古驰。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,YJ&amp;RNLSY --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvya1233170.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvya1233170.shtml</guid><pubDate>Wed, 30 Dec 2026 15:43:17 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>利洁时将支付最高4.25亿美元和解婴儿配方奶粉诉讼</title><description>&lt;p&gt;　　利洁时否认美赞臣产品导致坏死性小肠结肠炎，但表示该协议符合公司最佳利益&lt;/p&gt;
+&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/160/w550h410/20261230/6c23-cb1c4c1284b6683917b269bfe22f834c.png" alt="利洁时于 2017 年 6 月收购美赞臣。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;利洁时于 2017 年 6 月收购美赞臣。&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　&lt;strong&gt;简要摘要&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　利洁时将支付最高 &lt;strong&gt;4.25 亿美元&lt;/strong&gt;，和解美国境内指控其婴儿配方奶粉导致一种危及生命的肠道疾病的诉讼。&lt;/p&gt;
+&lt;p&gt;　　这家英国公司周三表示，将支付最高 4.25 亿美元，和解美国诉讼。这些诉讼称，其早产儿配方奶粉会导致一种危及生命的肠道疾病。&lt;/p&gt;
+&lt;p&gt;　　该协议覆盖针对其婴儿配方奶粉业务美赞臣营养公司提出的 &lt;strong&gt;1.5 万多项索赔&lt;/strong&gt;；这些索赔已困扰公司数年。利洁时表示，这相当于美国联邦和州法院已提交索赔的 &lt;strong&gt;80% 以上&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　原告指控相关配方奶粉导致坏死性小肠结肠炎（NEC）。这是一种危及生命的肠道疾病，主要影响早产儿和低出生体重婴儿。&lt;/p&gt;
+&lt;p&gt;　　包括美国食品药品监督管理局在内的美国卫生机构此前曾表示：“没有确凿证据表明早产儿配方奶粉会导致 NEC。” 利洁时周三否认美赞臣产品导致该疾病，但表示和解符合公司及股东的最佳利益。公司于 2017 年 6 月收购美赞臣。&lt;/p&gt;
+&lt;p&gt;　　巴克莱分析师 Warren Ackerman 在一份研报中写道，和解将为利洁时出售该业务部门铺平道路。利洁时一直在调整业务组合，并于去年 7 月出售家居护理业务的多数股权，以便聚焦来苏尔、滴露和使立消等核心品牌。&lt;/p&gt;
+&lt;p&gt;　　尽管利洁时暂停了今年 7 月宣布的剩余 &lt;strong&gt;5 亿英镑&lt;/strong&gt;股票回购计划（约合 &lt;strong&gt;6.365 亿美元&lt;/strong&gt;），以帮助支付和解费用，但公司股价在早盘仍上涨 &lt;strong&gt;1.5%&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　诉讼和赔偿前景长期拖累利洁时股价。2024 年 3 月，伊利诺伊州一家法院的陪审团就一名食用其安儿宝产品后死亡的早产儿案件，裁定公司支付 &lt;strong&gt;6000 万美元&lt;/strong&gt;赔偿；消息公布后，利洁时单日市值蒸发近 &lt;strong&gt;70 亿美元&lt;/strong&gt;。该判决后来被推翻，但仍面临另一轮上诉；随着周三达成和解协议，这一上诉现已结束。&lt;/p&gt;
+&lt;p&gt;　　生产心美力配方奶粉的&lt;span id="usstock_ABT"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/ABT.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;雅培&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_ABT"&gt;&lt;/span&gt;实验室也面临诉讼，并已支付数百万美元和解。公司表示，其坚持产品安全。今年 10 月，雅培称计划在 &lt;strong&gt;2027 年底前&lt;/strong&gt;将全球营养业务分拆为独立上市公司。&lt;/p&gt;
+&lt;p&gt;　　协议完成后，利洁时预计联邦和州法院仍有约 &lt;strong&gt;600 起案件&lt;/strong&gt;待审理。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,ABT --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxu9175669.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfxvxu9175669.shtml</guid><pubDate>Wed, 30 Dec 2026 15:34:45 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item></channel></rss>

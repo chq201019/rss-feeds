@@ -1,15 +1,190 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jisilu-explore.xml" rel="self" type="application/rss+xml" /><description>集思录，一个以数据为本的投资社区 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jisilu.cn/static/css/jisilu/img/logo_jisilu.png</url><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link></image><lastBuildDate>Wed, 30 Dec 2026 02:57:06 GMT</lastBuildDate><ttl>60</ttl><item><title>永泰有没有搞头？</title><description>如题，感觉这公司不至于面退
-
-
-</description><link>https://www.jisilu.cn/question/528288</link><guid isPermaLink="false">https://www.jisilu.cn/question/528288</guid><pubDate>Wed, 30 Dec 2026 02:09:00 GMT</pubDate><dc:creator>小羿是我呀</dc:creator><category>其他</category></item><item><title>上银转债已经低于到期价，溢价率不到2%，可以买入</title><description>现价111.93元，到期赎回价112元。转股溢价率1.81%&lt;br&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jisilu-explore.xml" rel="self" type="application/rss+xml" /><description>集思录，一个以数据为本的投资社区 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jisilu.cn/static/css/jisilu/img/logo_jisilu.png</url><title>集思录 - 最新</title><link>https://www.jisilu.cn/explore/</link></image><lastBuildDate>Wed, 30 Dec 2026 10:27:28 GMT</lastBuildDate><ttl>60</ttl><item><title>2026年可转债复盘</title><description>这轮转债是怎么跌的？&lt;br&gt;
+为什么低价债跌的更多？&lt;br&gt;
+怎么蔓延的？&lt;br&gt;
+特别是问题债，低价债&lt;br&gt;
+这类转债的特征&lt;br&gt;
+会跌倒什么程度&lt;br&gt;
+如何判断企稳止跌回升迹象？&lt;br&gt;
 &lt;br&gt;
-最后交易日是2027年1月19日。&lt;br&gt;
+四个方面：&lt;br&gt;
+1.转债自身估值过高压缩&lt;br&gt;
+转债中位数在今年2.25 最高到了144，溢价中位数34%&lt;br&gt;
+2.牛转熊市正股下跌&lt;br&gt;
+正股下跌带来转股价值下降&lt;br&gt;
+3.信用风险&lt;br&gt;
+催化剂：从11.15号乔银公告不能兑付开始&lt;br&gt;
+蔓延到存量大，高负债，现金流差，行业差，占比高的转债&lt;br&gt;
+光伏，猪肉等&lt;br&gt;
+从11.11中位数130到11.26 119，这轮快速下跌，转债跌幅远大于正股&lt;br&gt;
+主要是由于信用风险引发的崩盘&lt;br&gt;
+4.机构风控赎回负反馈&lt;br&gt;
+机构风险收紧卖出 固收加产品赎回-&amp;gt;下跌-&amp;gt;基民赎回-&amp;gt;机构卖出应对&lt;br&gt;
+-&amp;gt;流动性紧张-&amp;gt;负反馈螺旋下跌&lt;br&gt;
+博时，海富通2大可转债ETF基金占比11%，其规模每日下降，应对每日赎回，基金就要卖出&lt;br&gt;
+规模大转债占比高，集中卖出导致跌幅更大&lt;br&gt;
+流动性差，为了卖掉只能更低的价格出售，导致跌幅更大&lt;br&gt;
 &lt;br&gt;
-相当于免费或接近免费的看涨期权。
+风险是怎么蔓延的？&lt;br&gt;
+1. 个别临期、弱资质转债出现兑付担忧；&lt;br&gt;
+2. 同行业、同评级、同到期年份的转债被连带排查；&lt;br&gt;
+3. 评级下调、问询函、监管函、诉讼、账户冻结等负面信息出现；&lt;br&gt;
+4. 低价债、破底债、高 YTM 债被集中抛售；&lt;br&gt;
+5. 机构风控出库，固收   和低价策略产品遭遇赎回；&lt;br&gt;
+6. 情绪扩散到部分百元附近、机构持仓较多的转债；&lt;br&gt;
+7. 市场从 “看转股价值” 切换到 “看信用和现金流”。&lt;br&gt;
+&lt;br&gt;
+问题债，低价债为什么跌的更多？&lt;br&gt;
+核心原因是：普通转债的 “债底” 建立在 “发行人能还本付息” 的假设上；问题债、低价债的债底会被重新计算，所以一旦信用预期恶化，下跌空间会明显放大。&lt;br&gt;
+1.低价本身可能是风险结果，不是安全垫&lt;br&gt;
+通转债的价格可以粗略理解为：&lt;br&gt;
+&lt;blockquote&gt;转债价格 ≈ 转股价值   期权价值   债底价值&lt;br&gt;
+其中债底价值又取决于：&lt;br&gt;
+未来利息和到期本金的现值，以及发行人违约概率、回收率和信用利差&lt;br&gt;
+如果市场认为发行人可能还不上钱，就不能再按 “到期赎回价   利息” 折现，而要按违约概率和预期回收率定价。&lt;br&gt;
+例如，到期兑付价是 130 元，但市场认为违约概率较高、最终只能收回 60%—80%，那么合理价格可能明显低于面值，甚至低于纯债价值。&lt;br&gt;
+所以，&lt;strong&gt;价格越低，往往说明市场已经在定价信用风险，而不是 “便宜”。&lt;/strong&gt;&lt;br&gt;
+2. 正股弱，使转股期权失去支撑&lt;br&gt;
+问题债通常有几个共同特点：&lt;br&gt;
+- 正股长期下跌；&lt;br&gt;
+- 转股溢价率很高；&lt;br&gt;
+- 转股价值远低于面值；&lt;br&gt;
+- 转股无望；&lt;br&gt;
+- 公司难以通过强赎或下修实现转股退出。&lt;br&gt;
+这意味着转债原本的 “股性保护” 失效。它只能依赖债券属性，而债券属性又受到偿债能力质疑。&lt;br&gt;
+于是形成双重打击：&lt;br&gt;
+正股下跌 → 转股价值下降&lt;br&gt;
+信用恶化 → 债底价值下降&lt;br&gt;
+普通转债可能只跌期权价值，问题债则是股性和债性同时被削弱。&lt;br&gt;
+3. 高 YTM 是风险补偿，不是收益保证&lt;br&gt;
+低价债经常显示很高的到期收益率，例如 20%、50%，甚至更高。但这通常意味着市场认为：&lt;br&gt;
+- 到期兑付存在不确定性；&lt;br&gt;
+- 利息可能无法按时支付；&lt;br&gt;
+- 本金可能打折回收；&lt;br&gt;
+- 流动性差，未来卖出困难。&lt;br&gt;
+如果公司正常兑付，高 YTM 确实可能是机会；但如果发生违约、展期或重整，高 YTM 只是对潜在损失的补偿，不能保证最终拿到。&lt;br&gt;
+4. 机构风控会集中卖出&lt;br&gt;
+问题债更容易被机构纳入风控黑名单，触发：&lt;br&gt;
+- 评级下调；&lt;br&gt;
+- 信用库剔除；&lt;br&gt;
+- 持仓限额下调；&lt;br&gt;
+- 基金经理被动减仓；&lt;br&gt;
+- 固收   产品赎回后的强制卖出。&lt;br&gt;
+这类卖出不一定取决于当前价格是否便宜，而是取决于 “是否还能继续持有”。因此可能出现： &lt;br&gt;
+信用事件 → 机构出库 → 集中抛售 → 价格下跌 → 产品净值回撤 → 赎回增加 → 继续抛售&lt;br&gt;
+这就是典型的负反馈。&lt;br&gt;
+5. 流动性差，下跌时容易出现折价&lt;br&gt;
+很多弱资质转债规模小、成交不活跃，买卖价差较大。一旦有人集中卖出，买方会要求更高的流动性补偿，价格可能快速下探。&lt;br&gt;
+而高评级、大盘、流动性好的转债，即使市场情绪差，也通常有更多资金承接，跌幅相对有限。&lt;br&gt;
+6. 到期越近，定价越直接&lt;br&gt;
+临近到期的转债，市场会直接比较：&lt;br&gt;
+- 到期赎回价；&lt;br&gt;
+- 剩余利息；&lt;br&gt;
+- 公司账面货币资金；&lt;br&gt;
+- 短期债务压力；&lt;br&gt;
+- 授信和融资能力；&lt;br&gt;
+- 逾期、诉讼、冻结等负面信息。&lt;br&gt;
+如果公司无法证明兑付资金来源，投资者会迅速从 “看转股预期” 切换到 “看能不能还钱”。这时候价格可能在短时间内大幅下跌。&lt;/blockquote&gt;一句话总结&lt;br&gt;
+问题债、低价债跌得更多，是因为它们同时失去了两个支撑： &lt;br&gt;
+&lt;blockquote&gt;正股下跌使转股期权贬值，信用恶化又使传统债底失效。&lt;br&gt;
+再叠加机构风控卖出、赎回负反馈和低流动性，就会形成比普通转债更大的跌幅。低价本身不能证明安全，关键要看货币资金、到期债务、经营现金流、授信、诉讼冻结和最终兑付方案。&lt;/blockquote&gt;问题债、低价债的典型特征&lt;br&gt;
+1. 正股和基本面弱&lt;br&gt;
+- 连续亏损、扣非利润为负；&lt;br&gt;
+- 营收下滑，甚至触及退市风险指标；&lt;br&gt;
+- 正股长期低位，转股价值很低；&lt;br&gt;
+- 行业产能过剩、需求下行；&lt;br&gt;
+- 现金流持续为负，依赖借款、变卖资产或政府补助。&lt;br&gt;
+2. 偿债压力大&lt;br&gt;
+- 货币资金远低于短期借款、一年内到期债务和转债余额；&lt;br&gt;
+- 有息负债高，资产负债率高；&lt;br&gt;
+- 银行授信下降、抽贷、断贷；&lt;br&gt;
+- 逾期贷款、票据违约、债券违约；&lt;br&gt;
+- 诉讼、仲裁、账户冻结、资产查封；&lt;br&gt;
+- 控股股东资金占用、违规担保、股权质押比例高。&lt;br&gt;
+3. 转债本身有明显风险点&lt;br&gt;
+- 临近到期，且转股无望；&lt;br&gt;
+- 转债余额相对市值、货币资金过大；&lt;br&gt;
+- 评级被下调，或评级本身较低；&lt;br&gt;
+- 到期赎回价较高，但发行人没有明确资金安排；&lt;br&gt;
+- 回售、下修等条款难以落地；&lt;br&gt;
+- 公司反复发布兑付风险、问询函、监管函；&lt;br&gt;
+- 转债流动性差，买卖价差大，容易被砸盘。&lt;br&gt;
+4. 价格和收益率异常&lt;br&gt;
+- 跌破面值、跌破纯债价值；&lt;br&gt;
+- 纯债溢价率为负；&lt;br&gt;
+- 到期收益率很高，甚至出现两位数 YTM；&lt;br&gt;
+- 但高 YTM 可能不是 “便宜”，而是市场在定价违约概率、折价回收和流动性风险。&lt;br&gt;
+&lt;br&gt;
+容易被误判的情况&lt;br&gt;
+有些低价债只是：&lt;br&gt;
+- 正股短期超跌；&lt;br&gt;
+- 行业景气下行；&lt;br&gt;
+- 转债估值被压缩；&lt;br&gt;
+- 机构被动减仓；&lt;br&gt;
+- 流动性不足。&lt;br&gt;
+它们的货币资金、授信、经营现金流和到期安排仍然健康，这类与真正的 “问题债” 不同&lt;br&gt;
+主要关注无偿付风险，经营正常，财务健康，因短期流动性问题导致的错杀&lt;br&gt;
+&lt;br&gt;
+如何判断企稳和止跌回升&lt;br&gt;
+1.信用风险不再扩散&lt;br&gt;
+- 不再出现新的兑付担忧、评级下调、问询函或违约事件；&lt;br&gt;
+- 已有风险券的兑付、展期、重组方案落地；&lt;br&gt;
+- 机构排查和赎回压力减弱；&lt;br&gt;
+- 破面、破底、高 YTM 转债数量停止增加，甚至下降。&lt;br&gt;
+2. 发行人偿付能力得到验证&lt;br&gt;
+- 到期前明确兑付资金来源；&lt;br&gt;
+- 银行授信、借款、资产处置或股东支持落地；&lt;br&gt;
+- 货币资金、经营现金流改善；&lt;br&gt;
+- 债务展期、重组、债转股方案获得通过；&lt;br&gt;
+- 审计报告没有持续经营重大不确定性、保留意见等风险；&lt;br&gt;
+- 正股不再持续跌破关键价格或触及退市指标&lt;br&gt;
+3. 正股和估值同步修复&lt;br&gt;
+- 正股止跌，成交量放大；&lt;br&gt;
+- 转股价值回升；&lt;br&gt;
+- 转债不再显著弱于正股；&lt;br&gt;
+- 百元平价溢价率从极端低位修复；&lt;br&gt;
+- 低价券、破底券的纯债溢价率和 YTM 开始回落。&lt;br&gt;
+4. 市场资金回流&lt;br&gt;
+- 转债成交额持续放大；&lt;br&gt;
+- 固收  、理财、转债基金重新增配；&lt;br&gt;
+- 机构持仓不再继续下降；可转债ETF规模不再降低，赎回减少&lt;br&gt;
+- 指数不再出现 “正股反弹、转债仍创新低” 的背离。&lt;br&gt;
+5. 其他指标&lt;br&gt;
+- 破面值数量不再扩大，K线不创新低&lt;br&gt;
+&lt;br&gt;
+最实用的筛选顺序&lt;br&gt;
+对低价转债，建议按这个顺序排查：&lt;br&gt;
+1. 是否临近到期？&lt;br&gt;
+2. 货币资金能否覆盖转债本息？&lt;br&gt;
+3. 经营现金流是否为正？&lt;br&gt;
+4. 是否有逾期、诉讼、冻结、担保代偿？&lt;br&gt;
+5. 评级是否下调，审计意见是否异常？&lt;br&gt;
+6. 正股是否存在退市、ST 或持续亏损风险？&lt;br&gt;
+7. 转债余额是否相对市值、货币资金过大？&lt;br&gt;
+8. 是否有明确的下修、促转股、展期或重组方案？&lt;br&gt;
+9. 高 YTM 是信用补偿，还是市场误杀&lt;br&gt;
+10. 负债率是否过高&lt;br&gt;
+11. 转债占比是否过高&lt;br&gt;
+12. 转债规模是否过大&lt;br&gt;
+13. 转债所处行业是否恶化
 
 
-</description><link>https://www.jisilu.cn/question/528281</link><guid isPermaLink="false">https://www.jisilu.cn/question/528281</guid><pubDate>Wed, 30 Dec 2026 00:26:00 GMT</pubDate><dc:creator>横舟</dc:creator><category>上海银行</category><category>上银转债</category><category>债券/可转债</category></item><item><title>2026-12-30 可转债 加仓 年底布局</title><description>预计年末周中位数回升至120以上25%，在116.5-119震荡45%，跌破116.5的30%；适宜进行年底布局，建议考虑业绩增长品种（ 粗略列列低价的一些品种，不做推荐：天润，翔丰，鼎捷，金杨，电化，优彩，赫达，宇邦，杭氧，九强，回天，东宝，大家可以自行收集....）；昨日招商证券的年度策略交流会新意寥寥，主要就是2027年求稳，利率债 红利股 等等...&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528302</link><guid isPermaLink="false">https://www.jisilu.cn/question/528302</guid><pubDate>Wed, 30 Dec 2026 08:50:00 GMT</pubDate><dc:creator>关山万千重</dc:creator><category>债券/可转债</category></item><item><title>寒假计划，到东莞安世看一看，闻泰的股东、债主们有什么想说的？</title><description>先请大家看看，地方对么？是不是这里？&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/09fbfc499faf53f04d59e5fa53f1e5af.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/09fbfc499faf53f04d59e5fa53f1e5af.jpg" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261230/1513f521217b501db7322e9128ab7d53.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261230/1513f521217b501db7322e9128ab7d53.jpg" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
+
+
+</description><link>https://www.jisilu.cn/question/528297</link><guid isPermaLink="false">https://www.jisilu.cn/question/528297</guid><pubDate>Wed, 30 Dec 2026 06:34:00 GMT</pubDate><dc:creator>古道西风老马</dc:creator><category>债券/可转债</category></item><item><title>股市该涨了</title><description>市场已经非常悲观，这就是底。昨天晚上国资委的消息非常重要，改变了游戏规则，是导火索。重要内容如下：进一步强化考核引领，对稳市工作取得积极成效的，在中央企业负责人经营业绩考核中给予加分奖励；因稳市工作对经济效益、资产负债率等考核指标产生负面影响的，在考核评价中予以剔除。坚持包容审慎监管，对忠实勤勉、未牟私利前提下，股票回购增持可能产生的损失给予客观评价
+
+
+</description><link>https://www.jisilu.cn/question/528296</link><guid isPermaLink="false">https://www.jisilu.cn/question/528296</guid><pubDate>Wed, 30 Dec 2026 05:15:00 GMT</pubDate><dc:creator>ygrdgd5</dc:creator><category>其他</category></item><item><title>30年国债没人关注吗</title><description>不断新高
+
+
+</description><link>https://www.jisilu.cn/question/528295</link><guid isPermaLink="false">https://www.jisilu.cn/question/528295</guid><pubDate>Wed, 30 Dec 2026 04:16:00 GMT</pubDate><dc:creator>hello你好啊</dc:creator><category>债券/可转债</category></item><item><title>2026-12-30 可转债 加仓 年底布局</title><description>预计年末周中位数回升至120以上25%，在116.5-119震荡45%，跌破116.5的30%；适宜进行年底布局，建议考虑业绩增长品种（ 粗略列列低价的一些品种，不做推荐：天润，翔丰，鼎捷，金杨，电化，优彩，赫达，宇邦，杭氧，九强，回天，东宝，大家可以自行收集....）；昨日招商证券的年度策略交流会新意寥寥，主要就是2027年求稳，利率债 红利股 等等...&lt;br&gt;
 &lt;br&gt;
 &lt;strong&gt;投资是一场人气竞赛，在人气最旺的时候买进是最危险的，在那个时候，一切利好因素和观点都已经计入价格中，而且再也不会有新的买家出现&lt;/strong&gt;...&lt;br&gt;
 &lt;br&gt;
@@ -79,10 +254,7 @@
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/528280</link><guid isPermaLink="false">https://www.jisilu.cn/question/528280</guid><pubDate>Wed, 30 Dec 2026 00:26:00 GMT</pubDate><dc:creator>捡钢镚</dc:creator><category>债券/可转债</category></item><item><title>海控b股送钱了</title><description>流通b股总额3.6亿股，每天成交量就十几万，只需要每天尾盘花十几万拉一下，就可以包壳不退市。
-
-
-</description><link>https://www.jisilu.cn/question/528277</link><guid isPermaLink="false">https://www.jisilu.cn/question/528277</guid><pubDate>Tue, 29 Dec 2026 13:26:00 GMT</pubDate><dc:creator>持有100年看看</dc:creator><category>其他</category></item><item><title>风险警示：A股斩杀线来了！</title><description>请各位低风险投资者，红利爱好者，攒股银行收息者向身边投资者普及A股2元斩杀线，主动拒绝参与概念炒作，参与低价股炒作，参与亏损股抄作！2元为A股斩杀线，一旦连续20个交易日低于1元，将直接退市！参与者血本无归！
+</description><link>https://www.jisilu.cn/question/528280</link><guid isPermaLink="false">https://www.jisilu.cn/question/528280</guid><pubDate>Wed, 30 Dec 2026 00:26:00 GMT</pubDate><dc:creator>捡钢镚</dc:creator><category>债券/可转债</category></item><item><title>风险警示：A股斩杀线来了！</title><description>请各位低风险投资者，红利爱好者，攒股银行收息者向身边投资者普及A股2元斩杀线，主动拒绝参与概念炒作，参与低价股炒作，参与亏损股抄作！2元为A股斩杀线，一旦连续20个交易日低于1元，将直接退市！参与者血本无归！
 
 
 </description><link>https://www.jisilu.cn/question/528276</link><guid isPermaLink="false">https://www.jisilu.cn/question/528276</guid><pubDate>Tue, 29 Dec 2026 13:24:00 GMT</pubDate><dc:creator>gukuaijia</dc:creator><category>其他</category></item><item><title>没人讨论508001？</title><description>可转债杀这么狠&lt;br&gt;
@@ -93,12 +265,38 @@
 抛砖引玉一下
 
 
-</description><link>https://www.jisilu.cn/question/528275</link><guid isPermaLink="false">https://www.jisilu.cn/question/528275</guid><pubDate>Tue, 29 Dec 2026 13:21:00 GMT</pubDate><dc:creator>chivesreaper</dc:creator><category>其他</category></item><item><title>隔日预测记录</title><description>以中证1000为标的，明天看跌。&lt;br&gt;
-正负0.5%不算预测对，也不算预测错。&lt;br&gt;
-记录一下，看自己的择时水平。
+</description><link>https://www.jisilu.cn/question/528275</link><guid isPermaLink="false">https://www.jisilu.cn/question/528275</guid><pubDate>Tue, 29 Dec 2026 13:21:00 GMT</pubDate><dc:creator>chivesreaper</dc:creator><category>其他</category></item><item><title>2027收缩战略，简单生活</title><description>2026年还有2个交易日结束，马年将逝，羊年款款行来。&lt;br&gt;
+当然生肖年是以农历春节分界的，2027年2月6日前出生属马，之后属羊。&lt;br&gt;
+&lt;br&gt;
+元旦前是甭想回本了，股票账户、场内基、支付宝均大幅亏损，一年薪水白领了。这与年初的设想大相径庭，2024.9.24起行情暴涨到2025年小牛到2026年陨落，没想到热度下降这么快，从成交高峰3万多亿到目前1万亿出头，像退潮一样，已经出现严重的流动性不足。&lt;br&gt;
+股票账户：全程没参与科技AI股，7月见高点后以为老登该爬坡了，但是下半年并没有，无资金照看的股可以连绵阴跌2个月不反弹；&lt;br&gt;
+场内账户：重仓中概（年-41%）、消费（-9.2%）、券商（-21%）、A500（-16%）、自由现金（-6.3%），在这些重仓大跌情况下靠可转债账户8月翻红赚2个点后大跌，11月初翻红，随着侨银转债兑付事件、华发债等引起信用危机，到最近低价债、光伏债等一系列崩盘踩踏，账户一个月之内连连大跌，实在是惨，目前只有磨时间来换取空间。&lt;br&gt;
+&lt;br&gt;
+2026年是打算将手上余钱增值，给娃攒点资本和底气，结果是偷鸡不成蚀把米。&lt;br&gt;
+2027年打算收缩投资，归集资金，给娃买套房安居。至于自己，简单生活，简单快乐，保持热爱，一切从欢。&lt;br&gt;
+&lt;br&gt;
+股票账户：继续按照月提2K，年累计提24K思路；&lt;br&gt;
+场内账户：不再坚持账户要满100投资；每月网格做T小收益提现；每季度账户分红收益，这两块估计有32K左右（目前满仓没法提现，操作留给羊年）；若买房再取现20-30&lt;br&gt;
+支付宝： 压降固收+及债，减仓行业基，以加A500宽基为主。&lt;br&gt;
+&lt;br&gt;
+把复杂的事变简单；&lt;br&gt;
+把投资从必须变为佛系。&lt;br&gt;
+心藏漂亮，眼带光芒，生活是自己喜欢的模样。&lt;br&gt;
+&lt;br&gt;
+闲庭独坐对闲花，轻煮时光慢煮茶&lt;br&gt;
+不问人间烟火事，任凭岁月染霜华&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261229/5b5daf1869d073e051df431370c839bb.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261229/5b5daf1869d073e051df431370c839bb.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/528269</link><guid isPermaLink="false">https://www.jisilu.cn/question/528269</guid><pubDate>Tue, 29 Dec 2026 09:48:00 GMT</pubDate><dc:creator>sdzyhxf</dc:creator><category>其他</category></item><item><title>可转债ETF数据跟踪，28号开始加速赎回了</title><description>市场上最大的2只可转债ETF，近半个月赎回80亿，其他没统计。28号开始加速了，看什么时候止血吧。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528268</link><guid isPermaLink="false">https://www.jisilu.cn/question/528268</guid><pubDate>Tue, 29 Dec 2026 09:41:00 GMT</pubDate><dc:creator>lsyuan88</dc:creator><category>债券/可转债</category></item><item><title>可转债ETF数据跟踪，28号开始加速赎回了</title><description>市场上最大的2只可转债ETF，近半个月赎回80亿，其他没统计。28号开始加速了，看什么时候止血吧。&lt;br&gt;
 &lt;br&gt;
 博时可转债511380 ，自12月15日以来，赎回份额5.3亿份，大约60亿；&lt;br&gt;
 &lt;br&gt;
@@ -119,120 +317,42 @@
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/528258</link><guid isPermaLink="false">https://www.jisilu.cn/question/528258</guid><pubDate>Tue, 29 Dec 2026 05:40:00 GMT</pubDate><dc:creator>高开高走</dc:creator><category>511380</category><category>可转债ETF</category><category>债券/可转债</category></item><item><title>普通人的时间只剩3年了</title><description>刚才看到一个网友老弟说不要用ai回答问题，我100%理解尊重并遵守，但这也太小看AI了。&lt;br&gt;
-&lt;br&gt;
-试问，一个大学生和一个9.9元买的计算器比赛加减乘除，有获胜的可能吗？&lt;br&gt;
-试问，一个女大学生和免费的豆包在网络上比赛说话提供情绪价值，能赢吗？&lt;br&gt;
-试问，一个老头和00年代的象棋大师程序比赛下象棋，能赢吗？&lt;br&gt;
-赢不了知道吗。&lt;br&gt;
-程序员现在已经基本投降了，但普通人还不知道，也不想知道。&lt;br&gt;
-家人们或许会说，我会做家务，AI机器人会吗? &lt;br&gt;
-我在这里回答，普通人的时间只剩3年了。&lt;br&gt;
-26年AI比25年强10倍，那么27年就要比25年强100倍，然后是1000倍，1万倍，&lt;br&gt;
-3年后，马斯克的AI机器人开始推出，OK，很多人都会受影响，鲁迅说过，栽一棵树最好的时间是20年前，然后是现在，都准备起来吧！
+</description><link>https://www.jisilu.cn/question/528258</link><guid isPermaLink="false">https://www.jisilu.cn/question/528258</guid><pubDate>Tue, 29 Dec 2026 05:40:00 GMT</pubDate><dc:creator>高开高走</dc:creator><category>511380</category><category>可转债ETF</category><category>债券/可转债</category></item><item><title>我已经有点生气了，再跌我要更生气了</title><description /><link>https://www.jisilu.cn/question/528250</link><guid isPermaLink="false">https://www.jisilu.cn/question/528250</guid><pubDate>Tue, 29 Dec 2026 02:55:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>债券/可转债</category></item><item><title>现在的转债跌的真狠</title><description>会不会再出现80元几十只？
 
 
-</description><link>https://www.jisilu.cn/question/528245</link><guid isPermaLink="false">https://www.jisilu.cn/question/528245</guid><pubDate>Tue, 29 Dec 2026 01:48:00 GMT</pubDate><dc:creator>泛晋太投资</dc:creator><category>其他</category></item><item><title>为什么价值投资要轮动</title><description>亚利桑那州立大学金融学教授Bessembinder 统计了美股近百年近三万只股票，发现一个刺眼的事实：96% 的公司终身净财富创造为零。扣掉买国债能拿到的收益后，全部正的净增量几乎都来自最顶层的 3.7%。终身跑赢国债的公司有 41%，但大部分只是小赢——真正的大赢家，是那 3.7%。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528202</link><guid isPermaLink="false">https://www.jisilu.cn/question/528202</guid><pubDate>Mon, 28 Dec 2026 01:52:00 GMT</pubDate><dc:creator>股市笨笨</dc:creator><category>其他</category></item><item><title>三房巷拍卖：精心设计的力保上市公司的方案</title><description>三房巷这一轮股权拍卖，有一个很容易看懂的算账逻辑：拍卖挂拍对价0.68元，叠加买受人额外承担、定向归还上市公司关联占用款的1.1元，合计1.78元。单纯看股权的综合成本，这个价位本身具备成交基础，如果只是简单把股份按1.78元整体打包处置，理论上也能找到接盘方。&lt;br&gt;
 &lt;br&gt;
-这就是价值投资面对的真实世界：你买一只股票拿一辈子，大概率跑不赢国债，极小概率撞上那 3.7%。而事前你无法识别谁是 3.7%——这就是“普通人”的定义。&lt;br&gt;
+但现实没有这么简单。这部分拍卖价款归属三房巷集团，而集团债务盘根错节、体量巨大，包含国资在内的众多债权人都有清偿诉求。如果资金全部汇入集团执行分配池，就要按规则由多方瓜分，真正能够用来填平上市公司占款缺口的部分，很难足额到位。&lt;br&gt;
 &lt;br&gt;
-那怎么办？轮动。&lt;br&gt;
+这正是本次特殊交易安排的核心：把1.1元的清偿义务单独剥离，由买受人直接支付给上市公司，不和集团普通债权分配混在一起。等于在司法处置里划出一道风险隔离线：平台拍卖成交款进入集团执行账户，供集团债权人分配；历史资金占用款定向给到上市公司，守住上市主体的底线。&lt;br&gt;
 &lt;br&gt;
-轮动做的第一件事：截断左尾。选错了，下期换掉，不终身持有一只归零股。长持个股是“一次赌注”，赌输了终身负回报；轮动是“多次下注”，每次错了可以改。Bessembinder 的 96% 里，有很多公司是“慢慢烂掉”的——轮动让你在它烂透之前离开。&lt;br&gt;
+代价同样清晰。集团层面实质受损，原本股权价值里可以覆盖自身债务的空间被压缩；作为集团重要债权方的国资，也不得不接受债权回收打折、回款周期拉长的现实。这是一场多方债权人共同让步的博弈。&lt;br&gt;
 &lt;br&gt;
-轮动做的第二件事：收割估值修复。价值投资买的是“便宜”。便宜的东西修复到合理后，就不再便宜——安全边际消失了。这时候不换，就是拿着一个“已经不便宜”的资产，等它变贵或变烂。便宜是当期的，不是永久的。轮动就是“便宜时买，不便宜时换”，把一次性的估值修复变成可重复的收益来源。&lt;br&gt;
+而最新报名态势，让这场博弈的走向更加明朗：合计7个包、对应总股本57.65%的标的已经有人报名，正凯集团明确参与参拍。57.65%的体量，已经触及上市公司控制权层面；正凯本身处在聚酯产业链，属于产业资本入局，不是单纯财务投资者，也给市场提供了产业整合的想象空间。&lt;br&gt;
 &lt;br&gt;
-轮动做的第三件事：用收入端兜底。高股息组合每期拿到 5%–7% 的现金分红，扣税后仍比国债高约 3 个点。收入端先过线，资本端只需要“不崩太多”。单年总回报跑赢国债的概率约 71%，五年累计约 89%，十年约 96%——时间分散把一次大赌换成多次小赢。&lt;br&gt;
+这里要区分两层信号：有人报名不等于最终拿下，7个包可以是单一主体通吃，也可能是多家分开竞逐,剩余5个包也会逐步报名。如果产业资本如愿取得控制权，后续既有希望推动占款清偿落地，也存在产业链协同、资产整合的可能性；如果标的被多方分拆拿下，后续股东结构会更分散，公司治理、债务协商的复杂度也会上升。&lt;br&gt;
 &lt;br&gt;
-所以价值投资的轮动，不是“频繁交易”，是承认自己不知道谁是那 3.7%。既然识别不了赢家，就用“每期选便宜 + 分红可持续 + 分散 + 轮动”来替代“赌一只股票终身赢”。96% 的公司终身净财富创造为零——这个事实不支持“买入并永久持有”，它支持“每期重新选，错了就换，便宜就买，不便宜就卖”。&lt;br&gt;
+得失权衡之下，整套方案优先保住的是上市公司主体。规则设计的首要目标，就是避免上市公司被巨额关联占款拖入风险警示、终止上市的结局，保住上市平台和中小股东的基本权益。上市公司一旦脱险，后续才有经营修复的基础。&lt;br&gt;
 &lt;br&gt;
-价值投资要轮动，不是因为轮动能让你撞上那 3.7%，而是因为轮动能让你在 96% 的公司上不亏太多，同时靠股息和估值修复累积多次小赢——这才是普通人能拿到的、不依赖预知赢家的回报
+这不是一笔皆大欢喜的交易，是债务危机处置里典型的取舍：集团受损、国资等债权方让利，叠加产业资本进场角逐，换取上市公司不跟着集团债务泥潭一起沉没。很多债务重组里，关键点从来不是“股份能不能卖掉”，而是卖出来的钱流向哪里、谁优先受偿、谁承担损失。三房巷这一次，把优先级写得很清楚：先托住上市公司生存底线，其余债权按序分配。&lt;br&gt;
+&lt;br&gt;
+对市场观察者而言，这是一个很有参考价值的样本：控股股东股份司法拍卖，不能只盯着竞拍价。附加代偿条款、资金隔离设计、哪些产业资本报名、多大比例标的获得意向，共同决定上市公司的命运。集团和上市主体之间的风险隔离，很多时候不是天然存在，而是法院、债权人、潜在受让方一起协商、让步之后人为划出的防线。
 
 
-</description><link>https://www.jisilu.cn/question/528244</link><guid isPermaLink="false">https://www.jisilu.cn/question/528244</guid><pubDate>Tue, 29 Dec 2026 01:45:00 GMT</pubDate><dc:creator>新日月星辰</dc:creator><category>股票</category></item><item><title>通22转债卖出的人是不是疯了？2027年4月可以回售，20+%的年化收益不要?</title><description>通22转债卖出的人是不是疯了？2027年4月可以回售，20+%的年化收益不要?， 不管跌多少，我不看账户，再熬四个月  等到2027年 102 回售给公司不就赚了？  逻辑有啥问题？   真信  通威 回售违约？ 熬4个月都熬不到？？？？？？？？？？？
+</description><link>https://www.jisilu.cn/question/528164</link><guid isPermaLink="false">https://www.jisilu.cn/question/528164</guid><pubDate>Sat, 26 Dec 2026 08:15:00 GMT</pubDate><dc:creator>e老实和尚</dc:creator><category>可转债</category><category>三房转债</category><category>债券/可转债</category></item><item><title>光伏转债囚徒困境，合理位置在哪里</title><description>目前收益率前排四家大的光伏债，通威，晶澳，天合，晶能。&lt;br&gt;
+研究公司报表后发现，四家目前都是资金极其紧张，光伏企业目前面临囚徒困境，所有企业都不敢减产，因为目前还需要生产提供的现金流付工资还利息，银行信贷才能稳。而不减产，就会严重供过于求，大家一起继续亏损。&lt;br&gt;
+最终的结局是这四家之中必然会倒下一家，之后供求平衡，其他家生存下来（最好情况）&lt;br&gt;
+所以在目前不知道是哪家会倒下，哪家会生存的情况下，可以把这4家想成一个组合。&lt;br&gt;
+目前价格下，四家债券能提供的税前总收益刚好为101%，而其中有一家必然无法还本付息，刚刚能覆盖本金，无法提供任何收益，且原101%收益中来自这家的收益（以晶澳为例为35%）也无法得到，目前处于绝对高估状态，没有价值。&lt;br&gt;
+那么什么位置可以算作合理位置：&lt;br&gt;
+按照比较低的收益预期算，100%本金+35%损失收益+5%组合预期年化收益*3（其余3家）=150%&lt;br&gt;
+即至少要提供总量150%收益才能有一定价值，距离目前还有50%差距，平均到4家则约还差12.5%&lt;br&gt;
+恰好基本对应前期低点位置。&lt;br&gt;
+&lt;br&gt;
+个人观点仅供参考。
 
 
-</description><link>https://www.jisilu.cn/question/528212</link><guid isPermaLink="false">https://www.jisilu.cn/question/528212</guid><pubDate>Mon, 28 Dec 2026 03:13:00 GMT</pubDate><dc:creator>价值迷雾</dc:creator><category>通威股份</category><category>通22转债</category><category>债券/可转债</category></item><item><title>熊市陪伴，牛市闭嘴，2027年是不容易的一年</title><description>熊市陪伴，牛市闭嘴，2027年是不容易的一年&lt;br&gt;
-2027年估计会发生交易量跌破万元&lt;br&gt;
-两融跌破2万亿&lt;br&gt;
-好在有国家队护盘，预计3300一线可以抵抗&lt;br&gt;
-大行情，大题材，大恐慌，牛市做前两项，熊市做大恐慌。&lt;br&gt;
-要勇敢并且灵活地和国家队一起战斗。&lt;br&gt;
-有些机会只有熊市才有
-
-
-</description><link>https://www.jisilu.cn/question/528192</link><guid isPermaLink="false">https://www.jisilu.cn/question/528192</guid><pubDate>Sun, 27 Dec 2026 11:23:00 GMT</pubDate><dc:creator>luckzpz</dc:creator><category>其他</category></item><item><title>我已经看到好多鼓吹通22转债的帖子了</title><description>上次这么多帖子鼓吹的是100左右的闻泰转债，这次是95的通22，大家要提高警惕，无利不起早，市场怎么定价肯定有其原因的！
-
-
-</description><link>https://www.jisilu.cn/question/528183</link><guid isPermaLink="false">https://www.jisilu.cn/question/528183</guid><pubDate>Sun, 27 Dec 2026 03:06:00 GMT</pubDate><dc:creator>jsfq</dc:creator><category>通威股份</category><category>通22转债</category><category>债券/可转债</category></item><item><title>一个被AI量化高频反复收割的散户在2026年的年终呐喊！～赵甲</title><description>还有四个交易日，2026年就终结了。&lt;br&gt;
-  今年损失了近10万卒，同样的指挥作战，在前几年，年年都有收成，今年却是败走麦城。&lt;br&gt;
-&lt;br&gt;
-  亏损在于时代变了，AI量化全面渗透了股市，量化高频机构可以毫秒级扫描全网数据，供需、异动，瞬间就能完成建模交易，提前把利好预期吃到了嘴，而我要等到晚上洗完澡躺在床上用肉眼去观察公众号，网站的这些数据，在速度上全处于劣势，每次进场都成了被收割的对象，还是反复的收割，好久都没有体会过盈利的开心了！&lt;br&gt;
-&lt;br&gt;
-   今年我看出了这股市有点不对劲，于是我每次只投入20多万卒作战，结果还损失了一半50%。&lt;br&gt;
-&lt;br&gt;
-  亏损以后，11月份我到了苏州上海去散心，落脚在城区的宾馆，不远处就是最繁华的商圈，大型商场内也是冷冷清清，沿街商铺跟我的家乡一样没啥人，关门转店的倒是不少，我脑子里想起了镇上开商店的亲戚，以前逢年过节生意红火，烟酒百货，利润好的很，而现在网购可以买到低价的正品，日用、酒，生鲜蔬菜，不少价格甚至比他进货价都便宜、在线上的冲击下实体小店早就不是什么刚需了！不管在哪个城市的各行各业传统模式都被冲击的七零八落，被资本降维打击。&lt;br&gt;
-&lt;br&gt;
-  过了今年就37岁了，到了人生下半程扛重担的时候，父母，孩子，样样都要多花钱了，这点本金真的经不起折腾，实在也输不起了，我在想以后到底是及时收手踏实过日子，还是在梭哈几次？&lt;br&gt;
-  内心现在还不甘离开，如果ZF能出台利益散户的规则，我还愿意像当年一样全仓一键买入。否则……！
-
-
-</description><link>https://www.jisilu.cn/question/528178</link><guid isPermaLink="false">https://www.jisilu.cn/question/528178</guid><pubDate>Sat, 26 Dec 2026 13:57:00 GMT</pubDate><dc:creator>赵甲</dc:creator><category>其他</category></item><item><title>闻泰转债重大进展！收到证监会与华泰联合回函</title><description>重大进展！同一天收到证监会与华泰联合回函，闻泰转债4亿债主正式上桌，距离10%法定红线只差临门一脚！&lt;br&gt;
-&lt;br&gt;
-此前我们代表已集结的 4亿元面值 持有人，正式向受托管理人华泰联合证券发送了《提议召开债券持有人会议函》，并同步通过证监会渠道反映了债主的核心关切。截至今天（12月23日），&lt;strong&gt;两封极具分量的官方回函全部落地！&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-事实证明：在资本市场，在评论区抱怨换不来尊重，但专业、合法、有组织的集体发声，监管和机构真的会听。&lt;br&gt;
-&lt;br&gt;
-下面直接上干货，把两封回函的核心信息、背后的博弈信号，以及我们接下来的硬核动作，向大家透明汇报。&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;进展一：证监会公众留言正式回复——湖北局已挂号督办，精准点名华泰！&lt;/strong&gt;&lt;br&gt;
-今天上午 10:21，证监会公众留言栏目正式下发回复意见，核心原文如下：&lt;br&gt;
-&lt;br&gt;
-“湖北局已督促公司就闻泰转债后续兑付有关事宜做好信息披露和投资者沟通相关工作，维护债券持有人合法权益；同时湖北局已督促华泰联合证券有限公司勤勉尽责，公正履行受托管理职责，不得损害债券持有人合法权益。”&lt;br&gt;
-&lt;br&gt;
-怎么读懂这封回函的分量？&lt;br&gt;
-&lt;br&gt;
-正式纳入属地监管视野：闻泰转债的兑付风险与持有人诉求，已经不是散户的自说自话，而是正式进入属地证监局（湖北局）的督导台账。&lt;br&gt;
-&lt;br&gt;
-给受托管理人划出红线：监管特意用了“公正履行”和“不得损害债券持有人合法权益”两个词。这意味着华泰联合证券在后续的年报审计跟踪、资金核查及会议召集中，必须有可核查的实质履职动作，不能和稀泥，更不能偏袒发行人。&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;进展二：华泰联合证券正式回函——告别模板敷衍，开始实质性对接“持有人代表”&lt;/strong&gt;&lt;br&gt;
-与此同时，华泰联合证券也对我们的《4亿元闻泰债持有人提议召开会议函》作出了逐条书面回复，释放出两个极其关键的信号：&lt;br&gt;
-&lt;br&gt;
-不再用三行字打发，逐一认领了我们的核心关注点： 华泰在回函中明确表示，将重点关注发行人的可用资金及资产受限情况、资产处置回款、永久补流资金使用、关联采购及预付款安排；并将就我们提出的设立偿债专户、抵质押增信、加强资金支出管理、财产保全、境外审计脱敏核验及应急处置预案等建议，与发行人及相关方沟通并持续跟踪年度审计进展。&lt;br&gt;
-&lt;br&gt;
-正式认可“持有人代表”身份，启动核验前置沟通： 华泰在回函中明确提出，将与联络代表沟通授权文件、核验材料范围及安全提交方式（并基于合规审慎，提醒在提交方式明确前暂勿发送完整账户信息）。这说明我们 4亿元（约5.59%）的集结体量已经具备了谈判桌的“入场券”。&lt;br&gt;
-&lt;br&gt;
-冷静看清现实：为什么我们必须立刻冲刺 10%？&lt;br&gt;
-两封回函是阶段性胜利，但我们必须保持绝对清醒：华泰在回函中也精准卡位了规则——“将结合募集说明书及会议规则，核查会议召集条件”。&lt;br&gt;
-&lt;br&gt;
-根据《债券持有人会议规则》，单独或合计持有未偿还债券面值总额 10% 以上（按当前剩余规模测算，约 7.15 亿元），才拥有依法书面提议强制召开债券持有人会议的硬权力！&lt;br&gt;
-&lt;br&gt;
-我们目前的家底：已有 2 个核心交流群，近 800 名持有人，统计筹码约 4 亿元（占比约 5.59%）。&lt;br&gt;
-&lt;br&gt;
-我们的下一步动作：今天我们已正式起草回复华泰的函件，随函附上湖北证监局回复及脱敏持有人汇总清单，要求华泰尽快指定实名项目对接人、下发核验清单与时间表；同时，这封回函将同步抄送给前十大及主要机构持有人，打通“散户+大户+机构”的联合阵线！&lt;br&gt;
-&lt;br&gt;
-距离 2027 年 7 月 28 日 闻泰转债到期只剩 7 个多月，2026 年年报审计窗口近在眼前。4 亿已经让监管发声、让券商坐直了身子；只要再推进 3 亿多筹码，击穿 10% 法定红线，持有人会议的主动权就将牢牢握在债主自己手里！&lt;br&gt;
-&lt;br&gt;
-全网继续召集：每一张债券，都是谈判桌上的真筹码&lt;br&gt;
-如果你手里还拿着闻泰转债，请不要再独自焦虑或观望。无论你持有 100 张还是 100 万张，现在加入就是最关键的增量：&lt;br&gt;
-&lt;br&gt;
-致广大中小持有人： 目前两个核心群已有近 800 位同路人，我们坚持理性、专业、阳光、依法维权。备注“闻泰+持仓张数”（如“闻泰5000”）。进群需验证脱敏持仓截图（遮挡姓名和资金账号，仅保留标的、张数及当日时间），杜绝无关人员混入。&lt;br&gt;
-&lt;br&gt;
-致机构持有人及重仓大户： 我们已建立与受托管理人华泰联合证券的正式书面沟通渠道，并留存完整的监管反馈底稿。如需审阅完整函件、共享底层核查清单或探讨联合推进 10% 提议召开持有人会议，欢迎通过私密邮箱 [&lt;a href="mailto:1309205833@qq.com"&gt;1309205833@qq.com&lt;/a&gt;] 或雪球私信直接对接（支持助理对接与全程保密）。&lt;br&gt;
-&lt;br&gt;
-【合规声明】本文所述监管回复及受托管理人回函均基于真实书面往来，不构成任何投资建议。本次联合行动完全依据《公司债券发行与交易管理办法》及《募集说明书》赋予持有人的合法权利开展，旨在推动透明信披与理性沟通，维护全体债券持有人合法权益。&lt;br&gt;
-&lt;br&gt;
-顺手转发或点赞，让更多还在孤军奋战的闻泰债主看到——我们正在把筹码一步步推向 10%！&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261223/89197bfb9e5583db3f411ab8337c8931.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261223/89197bfb9e5583db3f411ab8337c8931.png" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261223/36b1ba95188a48d0f453efd2ed42d1de.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261223/36b1ba95188a48d0f453efd2ed42d1de.png" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/528042</link><guid isPermaLink="false">https://www.jisilu.cn/question/528042</guid><pubDate>Wed, 23 Dec 2026 04:54:00 GMT</pubDate><dc:creator>套利王</dc:creator><category>可转债</category><category>600745</category><category>闻泰转债</category><category>*ST闻泰</category><category>st闻泰</category><category>安世</category><category>债券/可转债</category></item><item><title>人民币有贬值压力吗？</title><description>今天我学了篇文章，里面讲国际收支，包含经常项目（Current Account），资本项目（Capital Account）&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/528097</link><guid isPermaLink="false">https://www.jisilu.cn/question/528097</guid><pubDate>Thu, 24 Dec 2026 09:52:00 GMT</pubDate><dc:creator>laoxu31</dc:creator><category>光伏</category><category>通22转债</category><category>天23转债</category><category>晶澳转债</category><category>债券/可转债</category></item><item><title>人民币有贬值压力吗？</title><description>今天我学了篇文章，里面讲国际收支，包含经常项目（Current Account），资本项目（Capital Account）&lt;br&gt;
 &lt;br&gt;
 我简单理解是&lt;br&gt;
 经常项目是卖货&lt;br&gt;
@@ -261,346 +381,344 @@
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/527964</link><guid isPermaLink="false">https://www.jisilu.cn/question/527964</guid><pubDate>Sun, 20 Dec 2026 09:47:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>其他</category></item><item><title>现在低于1元的股19多家啊，1元左右徘徊的100多家</title><description>本人13年入市，也就13年14年有过这么多&lt;br&gt;
-现在市场变化真大呀，没年ipo100多家，退市预计50家左右&lt;br&gt;
-有进有出常态话&lt;br&gt;
-现在真的不敢玩老破小了！以前还能赌壳资源，并购重组，炒小市值，玩不动了&lt;br&gt;
-价值投机或者投资才是未来趋势
+</description><link>https://www.jisilu.cn/question/527964</link><guid isPermaLink="false">https://www.jisilu.cn/question/527964</guid><pubDate>Sun, 20 Dec 2026 09:47:00 GMT</pubDate><dc:creator>帅牛</dc:creator><category>其他</category></item><item><title>和邦转债都没人讨论吗？</title><description>除了规模大一点，股价不到2元，好像也没啥大瑕疵了吧，到期收益1.86%，溢价率12.77%，好歹也是细分化工市场龙头都没人发帖讨论。
 
 
-</description><link>https://www.jisilu.cn/question/527900</link><guid isPermaLink="false">https://www.jisilu.cn/question/527900</guid><pubDate>Thu, 17 Dec 2026 10:40:00 GMT</pubDate><dc:creator>hello你好啊</dc:creator><category>股票</category></item><item><title>破面股票创记录了</title><description>突破十只了。这次会有不少退市吧。&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/527824</link><guid isPermaLink="false">https://www.jisilu.cn/question/527824</guid><pubDate>Tue, 15 Dec 2026 08:44:00 GMT</pubDate><dc:creator>韭浪</dc:creator><category>和邦生物</category><category>和邦转债</category><category>债券/可转债</category></item><item><title>600256 备忘录</title><description>大湖老师，鹏总 看好的强势股票。&lt;br&gt;
+技术面很好[涨的快而多，下跌幅度小]&lt;br&gt;
+买点:回调 50%/250 日均线附近有支撑/&lt;br&gt;
+风险评估:大盘处于熊市，经济危机可能...&lt;br&gt;
 &lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261125/93a5eb46e48098e97a6fe4fd34a20b5c.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261125/93a5eb46e48098e97a6fe4fd34a20b5c.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261125/7007c67bbacdb7c2a03e89e2d4b61787.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261125/7007c67bbacdb7c2a03e89e2d4b61787.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
 &lt;div class="aw-comment-upload-img-list"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261216/a80957694bbefb0bca40b3a1517ef545.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261216/a80957694bbefb0bca40b3a1517ef545.png" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/527852</link><guid isPermaLink="false">https://www.jisilu.cn/question/527852</guid><pubDate>Wed, 16 Dec 2026 02:38:00 GMT</pubDate><dc:creator>by888</dc:creator><category>股票</category></item><item><title>开贴立纪律：我的 IC/IM滚贴水计划</title><description>一、为什么开这个贴&lt;br&gt;
+</description><link>https://www.jisilu.cn/question/527216</link><guid isPermaLink="false">https://www.jisilu.cn/question/527216</guid><pubDate>Wed, 25 Nov 2026 07:50:00 GMT</pubDate><dc:creator>散户长相守</dc:creator><category>其他</category></item><item><title>创业板将在11月上旬启动强力反弹</title><description>近期创业板出现极其剧烈的下跌，市场一片哀嚎，我提点个人的不同看法。&lt;br&gt;
+大周期上，我认为26年在牛转熊的过程中。但即使牛转熊，也不会无限下跌。&lt;br&gt;
+短周期上，强力反弹将在11月上旬启动，理由如下：&lt;br&gt;
+&lt;ol&gt;&lt;li&gt;全市场的第一轮恐慌杀跌已满足时间和空间。 &lt;br&gt;
+以万得全A为参考。&lt;br&gt;
+21年末牛转熊第一波杀跌，从2021/12/10到2022/4/27日见底，经历138个自然日，跌幅29%。&lt;br&gt;
+本轮杀跌从2026年7月1日开始，如果持续到2026年11月15日，也将经历了137个自然日，仅需在上周五基础上再跌6%，即可达到29%跌幅。&lt;/li&gt;&lt;li&gt;创业板接近长期支撑线&lt;br&gt;
+创业板的长期支撑线在1950左右，距离目前跌幅仅有19%。该位置可认为是熊市的大底。牛转熊的首轮杀跌一般不会直接杀到大底，一般会在60-100月线反复，以上周五为基准，测算跌幅应当在5%以内。按目前创业板的跌速，也就是一眨眼的事。&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261031/645cd97bdda48ecf4ddf9506b3cefd0b.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261031/645cd97bdda48ecf4ddf9506b3cefd0b.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;/li&gt;&lt;li&gt;创业板再下跌估值将开始有吸引力。&lt;br&gt;
+按相对保守的股债性价比和PB估值看，创业板再下跌10%左右就会具备性价比，下跌20%左右触发极值信号。&lt;br&gt;
+———————————分割线20261128更新————————————&lt;br&gt;
+操作复盘：&lt;br&gt;
+从11月初开始看多抄底，一边买入创业板ETF和成长ETF，一边卖沽创业板ETF期权做多。&lt;br&gt;
+11月16日指数破位叠加黄仁勋事件影响，直接止损ETF现货仓位，后续主要通过持有卖沽创业板ETF期权做多。&lt;br&gt;
+截至2026年11月27日收盘，卖沽仓位盈利，但由于现货止损，本次抄底总体仍亏损。&lt;/li&gt;&lt;/ol&gt;&lt;br&gt;
+后续注意：&lt;br&gt;
+一是控制整体仓位；二是更多使用衍生品和转债工具，提高胜率；三是放低在熊市中的收益预期。&lt;br&gt;
 &lt;br&gt;
-最近系统了解了滚贴水策略。我的判断是：在保证金准备充足、心理建设到位的前提下，这是一个收益来源比较清晰、风险相对可控的策略。&lt;br&gt;
+本帖正文不再更新。&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
+
+
+</description><link>https://www.jisilu.cn/question/526422</link><guid isPermaLink="false">https://www.jisilu.cn/question/526422</guid><pubDate>Sat, 31 Oct 2026 05:27:00 GMT</pubDate><dc:creator>看世界的角度</dc:creator><category>股票</category></item><item><title>不仅仅是恒科，连沪深300也是</title><description>六年白玩&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20261018/aaca1a6c1de98e18be8b7f2822564aa4.jpeg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261018/aaca1a6c1de98e18be8b7f2822564aa4.jpeg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
+
+
+</description><link>https://www.jisilu.cn/question/526033</link><guid isPermaLink="false">https://www.jisilu.cn/question/526033</guid><pubDate>Sun, 18 Oct 2026 14:45:00 GMT</pubDate><dc:creator>黑比诺葡萄酒</dc:creator><category>其他</category></item><item><title>目前而言，现金理财兼顾流动性和收益率的最好途径是什么？</title><description>最近几个月因为各种原因一直在慢慢减仓&lt;br&gt;
 &lt;br&gt;
-但翻了大量爆仓帖之后，我把别人踩过的坑归成五类：&lt;br&gt;
-1. 浮盈加仓；&lt;br&gt;
-2. 杠杆加得过高；&lt;br&gt;
-3. 心理建设不足，底部割肉；&lt;br&gt;
-4. 未提前做好极端小概率事件发生时的应对策略；&lt;br&gt;
-5. 做短期择时，计划高抛低吸，结果反而错过大行情。&lt;br&gt;
+原来可用资金一直留在银河证券做每日自动余额理财金自来。但是这个貌似收益率只有年化0.5%左右？&lt;br&gt;
 &lt;br&gt;
-这几条基本都不是策略本身的问题，是执行的问题。所以开这个贴：任何操作前都先发帖，把理由写清楚，逼自己认真过一遍再动手，避免头脑发热胡乱操作。&lt;br&gt;
+想问问大家如果是十来万到，几十万的资金，一般如何理财，收益率既高点，又可以随时发现机会就很方便的转成现金买入标的？？&lt;br&gt;
 &lt;br&gt;
-二、三条红线（不讨论、不临时松动）&lt;br&gt;
+目前看是不是只有银华日利之类的场内货基？（虽然收益率也只有年化1个点，但要十万资金一年也有1千利息，聊胜无于吧）&lt;br&gt;
 &lt;br&gt;
-① 浮盈不加仓；&lt;br&gt;
-② 不做短期择时；&lt;br&gt;
-③ 开仓或加仓前，必须先想清楚极端小概率事件的应对策略。&lt;br&gt;
+当然要是资金几百个，那肯定是去北交所，或者冲量，但是资金只有几十个肯定没啥指望&lt;br&gt;
 &lt;br&gt;
-三、开仓计划&lt;br&gt;
+纯理财产品可能有年化2个点甚至更高的，但是流动性和收益波动性可能不尽如人意&lt;br&gt;
 &lt;br&gt;
-· 账户：股指期货权限预计下周开出。&lt;br&gt;
-· 入场条件：中证1000指数回调至 6000 点以下择机开仓。&lt;br&gt;
-· 合约节奏：隔月换合约的贴水更高，先按「隔月滚贴水」执行。&lt;br&gt;
-· 品种选择：目前 IC 贴水高于 IM。开仓时若这一关系仍成立，就先滚 IC；若开仓时两者贴水已差不多，就滚 IM。&lt;br&gt;
+当然每款产品都有适用人群，我的要求就是收益率还行，流动性好，还不麻烦&lt;br&gt;
 &lt;br&gt;
-四、加仓规则&lt;br&gt;
+大家有没有更好的推荐的？&lt;br&gt;
 &lt;br&gt;
-· 指数上升期间：坚决不加仓。&lt;br&gt;
-· 指数维持在 6000 点附近、且再凑够一手保证金：可再开 1 手。&lt;br&gt;
-· 指数下跌至 4500 点：从其他资产挪一部分过来，再开 1 手。&lt;br&gt;
-· 除以上情形外不加仓；每次加仓前，按第二节第③条先写极端情形应对，并发帖。&lt;br&gt;
+谢谢
+
+
+</description><link>https://www.jisilu.cn/question/522278</link><guid isPermaLink="false">https://www.jisilu.cn/question/522278</guid><pubDate>Thu, 11 Jun 2026 10:44:00 GMT</pubDate><dc:creator>lgs11</dc:creator><category>其他</category></item><item><title>构建永久投资组合，轻松偿还房贷</title><description>本人70初生人，籍贯四川，现于江苏工作。二十多年前母亲来江苏帮我照料孩子，老家的石头水泥平顶房就此闲置，虽未塌陷但已无法居住。弟弟妹妹长期在重庆务工，近年也贷款在当地置业安家，母亲念旧，想落叶归根，前几年便到重庆与弟弟妹妹同住。念及老人辛苦一生，想为她置办一处单独安稳的住处，遂在2024年1月，于弟弟妹妹家附近贷款45万购置了一套两居室（商贷利率记得是3%多一点），毛坯总价75.2万，因是老人刚需住房，购置时未过多纠结楼市后市走势，事后发现入手后两年房价下跌近20%。&lt;br&gt;
 &lt;br&gt;
-五、保证金与后备资金&lt;br&gt;
+此次房贷选择等额本金还款方式，期限22年，至2046年2月还清，目前距离还清仍有整整20年。截至目前，除2026年3月需还款2829.54元外，尚欠银行本金406261.42元。当初选择22年长期限，本是为了降低月供压力，且2024年初恰逢股市低点，也曾期盼牛市来临，能靠投资收益一次性结清房贷，免去后续烦忧。&lt;br&gt;
 &lt;br&gt;
-· 总预备保证金：80 万。&lt;br&gt;
-· 其中 40 万入期货账户：开 1 手 IC 或 IM，另开 1 手与股指低相关的铁矿石。&lt;br&gt;
-· 其余 40 万放债基 + 可转债摊大饼，作为后备保证金，不挪作他用。&lt;br&gt;
-· 每天查看保证金情况。&lt;br&gt;
-· 补足触发线：账户保证金不足以覆盖一个跌停时，按以下顺序补充：&lt;br&gt;
-  1）平掉铁矿石仓位；&lt;br&gt;
-  2）卖出债基；&lt;br&gt;
-  3）卖出可转债。&lt;br&gt;
+股市历经2021-2023年三年下跌后，2024、2025年牛市如期而至，上证指数重回4100点以上，可我重仓持有腾讯、消费红利、白酒等标的，始终未能赶上这波行情，属于自己的牛市迟迟未到。不少大V对2026年股市并不看淡，但也认为后续上涨过程难一帆风顺，如今我已不再奢求靠牛市一步到位还清房贷，可若每月从工资中扣款还贷，又总觉心有不甘。&lt;br&gt;
 &lt;br&gt;
-六、计划数据表&lt;br&gt;
+身为70后，一路苦过来，如今的自住房和些许积蓄，全靠平日省吃俭用积攒而来。岁月匆匆，转眼离退休已不远，我和妻子至今连一次长途远游都未曾有过，更别提出国看看。人生苦短，难道还要为了还贷，继续紧巴巴地过日子，每月从工资里抠钱还款吗？当然不，我想做出改变——今后的工资，包括退休后的养老金，都尽数用于生活，多安排出游，不必太过节俭，稍稍提升自己的生活品质。&lt;br&gt;
+&lt;br&gt;
+想要兼顾生活品质与房贷还款，自己的投资迟迟未达预期，那每月的房贷从何而来？长期浸泡于集思录，受@三层阁老师《百岁个人养老年金》中按月提取5000元养老金的投资组合启发，我转念一想，何不借鉴此思路，单独设立一个账户，构建专属投资组合，按月从中提取资金偿还房贷？这样一来，房贷还款不再占用工资，20年后房贷还清时，账户本金或许还能有所增值。&lt;br&gt;
+&lt;br&gt;
+带着这个想法，我重新研读了《哈利・布朗的永久投资组合》一书，还借助AI对比了股债平衡、全天候投资组合、永久组合等多种投资策略，最终认为永久组合操作简单、易落地，便开始筛选标的：长债选30年国债ETF，规模和流动性均无问题；黄金ETF择规模和日成交量最大的；现金类选短融ETF；股票类按哈利・布朗的建议，本应选覆盖全市场的ETF，A500ETF虽贴合建议，但我觉得其收益偏低，便换成了自己长期关注的自由现金流ETF和中证全指红利质量ETF，同时结合书中国际资产占比5%-10%的建议，标普500ETF成为不二之选。初步敲定标的为：长债511090、黄金518880、现金511360、股票159232（中证自由现金流ETF）、159209（中证红利质量ETF）、159655（标普500ETF）。&lt;br&gt;
+&lt;br&gt;
+上述标的中，仅518880（黄金ETF）于2013年7月成立，是唯一覆盖完整市场周期的标的，其余标的成立时间较短，无法直接回测收益。为此，我手工统计了中证全指自由现金流全收益指数（932365）、中证全指红利质量全收益指数（932315）、标普500指数2014-2025年12年的周收盘数据，518880则直接采用其周净值回测（其中159232、159209扣除0.5%年托管费及跟踪偏差费用，159655扣除1.5%年托管费及跟踪偏差费用）。测试发现，经典永久组合（股票25%、债券25%、黄金25%、现金25%），无论是否进行年度平衡或阈值偏离平衡，年化收益均达不到10%。&lt;br&gt;
+&lt;br&gt;
+于是我对组合进行改良，最终敲定0%现金组合：股票40%（159232占16%、159209占16%、159655占8%）、债券40%、黄金20%；不进行年度再平衡，设定相对偏离阈值±14%时触发再平衡。经回测，该改良组合年化收益勉强可达12%，且2014-2025年这12年间年年实现正收益，即便是市场低迷的2018年、2022年，也分别取得了0.95%、0.51%的收益。&lt;br&gt;
+&lt;br&gt;
+2026年2月27日盘中，我在一个免五佣金的证券账户中，转入待还房贷本金406261.42元，按改良组合比例买入各类资产。因511090（30年期国债ETF）单价超100元，份额颗粒较大，无法精准买入40%的比例，剩余1万元以内资金，便用511220（上证城投债ETF）代替，凑足组合比例。&lt;br&gt;
+&lt;br&gt;
+截至2026年2月27日收盘，账户持仓及占比如下：&lt;br&gt;
+债券类：511090（30年期国债ETF）1400份，占比39.58%；511220（上证城投债ETF）100份，占比0.25%，债券合计占比39.83%&lt;br&gt;
+黄金类：518880（黄金ETF）7400份，占比19.9%&lt;br&gt;
+股票类：159232（中证自由现金流ETF）47000份，占比16.04%；159209（中证红利质量ETF）50700份，占比15.98%；159655（标普500ETF）18300份，占比8.02%，股票合计占比40.04%&lt;br&gt;
+现金余额：924.04元&lt;br&gt;
+初始成本：406261.42元，盘中上涨0.09%，2026年2月底收盘持仓总资产406642.14元。&lt;br&gt;
+&lt;br&gt;
+后续规划：每月卖出股票、债券、黄金三类资产中向上偏离比例较大的标的，连同账户现金余额，凑足次月房贷还款金额，提取用于还贷。该账户为房贷专属账户，后续不再新增任何资产，仅按需取出还款资金。&lt;br&gt;
+&lt;br&gt;
+今日借集思录这块宝地，记录我的房贷还款历程，后续每月月底卖出资产提取还款金后，会更新一次账户情况；若遇资产大幅波动，达到±14%相对偏离阈值触发再平衡操作，也会额外更新一次，与各位集友一同见证。&lt;br&gt;
+&lt;br&gt;
+以下内容于2026年3月1日16:23更新：&lt;br&gt;
+&lt;br&gt;
+结合集友建议调整房贷投资组合，思路与规划详叙，恳请各位指正&lt;br&gt;
+&lt;br&gt;
+昨日发帖分享了为偿还房贷搭建的永久投资组合，有幸收到@wxhcome1987、@walkerdu等多位大佬专业又中肯的建议，在此一并致以诚挚的感谢！&lt;br&gt;
+&lt;br&gt;
+考虑到当下股、债、金均处于高位，而我的房贷为等额本金还款方式，前几年每年需偿还当前本金约8%的金额。若未来2-4年投资收益不及预期，大概率会如集友所言，陷入割肉动用本金还贷的窘境，一步踏错，后续操作便极易陷入被动。基于此，我决定听取各位集友的建议调整投资组合，以求行稳致远，但具体该如何优化，纠结了一上午，始终难以定夺。&lt;br&gt;
+&lt;br&gt;
+恰逢@wxhcome1987老师再次给出针对性建议，其中“现在的可转债就是之前的分级a、大幅折价的封闭基金、低波打新”“要降低波动，其实很简单，不用搞组合，降低仓位就行了，转债+现金（类现金）就够了”“别的品种根本控制不了回撤，牛市涨的少就不跌了，这种错觉千万不要有，谁知道能跌多少”这些观点点醒了我，让我豁然开朗。遂决定采纳老师的建议，重构转债+类现金的投资组合，兼顾低波动与房贷还款的需求。&lt;br&gt;
+&lt;br&gt;
+为做好此次组合配置，我查阅了集思录的可转债历史数据：可转债中位数价格最低点约93.13元（对应2018年底的市场冰点），高点则为本周三（2026年2月25日）创下的144.3元。并据此明确划分估值区间，具体为：低估区＜110元、合理区110-125元、均衡区125-130元、高估区＞130元。&lt;br&gt;
+&lt;br&gt;
+结合上述估值区间，我拟定了动态仓位配置比例，后续将严格执行这一纪律：&lt;br&gt;
+高估区（＞130元）：可转债30%，现金70%&lt;br&gt;
+均衡区高区（125-130元）：可转债40%，现金60%&lt;br&gt;
+均衡区低区（120-125元）：可转债50%，现金50%&lt;br&gt;
+合理区高区（115-120元）：可转债60%，现金40%&lt;br&gt;
+合理区低区（110-115元）：可转债70%，现金30%&lt;br&gt;
+低估区（＜110元）：可转债90%，现金10%（最低10%现金专款专用，仅用于还贷，此纪律坚决不可破）&lt;br&gt;
+&lt;br&gt;
+标的选择方面，可转债端我将采用多参数策略选取12只标的构建组合，策略涵盖价格、到期收益率、转股溢价率、剩余规模等指标，选债逻辑为不考虑正股质地、不剔除ST标的，坚持“烂股好债”原则，但需剔除强赎倒数最后几天、即将到期等标的。这里需向各位集友说明，参考多位大V的经验，这类策略公开后极易失效或引发跟风，因此具体策略暂不公开，还望大家见谅。&lt;br&gt;
+&lt;br&gt;
+类现金端，@wxhcome1987 老师在回帖中提到 “高级一点还可以用绝对防御转债代替一部分现金”，但我考虑到转债整体下跌时，绝对防御转债也会同步承压下跌，故未采用这一方式。原本计划选用 511360 短融 ETF 作为类现金标的，却因该标的收益表现不尽如人意，且若转债估值长期处于高位，大仓位持有这类低收益现金资产，无法实现资金的收益增强，未免可惜。最终决定选用 5 年期以内的短债类 ETF 做现金增强，标的选定 159649 华安中债1-5年国开行债券ETF、511220华泰柏瑞上证城投债 ETF（久期 2-4 年）等，这类标的流动性佳、收益稳健，且与可转债的相关度低，能有效分散组合风险，高度适配类现金资产的配置需求。账户将留存万元以下的现金，专门作为转债轮动调仓的备用金，同时兼顾每月还贷的资金支取需求。&lt;br&gt;
+&lt;br&gt;
+@wxhcome1987老师此前也提到，做投资“要更注重超额收益，以穿越牛熊”。做可转债投资，本应与集思录可转债等权指数对比看超额收益，但本次组合加入了现金仓位，以我的目前能力，暂无法跟上等权指数的走势，遂重新设定收益锚定目标：《哈利・布朗的永久投资组合》一书中提及美股组合年化收益约9%-10%，国内多位大V测算A股年化收益上限约6%-8%，我便以8%年化收益为锚点，检验本次转债+类现金组合能否达成。若能实现这一目标，便能覆盖前几年每年近8%的本金还款要求，最终实现“房贷还清，本金仍在，甚至有所增值”的期望（增值部分依托后续逐年递减的房贷还款金额实现）。&lt;br&gt;
+&lt;br&gt;
+关于本次组合能否达成8%的年化收益目标，我也做了初步的测算与复盘：我关注可转债投资已有数年，几乎每天都会看@持有封基老师的帖子，但此前一直未能摸索出可行的策略，主要以大家耳熟能详的双低转债试错为主，收益不尽如人意；近几个月才切换为当前的多参数轮动策略，期间因收益跑赢等权指数有过多次加仓，具体收益难以精准核算。从交易APP数据来看，2026年以来我的可转债仓位收益为10.35%，小幅跑赢可转债等权指数的8.82%。&lt;br&gt;
+&lt;br&gt;
+当前可转债市场处于高估区（＞130元），按既定纪律应配置可转债30%、现金70%，以此仓位测算，可转债端可贡献收益约4%，若今年市场持续高位波动，30%的转债仓位想要实现8%的整体年化收益，应无太大问题。若后续可转债价格回落，我将按纪律逐步提升转债仓位，按平均50%的转债仓位估算，我的多参数轮动策略经回测长期年化收益超20%，50%仓位下也能实现10%以上的整体收益，远超8%的锚定目标，不仅能覆盖房贷还款需求，更能实现本金保值增值的期望。&lt;br&gt;
+&lt;br&gt;
+基于以上所有的思考、测算与复盘，我计划明日早上挂单卖出原有全部持仓，严格按照当前高估区的配置纪律（可转债30%/现金70%）重新布局组合。后续我会按周或按月更新组合的实际运行情况，欢迎各位集友持续监督、批评指正，也希望能和大家一同交流学习、成长进步！&lt;br&gt;
+&lt;br&gt;
+以下为2026年11月6日更新：&lt;br&gt;
+&lt;br&gt;
+一、上周（10月30日）情况回顾&lt;br&gt;
+1、截至2026年10月30日，总资产395,587.25元，累计支取还贷资金19,140.88元，含支取总规模414,728.13元，较初始本金407,386.42元盈利7,341.71元，累计收益率1.80%，相对转债等权指数超额14.22个百分点。在指数大幅回落的环境下取得这一结果，我是满意的。&lt;br&gt;
+2、但总资产较初始本金减少11,799元，对比待还本金395,454.64元，账户仅富余132.61元。八个月下来只赚回了利息，每月应还的本金还没有赚回来，等于替银行打工，距离“贷款还完、本金还在”的目标仍有很大差距。&lt;br&gt;
+&lt;br&gt;
+二、仓位策略与执行纪律&lt;br&gt;
+1、有集友建议提高转债仓位，但当前转债价格中位数处于均衡区间高位偏上，我不敢贸然加仓，仍坚持既定规划：不做预测，等中位数回落到相应区间的中点时再加仓。原规划为：均衡区高区（125—130元）转债40%、均衡区低区（120—125元）50%、合理区高区（115—120元）60%、合理区低区（110—115元）70%、低估区（110元以下）90%。&lt;br&gt;
+2、运行中价格也可能从低区涨回高区。根据@持有封基老师的回测，转债这类低波品种靠仓位控制很难做出超额，因此仓位一旦加上去，我不打算轻易减仓：若下一阶段中位数升到130元以上，仍维持40%仓位运行。&lt;br&gt;
+3、资金纪律：最低保留10%现金，专款专用、仅用于还贷，这条底线坚决不破。&lt;br&gt;
+&lt;br&gt;
+三、加仓困境与本次调整&lt;br&gt;
+1、仅靠40%的仓位要同时实现“还完贷款、本金还在”，目前看不到希望；而每月都要提取还贷，资产在不断减少。也有集友认为，转债规模不如从前、参与的人越来越多，中位数跌至110元以下恐怕难以见到，跌到115元也不容易。若按原计划加到70%甚至90%，可能要等很久；仓位上不去，组合收益将长期低于预期。&lt;br&gt;
+2、A股及A股基金波动大，我已不再考虑；以资产配置的角度，一直想配置一点标普500境外与A股相关度低的资产，但QD基金长期溢价，下不去手。反复权衡后，最终选定南方东西精选（HK03441）港股通基金，于11月5日买入，占组合约9.2%，拟长期持有。初步设想当占比偏离15%（占组合的8.5%或11.5%）时再平衡，调整为占组合10%。&lt;br&gt;
+3、据此，今后转债加仓计划调整为：均衡区低区（120—125元）转债50%，合理区高区（115—120元）70%，合理区低区（110—115元）80%；港股/美股基金10%；现金10%（最低10%现金专款专用，仅用于还贷）。
+
+
+</description><link>https://www.jisilu.cn/question/518911</link><guid isPermaLink="false">https://www.jisilu.cn/question/518911</guid><pubDate>Sat, 28 Feb 2026 02:23:00 GMT</pubDate><dc:creator>清风1</dc:creator><category>其他</category></item><item><title>2026转债策略及实盘</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20260105/8c3b43923efc001f58432fae3a5ab30a.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260105/8c3b43923efc001f58432fae3a5ab30a.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+大盘真是强，一路上涨到收盘！&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
+
+
+</description><link>https://www.jisilu.cn/question/517102</link><guid isPermaLink="false">https://www.jisilu.cn/question/517102</guid><pubDate>Mon, 05 Jan 2026 07:25:00 GMT</pubDate><dc:creator>e老实和尚</dc:creator><category>债券/可转债</category></item><item><title>**2026年K12投资帖**</title><description>光阴荏苒又一年，过去的2025年是妥妥的股市牛年：在这一年里，自己的股票账户在大幅回血，全年收益率竟然有54.56%，这是2025年1月份的时候想都不敢想的事情，也正是有占资金总量50%的股票账户这一年来的大幅回血，才弥补了期权账户严重落后指数收益的失落感。期权这一年，虽然收益率为4.58%，但主要是得益于全年指数牛市的功劳，这一丁点的收益率，就像集友对我说的那样，风险是银行存款的几十倍，牛市没吃饱，熊市要难熬。确实，风险和收益是完全不成正比的，在牛市里面，股市新手的收益率都能拉自己几条街的距离，更何况是带了高杠杆的期权市场。在年终收益率面前，虽然不亏，但也想过自己是否真不适合在这个市场里面，但心底里那个倔强的自己很快就打翻了这个念想，不打完最后一个铜板就绝不收兵！这几年30%资金总量的期权账户也已经亏到只剩裤衩了，大不了光屁股走人！总结！尽量做跟自己期权账户资金匹配的期权策略，有剩余资金方便在风险来临时做好腾挪和对冲，策略再好，也要掂量自己有没有这个资金实力。提高！还是要多学习，多看书，多请教，不能自己去感动自己，脚踏实地，认清自己的本事，踏踏实实、不急不躁，慢就是快。再出发！2026年，健康永远是第一位的财富，没有好的身体，是无法在变幻莫测、暗流涌动的市场里支撑下去的。在市场中，时刻提醒自己，心中有敬畏，眼中有清醒，脚下有准备；守住本心、稳住节奏以求行稳致远。最后，感谢一路同行不忘忙中指点的各位集友和老师，也祝愿各位集友在新的一年里平安健康，账户长红，马到成功！
+
+
+</description><link>https://www.jisilu.cn/question/516880</link><guid isPermaLink="false">https://www.jisilu.cn/question/516880</guid><pubDate>Thu, 01 Jan 2026 13:21:00 GMT</pubDate><dc:creator>绿海红鹰</dc:creator><category>实盘</category><category>其他</category></item><item><title>四年亏损31%，2026再出发，回本路漫漫</title><description>年份  年初  年末  盈亏  盈亏比例&lt;br&gt;
+2022    1882280 1634029     -248251     -13.19%&lt;br&gt;
+2023    1634029 1498510     -135519     -8.29%&lt;br&gt;
+2024    1498510 1054359     -444151     -29.64%&lt;br&gt;
+2025    1054359 1301693     247334  23.46%&lt;br&gt;
+合计  1882280 1301693     -580587     -30.84%&lt;br&gt;
 &lt;br&gt;
 &lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261204/ca19ee996d43c4d6833a5b5624fee0e2.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261204/ca19ee996d43c4d6833a5b5624fee0e2.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20251231/64b706a84b1fdd5ccaf5af1e0fbe716c.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251231/64b706a84b1fdd5ccaf5af1e0fbe716c.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
 &lt;br&gt;
-本帖只作个人操作记录与自我约束，不构成投资建议。&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/527535</link><guid isPermaLink="false">https://www.jisilu.cn/question/527535</guid><pubDate>Fri, 04 Dec 2026 09:22:00 GMT</pubDate><dc:creator>独饮一壶酒</dc:creator><category>股指期货</category><category>贴水</category><category>滚贴水</category><category>IC吃贴水500期权</category><category>其他</category></item><item><title>通22转债是AAA级</title><description>对于“通22转债”（110085）的违约概率，AI的判断是：短期实质违约概率极低，但市场对其“保本信仰”正在动摇，价格波动反映的是估值压力而非即刻的兑付危机。 &lt;br&gt;
-联合资信在2026年11月13日（即三季报巨亏后）明确维持通威股份主体及“通22转债”的 AAA 信用等级，展望稳定。AAA 意味着评级机构认定其偿债能力极强，违约风险极低。&lt;br&gt;
-刚刚增发收购了，又回购了自己的股票，一直不下修不愿意稀释股权，这种债券会违约？&lt;br&gt;
-&lt;br&gt;
-如果违约对市场的打击太大了
-
-
-</description><link>https://www.jisilu.cn/question/527279</link><guid isPermaLink="false">https://www.jisilu.cn/question/527279</guid><pubDate>Thu, 26 Nov 2026 07:33:00 GMT</pubDate><dc:creator>股往今来221</dc:creator><category>通威股份</category><category>通22转债</category><category>债券/可转债</category></item><item><title>市场止跌在即，该进场了</title><description>各指数明显进入跌不动状态，创业板率先趋稳，很多票回到九二四行情前的价格，后续再无脑看空已不可取，看各论坛情绪，散户绝望几乎到达冰点 ，甚至出现了一概拉黑看多大V的极端言论且获赞同甚多
-
-
-</description><link>https://www.jisilu.cn/question/527275</link><guid isPermaLink="false">https://www.jisilu.cn/question/527275</guid><pubDate>Thu, 26 Nov 2026 07:14:00 GMT</pubDate><dc:creator>正合奇胜</dc:creator><category>其他</category></item><item><title>上证50和中证500指数日K线分析记录</title><description>上证50和中证500指数日K线分析记录-2026年11月18日&lt;br&gt;
-&lt;br&gt;
-结论：上证50指数多空力量6比4，中证500指数多空力量1比9&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261118/7f6e86540ac0cee20492c8a2ae7ea349.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261118/7f6e86540ac0cee20492c8a2ae7ea349.png" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261118/ced334db1ccb8146cfb2fae37df7132e.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261118/ced334db1ccb8146cfb2fae37df7132e.png" class="img-polaroid" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+认真记录投资已经四年了，合计亏损31%，回本的路很漫长。&lt;br&gt;
+期间没有增资也没有减资，没有增资是因为亏得没有信心，没有减资是因为不想认输离场。&lt;br&gt;
+回顾2025年，没有把握住牛市，基本低仓位运行，错失回本机会。&lt;br&gt;
+展望2026年，还是有些迷茫。相比前几年，A股现在的位置上来了。加仓怕跌，不加仓怕不跌，总之感觉回本的路很难走。&lt;br&gt;
+暂时有这么几点打算：&lt;br&gt;
+1.小市值账户继续独立封闭运行，择机加仓不再减仓。&lt;br&gt;
+2.QDII方面不减仓，择机加仓。有机会就把一直不涨的证券ETF换成标普。&lt;br&gt;
+3.剩下的资金就机动管理。最不确定，也风险最大。如果继续踏空，可能继续追入可转债。如果有回调打算继续加仓股指期货；另外，也想试探下追热点，比如人民币升值和商业航天。&lt;br&gt;
+边走边看吧，希望26年继续正收益，也祝大家都赚钱。&lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/526936</link><guid isPermaLink="false">https://www.jisilu.cn/question/526936</guid><pubDate>Wed, 18 Nov 2026 12:21:00 GMT</pubDate><dc:creator>huangque03</dc:creator><category>其他</category></item><item><title>西门1688的开局和未来</title><description>2026-6-9，高考最后一天，开始干吧
-
-
-</description><link>https://www.jisilu.cn/question/522187</link><guid isPermaLink="false">https://www.jisilu.cn/question/522187</guid><pubDate>Tue, 09 Jun 2026 00:50:00 GMT</pubDate><dc:creator>亩产3万6千斤</dc:creator><category>其他</category></item><item><title>2026年备忘</title><description>新的一年又开始了，记录一下今年的重要事件。
-
-
-</description><link>https://www.jisilu.cn/question/517238</link><guid isPermaLink="false">https://www.jisilu.cn/question/517238</guid><pubDate>Wed, 07 Jan 2026 12:32:00 GMT</pubDate><dc:creator>johnwhite</dc:creator><category>其他</category></item><item><title>实盘账户(交易时间实时买卖)</title><description>前期忙，账户停止更新，现在有空闲，账户继续更新。&lt;br&gt;
-&lt;br&gt;
-判断投资者投资水平的标准&lt;br&gt;
-1:时间要足够长，至少20年。越长越有效&lt;br&gt;
-2:买卖次数要多，至少40次，越多越有效&lt;br&gt;
-3:投资本金必须固定。&lt;br&gt;
-4:账户必须股票交易时间实时买卖。（不要看交割单和账户结算单，忽悠者有造假的可能&lt;br&gt;
-以上条件缺一不可，其它的都是浮云。
-
-
-</description><link>https://www.jisilu.cn/question/513808</link><guid isPermaLink="false">https://www.jisilu.cn/question/513808</guid><pubDate>Wed, 24 Sep 2025 04:40:00 GMT</pubDate><dc:creator>听风听雨</dc:creator><category>实盘</category><category>股票</category></item><item><title>抛砖引玉，谈谈目前市场乐观情况下个人的持仓，欢迎大家分享。</title><description>未来比较确定的标地：&lt;br&gt;
-&lt;br&gt;
-维尔转，龙大转，帝欧转，利群转，山鹰正股，齐鲁正股（离强赎只有一天了）。&lt;br&gt;
-&lt;br&gt;
-可以赌一下的临期标地：&lt;br&gt;
-&lt;br&gt;
-合兴转，好客转。&lt;br&gt;
-&lt;br&gt;
-时间比较长的标地：&lt;br&gt;
-&lt;br&gt;
-三房 美锦 首华 中装 &lt;br&gt;
-&lt;br&gt;
-个人偏好的小盘：永吉 明电 灵康 还有一堆小饼等，林林总总有二十只左右，风险比较高不列了。&lt;br&gt;
-&lt;br&gt;
-最近半年大腿拍断的债：&lt;br&gt;
-&lt;br&gt;
-雪榕，卖在起飞前一夜。&lt;br&gt;
-&lt;br&gt;
-赛力，120买的，143卖的，今天涨到175。&lt;br&gt;
-&lt;br&gt;
-海外及其他：&lt;br&gt;
-&lt;br&gt;
-标普信息LOF 黄金ETF 豆粕ETF 这三只。印度的刚清掉不久，过几天K线走好了再接回来。&lt;br&gt;
-&lt;br&gt;
-欢迎大家也来谈谈自己看好的债。
-
-
-</description><link>https://www.jisilu.cn/question/511055</link><guid isPermaLink="false">https://www.jisilu.cn/question/511055</guid><pubDate>Thu, 03 Jul 2025 07:30:00 GMT</pubDate><dc:creator>ksyoulove</dc:creator><category>可转债</category><category>债券/可转债</category></item><item><title>周期赌徒修养的实盘（2025年总结已更新2026年结束就封贴且不总结）----写给未来的自己</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20261116/54010cd242d38fc324dd4e24e9fc68a1.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20261116/54010cd242d38fc324dd4e24e9fc68a1.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+</description><link>https://www.jisilu.cn/question/516716</link><guid isPermaLink="false">https://www.jisilu.cn/question/516716</guid><pubDate>Wed, 31 Dec 2025 07:53:00 GMT</pubDate><dc:creator>littlepower</dc:creator><category>股指期货</category><category>实盘</category><category>小市值</category><category>2025年终总结</category><category>股票</category></item><item><title>实盘到1000封贴</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20251211/493d43ac88c7be83142ed0fc5949fb9b.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251211/493d43ac88c7be83142ed0fc5949fb9b.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
-&lt;br&gt;
-&lt;code&gt;**2025总结**&lt;/code&gt;&lt;br&gt;
-&lt;strong&gt;什么方式最适合自己？&lt;/strong&gt;&lt;br&gt;
-&lt;strong&gt;抄底才是最正确的投资方式，一切价投必须建立在历史低位才成立，耐心是投资最大的美德&lt;/strong&gt;&lt;br&gt;
-&lt;strong&gt;大力加强抄作业大法，希望大家多多推荐愿意分享逻辑的实盘贴&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-收益率：我还是从前那个少年，没有一丝丝改变，一如既往保持着过往过山车的烂水平，到了市场或者自己重仓标的行业高波动的时候，自己是没有办法做任何平抑曲线的能力，还是那样的让自己心惊肉跳+痛不欲生，集思录持仓显示是57.19%，&lt;strong&gt;实际XIRR是57.9%&lt;/strong&gt;&lt;br&gt;
-&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20260102/49b1df0d23faa078dcf58952f6386141.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260102/49b1df0d23faa078dcf58952f6386141.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;br&gt;
-&lt;br&gt;
-主要回顾：&lt;br&gt;
-1）虽然年初自己说要看好科技转债替代，但三月之前基本就是双低转债+低价债，双低还是那种最衰的临期双低，天天被揍的痛不欲生&lt;br&gt;
-2）三月之后开始建起锂矿仓位，中矿和天齐各半的架势，奠定了今年盈利最大的来源&lt;br&gt;
-3）三四月连续四到五成仓位参与玉龙和新潮的套利，但转债和锂矿遭遇川普王八拳对等关税的暴击，最终在四月底才勉强浮出水面&lt;br&gt;
-4）五月开始慢慢从原先最大仓位近四成的帝欧切换ST重整+转债的中装，切到一半帝欧因重组起飞；同期套利结束后继续加坑里的锂矿至三成以上，当时被贸易战揍怕了，应该更加激进一点，本身的计划是加到五成左右仓位的，现在看来是非常后悔&lt;br&gt;
-5）三季度本来要进行年度ST策略，但ST板块反常提前大涨，只能继续赌正股不上不下但转债价格不错的中装；同期开启中矿天齐轮动模式，似乎找到了周期轮动增强的法宝，锂矿大涨了就不想加的仓位开始加给了山鹰，希望老司机临期表演加造纸周期反内卷起飞&lt;br&gt;
-6）中装比预料中提前受理重整，转债人当利空又被折磨了几周，换正股后，最终总算拿到了差强人意的一点小肉沫；四季度前期锂矿继续大涨，但自以为是的轮动轮到天齐之后，有色属性更强的中矿在有色板块更加疯狂的带动下，把天齐甩的尾烟都看不到；三季度后期建的聚酯双雄恒逸和三房也有不错的表演，尤其恒逸，在自认为满意的操作清仓后，开启了年末疯狂飙涨，年度涨幅居然比天齐还高&lt;br&gt;
-&lt;br&gt;
-经验总结：&lt;br&gt;
-1）周期经验：&lt;br&gt;
-顶部反转及时撤退，可以提前&lt;br&gt;
-底部反转及时介入，股价够低也可以提前，否则宁可推后&lt;br&gt;
-随着资金量增大以后，尽量在行业头部几只进行平均摊饼——&lt;strong&gt;交易是我的弱项，增强是我的幻想，最终总是以交易降低收益收场，切记切记切记&lt;/strong&gt;&lt;br&gt;
-2）ST经验：&lt;br&gt;
-&lt;strong&gt;只要不退市，低位就要狠狠的拿住，低位就是ST最大的王道&lt;/strong&gt;&lt;br&gt;
-大体季节性节奏把握：&lt;br&gt;
-&lt;strong&gt;年报季之前：摘帽股（精选个股，难度大）&lt;br&gt;
-年报季退市潮之后的三季度：任意ST，超跌股为首（可摊大饼，难度小）&lt;br&gt;
-9-10月：重整股为重点（精选个股，难度中）&lt;br&gt;
-其他时节：全部为事件驱动，精选个股，地狱模式难度&lt;/strong&gt;&lt;br&gt;
-造假ST可以不受以上规则限制，自身的位置高低和ST整体水位至少同等重要&lt;br&gt;
-3）套利经验：&lt;br&gt;
-确定性越高的套利，应及时将仓位中赔率概率越低的品种越尽可能切换参与&lt;br&gt;
-4）战略方向：（和去年保持不变）&lt;br&gt;
-宏观研报&amp;gt;策略研报&amp;gt;行业研报&amp;gt;公司研报&lt;br&gt;
-&lt;strong&gt;要严密关注行业研报，盯紧周期反转核心变量数据&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-&lt;code&gt;**明年展望**&lt;/code&gt;&lt;br&gt;
-&lt;br&gt;
-战略方向：&lt;br&gt;
-继续三板斧周期、ST和转债，&lt;strong&gt;但重心在反内卷周期股，ST择机，转债需要耐心等待&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-周期方向：&lt;br&gt;
-1）锂矿（中）&lt;br&gt;
-2）造纸（中）&lt;br&gt;
-3）各种化工品（中）？&lt;br&gt;
-4）光伏？&lt;br&gt;
-5）房产链的水泥周期？&lt;br&gt;
-6）猪？+消费反转？&lt;br&gt;
-&lt;br&gt;
-ST方向：&lt;br&gt;
-不搞什么狗屁打分表了，就看&lt;strong&gt;退不退市，是不是几年最低附近&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-转债方向：&lt;br&gt;
-&lt;strong&gt;等水位降低，等水位降低，等水位降低&lt;/strong&gt;重要的事情说三遍&lt;br&gt;
-&lt;strong&gt;高科技板块正股替代+把握不准的周期和ST正股替代&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-这轮牛市宏观关键词：&lt;br&gt;
-东风-31AG&lt;br&gt;
-川普再次登基&lt;br&gt;
-Deepseek&lt;br&gt;
-宇树机器人春晚跳舞&lt;br&gt;
-中美小红书对账&lt;br&gt;
-马斯克效率部：体制性谎言、体制性腐败、军工领先神话破灭&lt;br&gt;
-遵义舰编队环澳+实弹演习&lt;br&gt;
-对等关税美国吊打全球，中国打脸美国，G2时代&lt;br&gt;
-印巴空战，欧洲完全没有底裤&lt;br&gt;
-美逼欧乌投降以结束俄乌战争&lt;br&gt;
-哪吒2票房全球第五150亿+，国内遥遥领先第二名（50亿+）100亿级别，不是没有消费力只是不想消费？&lt;br&gt;
-九三阅兵：原来去年的东风31AG和印巴空战的歼10都是弟中弟&lt;br&gt;
-馆长现象+深蓝行动派郑丽文当选蓝党主席&lt;br&gt;
-美军智库兰德支持和统台湾&lt;br&gt;
-美国国家安全战略报告重点：美国缩回美洲&lt;br&gt;
-日极右翼高氏早苗上台：台湾有事，日本生死存亡&lt;br&gt;
-对日史上最大规模军演（若无大地震，可能舰队群环日？）+经济压迫&lt;br&gt;
-对台无预警突击军演，12海里治权底裤线不存在（三年前佩洛西串访，海峡中线消失）+登船临检运载军火的长荣货轮&lt;br&gt;
-年末美斩杀线——社会制度性腐败+无人性+与年初对账交相呼应印证&lt;br&gt;
-&lt;br&gt;
-明年国际宏观预期=美国可能政策预测：&lt;br&gt;
-美中期选举，川普必须保证选票带来的权力+反复提及的中美元首明年互访+今年多轮对决达成必须对中友好的基调&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;以上种种，乐观主义者的我字里行间只看到中国强势上行周期的利好利好还是利好&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-收益率目标：&lt;br&gt;
-&lt;strong&gt;信仰要坚定的激进，手脚要灵活的保守&lt;/strong&gt;，还是拍个脑袋20%吧&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;继续列上今年要坚持的信条：&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-往年经验警示：&lt;br&gt;
-&lt;strong&gt;坚决不在中高位大仓位入手周期股&lt;/strong&gt;&lt;br&gt;
-&lt;strong&gt;坚决不做周期下行的周期股&lt;/strong&gt;&lt;br&gt;
-&lt;br&gt;
-人一生只能做成两件事，一是自己喜欢的，二是自己擅长的&lt;br&gt;
-三知道：知道底，知道顶，知道时间，保证情绪不崩溃&lt;br&gt;
-向下亏损有限，向上空间巨大的机会，必须重仓赌&lt;br&gt;
-机会是拿来浪费的，不要耿耿于怀，但是要搞清楚机会后面的逻辑&lt;br&gt;
-重数据，重逻辑，轻结论，杜绝情绪&lt;br&gt;
-投资性买入，投机性卖出&lt;br&gt;
-底部看估值，顶部看情绪&lt;br&gt;
-投资的本质就是通过预判来博取风险溢价&lt;br&gt;
-&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-5345383__answer_id-5345383__single-TRUE#!answer_5345383"&gt;24年总结&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-5153433__answer_id-5153433__single-TRUE#!answer_5153433"&gt;2024ST总结&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-5055847__answer_id-5055847__single-TRUE#!answer_5055847"&gt;23年总结&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-4703923__answer_id-4703923__single-TRUE#!answer_4703923"&gt;22年总结&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/447562"&gt;22年实盘暨21年总结&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/407057"&gt;21年实盘暨20年总结&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/486588"&gt;呼吁停止猪周期底部再融资&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/407057?show_all_answer-TRUE__item_id-3998374__answer_id-3998374__single-TRUE#!answer_3998374"&gt;对低溢价策略本质的理解&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/333571"&gt;贸易战梳理&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/353794"&gt;辉丰回售案例分析&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-4862897__answer_id-4862897__single-TRUE#!answer_4862897"&gt;上市公司破产重整中的共益债投资研究&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-5119700__answer_id-5119700__single-TRUE#!answer_5119700"&gt;主动退市时间线对比&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-5129231__answer_id-5129231__single-TRUE#!answer_5129231"&gt;2025贸易战捡漏清单&lt;/a&gt;&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/question/471072?show_all_answer-TRUE__item_id-5245322__answer_id-5245322__single-TRUE#!answer_5245322"&gt;给转债人的重整扫盲贴&lt;/a&gt;&lt;br&gt;
-&lt;br&gt;
-编外运动记录——生命长度是复利另一个最重要指标：&lt;br&gt;
-&lt;br&gt;
-25年总结：&lt;br&gt;
-跑步650公里（约等于三月开始）：主要跑5公里，最快502配速；年末开启10公里跑，初次527配速&lt;br&gt;
-游泳35公里（相当于夏天从头开始新学）：1000米最后四次终于都游进半小时了，但是因为是到处套利不同的泳池，长度精确性存疑&lt;br&gt;
-&lt;br&gt;
-26年目标：&lt;br&gt;
-跑步1000公里：天气良好的情况下，10公里稳定跑进510配速，5公里稳定跑进500配速&lt;br&gt;
-游泳50公里：1000米稳定游进半小时&lt;br&gt;
-&lt;br&gt;
-&lt;strong&gt;【郑重声明】&lt;br&gt;
-本文作者未取得中国证监会认可的证券投资咨询业务资格，亦非持牌投资顾问。&lt;br&gt;
-文中提及的所有证券名称、代码、价格、买卖时机等信息，均为个人交易复盘或逻辑推演，不构成对任何第三方的投资建议、要约或承诺。&lt;br&gt;
-任何读者根据本文内容进行的投资行为，均视为其独立决策并自愿承担全部风险。作者不对因此产生的任何直接或间接损失承担责任。&lt;br&gt;
-投资有风险，过往业绩不代表未来表现。请结合自身风险承受能力，审慎决策。&lt;/strong&gt;&lt;div class="aw-comment-upload-img-list"&gt;
-&lt;/div&gt;
-
-&lt;ul class="aw-comment-upload-file-list"&gt;
-&lt;/ul&gt;
-
-
-</description><link>https://www.jisilu.cn/question/471072</link><guid isPermaLink="false">https://www.jisilu.cn/question/471072</guid><pubDate>Tue, 03 Jan 2023 04:03:00 GMT</pubDate><dc:creator>我是一个host</dc:creator><category>周期股</category><category>债券/可转债</category></item><item><title>80后今年10W，明年100W，后年1000W！</title><description>&lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20260101/f74bff098291e59291103e7a31fcbbed.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260101/f74bff098291e59291103e7a31fcbbed.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
-&lt;/div&gt;
-&lt;br&gt;
-&lt;br&gt;
-初入的新奇——朦胧的梦想——不懈的努力——逐渐的迷茫——无比的消沉——闪现的灵光——神奇的操作——无限的膨胀——慢慢的降温——接近的期许——到达的兴奋——日常的平淡——怅然的若失&lt;br&gt;
-十四年的历程，种种新奇、梦想、努力、迷茫、消沉、灵光、神奇、膨胀、降温、期许、兴奋、平淡，已成过往，曾经遥不可及的梦想，竟然已在我的脚下。&lt;br&gt;
-&lt;br&gt;
-然而辉煌过后竟然会是黯淡？为何我会觉得若有所失？也许超越一个又一个的目标，以及为了理想努力的风雨兼程，才是我最快乐的事情。&lt;br&gt;
-&lt;br&gt;
----------------------------------------------------------------------------&lt;br&gt;
 &lt;br&gt;
 &lt;div class="aw-comment-upload-img-list active"&gt;
-&lt;a href="https://www.jisilu.cn/uploads/questions/20260101/6bac494cb8e2bc27e445f4248a0808a9.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20260101/6bac494cb8e2bc27e445f4248a0808a9.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20251211/6a32b49dfb7a5aae8a48561145f15749.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20251211/6a32b49dfb7a5aae8a48561145f15749.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
 &lt;/div&gt;
 &lt;br&gt;
-&lt;br&gt;
-我的退休计划（20210517）：&lt;br&gt;
-&lt;br&gt;
-虽然现在有了一定的资金积累，但是农村出身、稳定的事业单位、无法面对亲友等等原因，让现在的我不可能辞职。况且即使有更多的时间，我也不太可能取得更好的收益。因为我认为真正的高手，应该适当远离市场，而不是沉迷于无法预测的K线的短期涨跌。&lt;br&gt;
-&lt;br&gt;
-但是我不能等到自然退休，这样会让我一生的努力毫无意义。&lt;br&gt;
-&lt;br&gt;
-实现退休计划的前提条件是，赚到足够多的钱！&lt;br&gt;
-&lt;br&gt;
-人生除了房车娃，还应该有梦想，和为实现梦想的努力拼搏！&lt;br&gt;
-人生之大幸运不过理想路上风雨兼程！&lt;br&gt;
-人生之最痛快不过能主宰自己的命运！&lt;div class="aw-comment-upload-img-list"&gt;
+趁着今天把期权仓位加好，开启实盘1000万之路。&lt;div class="aw-comment-upload-img-list"&gt;
 &lt;/div&gt;
 
 &lt;ul class="aw-comment-upload-file-list"&gt;
 &lt;/ul&gt;
 
 
-</description><link>https://www.jisilu.cn/question/387056</link><guid isPermaLink="false">https://www.jisilu.cn/question/387056</guid><pubDate>Wed, 29 Jul 2020 03:12:00 GMT</pubDate><dc:creator>dingo49</dc:creator><category>实盘</category><category>其他</category></item><item><title>银行股讨论区 -20年代</title><description>借这块宝地，银粉们讨论讨论银行股吧。
+</description><link>https://www.jisilu.cn/question/515953</link><guid isPermaLink="false">https://www.jisilu.cn/question/515953</guid><pubDate>Thu, 11 Dec 2025 07:20:00 GMT</pubDate><dc:creator>黎明飞雪</dc:creator><category>可转债</category><category>实盘</category><category>股票</category></item><item><title>稳定变富 2025年5月19，投资记录</title><description>1、套利&lt;br&gt;
+(1)基金: &lt;br&gt;
+港股小盘（161124），溢价0.49%，限购100，停车入库。&lt;br&gt;
+南方原油（501018），溢价1.22%，限购100，需申购1000其中100有效，停车入库。&lt;br&gt;
+并购重组（161123），溢价5.30%，不限购，申购10000。&lt;br&gt;
+(2)可转债打新：无&lt;br&gt;
+(3)REIT打新：无&lt;br&gt;
+(4)ETF打新：无&lt;br&gt;
+(5)股市打新：&lt;br&gt;
+A股：5月19日，深市，古麒绒材，别忘记摸奖。&lt;br&gt;
+      5月23日，沪市，中策橡胶。&lt;br&gt;
+港股：5月15日~20日，MIRXES-B，招股价23.30，1手需要2352.49港币，可10倍融资认购，计划放弃；&lt;br&gt;
+      5月15日~20日， 恒瑞医药，招股价41.45~44.05，1手需要8898.85港币，可10倍融资认购，10倍认购博一下；&lt;br&gt;
+5月19日~22日， 吉宏股分，招股价7.48~10.68，1手需要5393.85港币，可10倍融资认购；&lt;br&gt;
+5月19日~22日，派格生物医药B，招股价15.6，1手需要7878.66港币，可10倍融资认购；&lt;br&gt;
+港股打新，属于那种甜蜜的负担，打了不一定中，中了还有可能亏，没打又感觉损失很大，有点像《辟邪剑法》，割了不一定成，没割也能成，你不练还有别人练。&lt;br&gt;
+（6）其它--2025版中国龙银币&lt;br&gt;
+中国银行:预约2025年5月16日20:00至5月22日14:00，每人最多可预约2枚。&lt;br&gt;
+农业银行:预约2025年5月16日9:00至5月23日14:00，每人限预约1枚。&lt;br&gt;
+金币云商:预约2025年5月16日22:00至5月22日14:00，每位实名会员限购2枚。&lt;br&gt;
+利润:每个人可以预约5枚，几百~1000大肉。前几天吉祥文化的30克心形银币一枚可赚1000元。&lt;br&gt;
+2、可转债：&lt;br&gt;
+可转债等权指数今日+0.19%，今年来+5.68%。中位数价格120.74元，中位数转股溢价率30.7%。转债市场今日成交额为559.8亿元。&lt;br&gt;
+中位数价格距离130元有9.3元左右，距离2024年8月22日最低值104元超过16.7元左右，中高等风险。可转债仓位，占总体1层。&lt;br&gt;
+目前有9支待发转债，依据规模小、含权量高、可用1手策略、低于转股价10%的选择标准，重点关注路维光电；恒帅已经涨成买不起的样子。&lt;br&gt;
+110063，有一期下修转股化债成功的经验和0.57年到期。今日收盘111.907元，开始小幅上涨，涨0.58%，转股溢价10.65%，税后收益-4.90%，无操作。&lt;br&gt;
+127047，水华智云及其一致行动人增持公司转债和股票，权益达到5%形成举牌。问题债被举牌对公司和转债来说自然是利好，前有思创获苍南县思加物联智能合伙企业举牌，转债完成强赎，现有帝欧被举牌正股直接涨停，转债涨6.19%，转股溢价率7.3%，T+0吃点肉。&lt;br&gt;
+3、股市&lt;br&gt;
+上证收3367.58，0.12点，0.00%，深证收10171.09，-8.51，-0.08%，两市成交量11190亿，较上一日缩量52亿，继续小强大弱，指数虽没怎么涨，小盘股涨得不错。&lt;br&gt;
+121家涨停，较昨日68家增加53家，0家跌停，下跌：上涨为1692：3564。&lt;br&gt;
+600567，属110063的正股，收盘1.78，上涨7分，在1.70~1.79波动。5月18日融资余额4.176亿，净买入为-907万元，融券0.08万股。MACD指标底背离，红柱在0轴上方再次开始伸长；KDJ上穿5日、10日均线，回补关税战的缺口，价涨量增形态；周末出重组政策利好，ST股、低价股涨势不错，叠加宜宾纸业的涨停，造纸版块涨幅2%；看这月是否有机会冲过上一波平台的高点1.88元，是小鸡还是老鹰，飞两步。去年10月8日，当日成交10亿，其中有1.2亿为融资盘净买入，不少人套在1.90元左右，后面有两波上涨，最高点2.53元，1.9元、2.1元、2.3元为压力位。&lt;br&gt;
+603070，超跌战法，筹码高度集中，前十大股东持有占比78.6%，上市发行价9.42元，3年过去，今日收盘12.96元，2月底大宗交易价格14.4元左右，收盘时减仓一半。&lt;br&gt;
+000736，中交集团唯一地产上市公司，今年披星带帽，有央企背景及控股股东兜底，上涨3.26%，收4.44元，重点观注。&lt;br&gt;
+HK00357，港股全面要约，要约方海南机场，要约价10.62元，在10.32~10.46之间波动，等打新资金回笼。
 
 
-</description><link>https://www.jisilu.cn/question/344392</link><guid isPermaLink="false">https://www.jisilu.cn/question/344392</guid><pubDate>Sat, 04 Jan 2020 11:36:00 GMT</pubDate><dc:creator>flitter</dc:creator><category>银行股</category><category>其他</category></item><item><title>我来梳理一下现在A股的要约收购股吧</title><description>&lt;strong&gt;（主贴内容已不再更新，当前要约信息请参考最新回帖）&lt;/strong&gt;&lt;br&gt;
-最近市场和转债低迷，要约收购股却时有增加，几乎已经到了可摊大饼的程度，那我来梳理和点评一下现在的要约收购股吧：&lt;br&gt;
-先说集思录已登记的：&lt;br&gt;
-&lt;a href="https://www.jisilu.cn/data/taoligu/#cna"&gt;https://www.jisilu.cn/data/taoligu/#cna&lt;/a&gt;&lt;br&gt;
-1. 东风科技， 溢价太高，时间太久，价格不定，暂不考虑。&lt;br&gt;
-2. 中百集团， 太久无进展，风险较大，但我仍觉得希望尚存，风险收益相当。&lt;br&gt;
-3. 聚隆科技， 还有10天左右结束，折价较少，大概率全收走，但不全收可能会亏损。&lt;br&gt;
-4. 汇通能源， 还有10天左右结束，折价较少，大概率全收走，但不全收可能会亏损。&lt;br&gt;
-5. 重庆百货， 全面要约大概率通过，肉不太多。&lt;br&gt;
-6. *ST人乐，  全面要约较大概率通过，肉不太多。&lt;br&gt;
-再说几个集思录未登记的：&lt;br&gt;
-7. 哈药集团，全面要约大概率通过，已溢价，如回到要约价附近可考虑。&lt;br&gt;
-8. 人民同泰，全面要约大概率通过，已大幅溢价，如回到要约价附近可考虑。&lt;br&gt;
-9. ST康达，  公告触发全面要约收购，去年要约过的老熟人了，较大概率通过，可能会私有化退市。&lt;br&gt;
-就这些吧，欢迎补充。&lt;br&gt;
-  &lt;a href="https://www.jisilu.cn/people/%E9%BC%8E%E7%BA%A7%E5%A4%96%E6%98%9F%E4%BA%BA" class="aw-user-name" data-id="17099"&gt;@鼎级外星人&lt;/a&gt;    补充 沧州大化 （可能要约）&lt;br&gt;
-  &lt;a href="https://www.jisilu.cn/people/Stars" class="aw-user-name" data-id="49250"&gt;@Stars&lt;/a&gt;             补充 申通快递 （可能要约）&lt;br&gt;
-  &lt;a href="https://www.jisilu.cn/people/mingmingniu" class="aw-user-name" data-id="148863"&gt;@mingmingniu&lt;/a&gt;   补充 金科股份 （可能要约）&lt;br&gt;
-其实我还收藏了不少可能会实施要约的股，比如顾地科技因未履行要约收购义务被证监会责令改正，但大股东估计没钱了所以一直没有下文，我都准备删自选了。&lt;br&gt;
-目前看来2-9摊个大饼，然后根据进展和折价率的情况进行高抛低吸应该是不错的策略。&lt;br&gt;
-如果你比较保守可以3、4、5、6先入一些，2、7、8、9视折价率和进展情况再买吧。
+</description><link>https://www.jisilu.cn/question/509605</link><guid isPermaLink="false">https://www.jisilu.cn/question/509605</guid><pubDate>Mon, 19 May 2025 09:40:00 GMT</pubDate><dc:creator>稳定变富之路</dc:creator><category>其他</category></item><item><title>韭菜：杂货商操作记录2025至2026</title><description>历年收益：&lt;br&gt;
+2022年总市值亏损53万，其中股指期货类亏损40多万。&lt;br&gt;
+2023年总市值盈15.05万，期末总资产收益率2.8%，两年累计亏损38万。其中股指期货类当年亏18.4万。&lt;br&gt;
+2024年总市值盈25.55万，期末总资产收益率4.8%，三年累计亏损12.4万。其中衍生品当年亏39.59万，累计亏87.88万（修正）。衍生品的亏损触目惊心，大大拖累市值。&lt;br&gt;
+2025年总市值盈130.23万，期末总资产收益率23.4%，四年累计盈117.83万。其中本年衍生品盈47.88万，衍生品累计亏损缩至40万。&lt;br&gt;
+&lt;br&gt;
+2025年：仍乐观积极，持仓分为三大类：&lt;br&gt;
+一是股票类，以港股、美股、B股长持为主，A股主要是门票。&lt;br&gt;
+二是转债类，摊大饼为主，当前有40多支。&lt;br&gt;
+三是衍生品类，多头为股指期货，用期权对冲部分下跌风险。&lt;br&gt;
+主要想法：股票以抄作业为主，转债尝试积极交易，其他边作边学。&lt;br&gt;
+股票类有：A股有中国巨石、TCL科技、京东方A等等，B股有京东方B､杭汽轮B，港美股有腾讯、快手、长和、美团、中移动、华能国际、联邦制药、绿叶制药、可口可乐。可转债大饼以三低为主，有的跌成了低价债。衍生品目前是1手IC，1张MO买沽，1张MO卖沽用来降低买沽的成本。&lt;br&gt;
+&lt;br&gt;
+2026年：目前持仓仍是三大类，大A以转债为主，股票大头在港股，衍生品只持有1手IM。人说学会套利、富足一生，年中尝试了一段时间ETF套利，可是一直不得其法，以亏损告终，期望2026年在套利方面有所收获。&lt;br&gt;
+&lt;br&gt;
+希望新的一年财源广进，万事胜意！
 
 
-</description><link>https://www.jisilu.cn/question/327776</link><guid isPermaLink="false">https://www.jisilu.cn/question/327776</guid><pubDate>Fri, 16 Aug 2019 02:00:00 GMT</pubDate><dc:creator>孔曼子</dc:creator><category>要约收购</category><category>套利</category></item></channel></rss>
+</description><link>https://www.jisilu.cn/question/504594</link><guid isPermaLink="false">https://www.jisilu.cn/question/504594</guid><pubDate>Tue, 31 Dec 2024 13:23:00 GMT</pubDate><dc:creator>蓝河谷</dc:creator><category>可转债</category><category>股指期货</category><category>期权</category><category>港股</category><category>债券/可转债</category></item><item><title>eflikai第一个十年尾声,业绩总结,--我双手插兜，不知道什么叫做对手--下个十年私募见</title><description>最近看了一下自己的业绩，看了一下外面的业绩，自信心有点爆炸，以下说的每句话都带有狂妄之感。。。提前告知,不喜可关闭看其他贴。&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20230423/08fc7a2f4ca0e41627c19d8d8617d514.jpg" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20230423/08fc7a2f4ca0e41627c19d8d8617d514.jpg" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+先用一个，去年11月24日在国金证券新开的一个专做套利的账户资金曲线镇楼。5个月，收益14.49%跑赢上证6.8%，中途最大连续回撤3.8%，收益回撤比3.8 &lt;br&gt;
+绝对收益不高，相对收益尚可，回撤幅度完美。&lt;br&gt;
+&lt;br&gt;
+十年还剩半年时间，吹一吹我双手插兜，不知道什么叫做对手的业绩&lt;br&gt;
+&lt;br&gt;
+一. 十年低风险投资70倍收益（预计年底至少能做到80+）&lt;br&gt;
+    相当于净值法算就是70的净值，我感觉光这一点就已经不知道什么叫做对手了。但是我还要狂妄一点说，这个收益是做低风险投资赚的，这一点市场上应该少有。&lt;br&gt;
+&lt;br&gt;
+二.十年无亏损，低回撤，资金曲线完美&lt;br&gt;
+     按年是无回撤，最差的是2018年年化5%，第二差的是2022年年化22%，其余年份都是高收益。&lt;br&gt;
+     按月是低回撤，2022年2-4月底连续回撤大约6%，之后按月连续盈利，一年之中经常是连续数月，十几个月的稳步上升，少数几个月的回撤幅度也比较小。&lt;br&gt;
+     然后和别人聊天的时候我说如果我做私募，要把夏普值先做到好看，起码做到3的样子，在这个基础上承担风险追求收益。我没意识到这个口气有多大，后来我才知道，市面上2以上的产品都没有多少。主流产品很多只有1.3,1.7就被被认为很好的了。 有点-_-||&lt;br&gt;
+&lt;br&gt;
+三.股票基本面投资，股票交易胜率&lt;br&gt;
+    我经常喜欢跟人说我股票也做的好，属于深度基本面研究不择时，之前门票打新的几个阶段长期轮动持有2-4股票。十年下来14个股票交易胜率100%。以后不想再多说了，因为听我说的人多半难以理解，确实有点运气吧，强调这个胜率有点口气太大了，除了巴菲特，如果说其他人有这样的胜率我也感觉不可相信-_-||。&lt;br&gt;
+&lt;br&gt;
+现在做的这么好，说出来，网上也多半有人不相信。下一个阶段准备做一个私募产品展示自己的能力。&lt;br&gt;
+初步预想：&lt;br&gt;
+1.只发一个产品，单产品以我现在投资风格和风险偏好长时间延续。不搞多产品，不做其他风险偏好的产品，不迎合市场。&lt;br&gt;
+2.保持初心，限定规模，我现在可用的策略在规模上适当放大几倍应该是没问题，初步设想以5年为限把募集金额限定在3亿。以产品投资收益优先（不为了个人提成收益扩大规模），保持低风险方向。不做大规模的平庸产品，不做赌方向的产品。做出一个完美的产品收益。&lt;br&gt;
+3.产品内容，多套利策略并行混合偏股票多头策略。控制优化理论最大损失风险范围在10%，在整个运行过程中避免亏损和浮亏。减小回撤保持高（3+）收益回撤比，在前面前提下尽力获取最大收益，并不追求中性策略，不去做完全对冲。&lt;br&gt;
+&lt;br&gt;
+现在还在初步谋划，但如果以入职某公司以基金经理身份发新产品或者直接某平台下发一个私募产品的话也是基本一下就可以启动了，还剩下的问题就是设定一个多久募集期，选择哪个时间点开始作为起点，对这5年一段的资金曲线会更有利。暂时没想到很多问题。 各位JSL朋友也可以帮我提一提，看我计划的这个产品还有哪些需要调整的地方，可以在下面回复或者私信我。&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
+
+
+</description><link>https://www.jisilu.cn/question/476450</link><guid isPermaLink="false">https://www.jisilu.cn/question/476450</guid><pubDate>Sun, 23 Apr 2023 00:33:00 GMT</pubDate><dc:creator>eflikai</dc:creator><category>基金</category></item><item><title>国金证券量化交易qmt/ptrade免费开通，交易佣金优惠</title><description>1、  提供极具竞争力的佣金及交易服务vip体验。交易品种涉及：股票、基金、沪深可转债港股通等交易品种，详询&lt;strong&gt;@国金证券&lt;/strong&gt;；电话028-82741083&lt;br&gt;
+2、  &lt;strong&gt;量化交易服务&lt;/strong&gt;&lt;br&gt;
+提供&lt;strong&gt;迅投qmt&lt;/strong&gt;（支持股票、可转债、场内基金、期货、期权等品种）、&lt;strong&gt;恒生ptrade&lt;/strong&gt;、&lt;strong&gt;万得宏汇&lt;/strong&gt;等量化交易软件&lt;br&gt;
+3、  &lt;strong&gt;底仓增强策略&lt;/strong&gt;&lt;br&gt;
+国金底仓增强策略算法是一款日内回转算法。基于客户持有的股票持仓，利用机器学习等技术，根据股票横截面和时序数据做短周期预测，有概率为机构和个人投资者增厚产品收益。&lt;br&gt;
+4、  交易速度&lt;br&gt;
+提供交易服务vip体验和极速柜台，具体可私信或者电话联系&lt;br&gt;
+5、  &lt;strong&gt;融资&lt;/strong&gt;利率更优惠，支持多业务的&lt;strong&gt;线上&lt;/strong&gt;、线下&lt;strong&gt;办理&lt;/strong&gt;，为您的投资提供更多便利。&lt;br&gt;
+6、  &lt;strong&gt;选号&lt;/strong&gt;：新开户可选号，根据自己喜好&lt;strong&gt;定制资金账号&lt;/strong&gt;&lt;br&gt;
+7、  &lt;strong&gt;货币基金：0交易手续费&lt;/strong&gt;，&lt;strong&gt;赎回T+1日15点之前到账&lt;/strong&gt;。&lt;strong&gt;债券ETF：目前0交易手续费&lt;/strong&gt;，&lt;strong&gt;511360&lt;/strong&gt; T日卖出，T日可用，T+1日可取；&lt;strong&gt;T日赎回后，T+2日可用可取&lt;/strong&gt;&lt;br&gt;
+8、  选择国金开户入金且交易，还可享&lt;strong&gt;其他权益&lt;/strong&gt; &lt;br&gt;
+温馨提示：部分业务/产品为中风险或中高风险等级，适配中或中高及以上风险承受能力客户，其中融资融券交易具有财务杠杆放大效应，投资有风险，入市需谨慎&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20241009/5aa4b8746c20979632dc29462effeabb.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20241009/5aa4b8746c20979632dc29462effeabb.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+开户流程、会员服务等咨询方式：&lt;br&gt;
+私信@国金证券，或者扫码添加微信，或者点击下方链接添加微信，咨询电话028-82741083（工作日9:00-17:00均有人及时回复）&lt;br&gt;
+&lt;a href="https://work.weixin.qq.com/ca/cawcde0ede9785f32f"&gt;点我咨询&lt;/a&gt;&lt;br&gt;
+&lt;br&gt;
+&lt;div class="aw-comment-upload-img-list active"&gt;
+&lt;a href="https://www.jisilu.cn/uploads/questions/20210421/ccd7c51b93de5c8f75170a6c74f7b1c4.png" target="_blank" data-fancybox-group="thumb" rel="lightbox"&gt;&lt;img src="https://www.jisilu.cn/uploads/questions/20210421/ccd7c51b93de5c8f75170a6c74f7b1c4.png" class="img-polaroid" title="" alt="" referrerpolicy="no-referrer"&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;br&gt;
+&lt;br&gt;
+注意事项&lt;br&gt;
+交易手续费在客户经理确认调整之后才会生效，生效前按默认佣金收取&lt;div class="aw-comment-upload-img-list"&gt;
+&lt;/div&gt;
+
+&lt;ul class="aw-comment-upload-file-list"&gt;
+&lt;/ul&gt;
+
+
+</description><link>https://www.jisilu.cn/question/420067</link><guid isPermaLink="false">https://www.jisilu.cn/question/420067</guid><pubDate>Wed, 21 Apr 2021 07:15:00 GMT</pubDate><dc:creator>国金证券</dc:creator><category>广告</category><category>融资融券</category><category>level 2</category><category>国金证券</category><category>开户有礼</category><category>会员服务</category><category>其他</category></item></channel></rss>

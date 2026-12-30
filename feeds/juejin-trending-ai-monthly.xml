@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Wed, 30 Dec 2026 02:57:10 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Wed, 30 Dec 2026 10:27:34 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
 &lt;ul&gt;
 &lt;li&gt;作者：陈大鱼头&lt;/li&gt;
 &lt;li&gt;GitHub：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2FKRISACHAN" target="_blank" title="https://github.com/KRISACHAN" ref="nofollow noopener noreferrer"&gt;KRISACHAN&lt;/a&gt;&lt;/li&gt;
@@ -1375,11 +1375,11 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 
 
 &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th align="left"&gt;对比项&lt;/th&gt;&lt;th align="left"&gt;ChatGPT 现有 computer use&lt;/th&gt;&lt;th align="left"&gt;Skydive&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td align="left"&gt;输入方式&lt;/td&gt;&lt;td align="left"&gt;逐张截图&lt;/td&gt;&lt;td align="left"&gt;整个桌面的&lt;strong&gt;实时视频流&lt;/strong&gt;，语音以音频 token 流直接进入模型&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;工作节奏&lt;/td&gt;&lt;td align="left"&gt;看一步，做一步&lt;/td&gt;&lt;td align="left"&gt;动作执行期间也持续看屏幕，话没说完就能开始&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;响应速度&lt;/td&gt;&lt;td align="left"&gt;基线（GPT-6.1 Terra，Fast 档）&lt;/td&gt;&lt;td align="left"&gt;Default 档快 17 倍，Fastest 档快 26 倍&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;官方基准任务（OSWorld 2.1）&lt;/td&gt;&lt;td align="left"&gt;约 11 分钟&lt;/td&gt;&lt;td align="left"&gt;约 2 分钟，快 5 倍以上，准确率与旧版相近&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7975292cb4104e99b4aa1113d6165bc5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=GHgA0hTkq61px4%2BuUsUj8IOSK%2BU%3D" alt="OpenAI 官方公告页顶部" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/7975292cb4104e99b4aa1113d6165bc5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=XeQVw3dZqBHAr%2Bk5vuYBWM4s%2Bmc%3D" alt="OpenAI 官方公告页顶部" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 1：OpenAI 官方公告 Meet Skydive，发布日期 2026 年 12 月 14 日&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e7e6bf26fe8147baa8c2084c39e55bff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=RoYYYbfkIklW%2FpRQyyDx2bAyyXY%3D" alt="速度倍数与基准耗时" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e7e6bf26fe8147baa8c2084c39e55bff~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=zJ%2B4wfnTmvE8yt0bsAMTV8IMLNM%3D" alt="速度倍数与基准耗时" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 2：官方给出的速度数据，对比基准是同一个模型在旧版 computer use 下的表现&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a990a437e7f842b88055db5fd578bd05~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=%2FM%2FGD9CF5Ct8JBvYG8fGf0TFn9w%3D" alt="基准任务耗时" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a990a437e7f842b88055db5fd578bd05~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=9m%2F0bueFt%2FONhakkNPuB4Smeirw%3D" alt="基准任务耗时" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 3：OSWorld 2.1 基准任务，约 2 分钟对比约 11 分钟&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;💡 注意：17 倍和 26 倍是"看到新信息到点击"的响应时间提升。完成整个基准任务的提速是 5 倍以上。两个数字说的是不同的东西。&lt;/p&gt;
 &lt;p&gt;它背后是 GPT-6 模型家族，具体用的是 GPT-6.1 Terra。除了点击和输入，它还能在屏幕上叠加图形、画简单的标记，比如圈出某个按钮。&lt;/p&gt;
@@ -1387,13 +1387,13 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;blockquote&gt;
 &lt;p&gt;You speak. Skydive does.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f14ec831a32c4f97ac248b59b304cbf8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=ZVhojDJAmBLj%2BLx%2FG2YcTRHyoIw%3D" alt="OpenAI 官方 X 账号发布帖" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/f14ec831a32c4f97ac248b59b304cbf8~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=j0HTSnMNAVokRYy0x2n3rtJzQmk%3D" alt="OpenAI 官方 X 账号发布帖" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 4：@OpenAI 官方发布帖&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Sam Altman 也发了一句评价：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Skydive is very fast and when it works well you feel like a superhero.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/be7d71f06aa344869985022e71ef734e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=RC4qLs6Cb7rZBDLUD3bhvVTYYVg%3D" alt="Sam Altman 的评价" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/be7d71f06aa344869985022e71ef734e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=%2FlDuXzDSwnde8Bim24IrsPW2EII%3D" alt="Sam Altman 的评价" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 5：@sama 的发帖&lt;/em&gt;&lt;/p&gt;
 &lt;h2 data-id="heading-1"&gt;二、怎么用&lt;/h2&gt;
 &lt;p&gt;按官方帮助中心的步骤：&lt;/p&gt;
@@ -1405,9 +1405,9 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;li&gt;说出或输入你的需求，看着它操作。&lt;/li&gt;
 &lt;li&gt;想停下来：点屏幕上的 &lt;strong&gt;Stop&lt;/strong&gt; 按钮；或者在 1 秒内连按两次 Esc；或者再按一次启动快捷键。&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/bac1b0ac0a974b5aa79b9bc63bfa93a5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=F8Ji0MWFuVTgcERcO0kX6yHwAo0%3D" alt="帮助中心的权限设置" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/bac1b0ac0a974b5aa79b9bc63bfa93a5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=XadB9QSiLW7xO4MPIMr0LgDzZMM%3D" alt="帮助中心的权限设置" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 6：官方帮助中心的设置步骤，需要屏幕录制、辅助功能和麦克风权限&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/33fd82c1ea964db28615b21d5440cb1f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=mPuZvMYIwzR6Qextmx%2FFjih97zE%3D" alt="接管与停止" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/33fd82c1ea964db28615b21d5440cb1f~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=7tyU9Z%2B8N0Y%2Bgodbw2UwVUCxGRI%3D" alt="接管与停止" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 7：官方帮助中心关于接管和停止任务的说明&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;两个容易搞错的细节：&lt;/p&gt;
 &lt;ul&gt;
@@ -1429,7 +1429,7 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;li&gt;Pro 用户在欧盟、英国、瑞士暂时用不了，Business Premium 全球可用。官方表示在尽快向这些地区的 Pro 用户开放。&lt;/li&gt;
 &lt;li&gt;Fastest 速度档只有 Pro 500 能用。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5b207bbbd6194fdc98737040ad8b2b68~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=Znnd6e8eJPHempmegJxghOvdnAE%3D" alt="系统要求、套餐与地区" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/5b207bbbd6194fdc98737040ad8b2b68~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=ExxJ5r51G9URHVFAgRwzqyMPXYE%3D" alt="系统要求、套餐与地区" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 8：帮助中心的 Availability 部分：macOS 26、套餐和地区限制&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;额度&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Skydive 和 ChatGPT Work、Codex 共用你的套餐额度。官方给出的"把全部额度都用在 Skydive 上"的每周时长：&lt;/p&gt;
@@ -1463,7 +1463,7 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 
 
 &lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th align="left"&gt;套餐&lt;/th&gt;&lt;th align="left"&gt;每周可用时长&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td align="left"&gt;Pro 100&lt;/td&gt;&lt;td align="left"&gt;5 小时&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;Pro 200&lt;/td&gt;&lt;td align="left"&gt;10 小时&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;Pro 500（Default）&lt;/td&gt;&lt;td align="left"&gt;25 小时&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;Pro 500（Fastest）&lt;/td&gt;&lt;td align="left"&gt;2.7 小时&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td align="left"&gt;Business Premium&lt;/td&gt;&lt;td align="left"&gt;5 小时&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8c1abb0c857b45a49314bb3b065e96df~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=4ck7Dxut6vm3GbgsKVy8oRR0iWc%3D" alt="套餐与周额度" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8c1abb0c857b45a49314bb3b065e96df~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=YF%2BkGY48ayNa%2F65tvJOBdYN99aw%3D" alt="套餐与周额度" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 9：官方公告里的各套餐每周可用时长&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;几条帮助中心的计费细节：&lt;/p&gt;
 &lt;ul&gt;
@@ -1473,7 +1473,7 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;使用上的限制&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;官方公告的 Limitations 部分写得很直白：Skydive 也得等应用和网页响应，页面加载慢、应用渲染慢，都会限制它的速度。有些应用自己还会限制操作速度。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/39bbd220a66449b99958cb1e7c3f3499~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798599969&amp;amp;x-signature=O0nqUsFOBraqi%2Fv5dl%2FOLy6WfCs%3D" alt="官方列出的限制" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/39bbd220a66449b99958cb1e7c3f3499~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg6J2O5a2Q6I6x6I6x54ix5omT5oCq:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799198108&amp;amp;x-signature=cY8Nm2GTYzORqyQ2NFya3vsa8Wo%3D" alt="官方列出的限制" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;图 10：官方公告里的 Limitations 和 Availability&lt;/em&gt;&lt;/p&gt;
 &lt;h2 data-id="heading-3"&gt;四、优点和缺点&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;优点&lt;/strong&gt;&lt;/p&gt;
@@ -4038,10 +4038,10 @@ result = json.loads(resp.choices[&lt;span class="hljs-number"&gt;0&lt;/span&gt;]
 &lt;h2 data-id="heading-0"&gt;一、先看服务器规格和数据盘&lt;/h2&gt;
 &lt;h3 data-id="heading-1"&gt;1. 页面上的 GPU 规格，和容器里看到的设备分开记&lt;/h3&gt;
 &lt;p&gt;我在 AutoDL 创建实例时选的是页面标注的 &lt;strong&gt;vGPU-48GB&lt;/strong&gt;，页面同时列出 25 核 CPU、90GB 内存、30GB 系统盘和扩容后的 100GB 数据盘。平台规格页说明租到的配置；实际运行设备和挂载路径还得登录后检查。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a442213f7e374f1699203e10d36b6533~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=mnfls%2BDnXQUsE6ImXs1rFDIwnYE%3D" alt="AutoDL 实例的 vGPU、CPU 和磁盘规格" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a442213f7e374f1699203e10d36b6533~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=XUXGDx2U6Gi2CGOCSzn30SMFcyU%3D" alt="AutoDL 实例的 vGPU、CPU 和磁盘规格" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;平台创建页先确定租用档位；登录容器后，我再用终端核实运行时设备和磁盘挂载。实际环境报告的 GPU 名称是 NVIDIA GeForce RTX 4090，/root/autodl-tmp 挂载了 100GB 数据盘。我把模型、缓存和生成结果都放在这里，系统盘只有 30GB；平台标注的 vGPU-48GB 则保留为资源档位，不和容器返回的设备名称混写。&lt;/p&gt;
 &lt;p&gt;平台显示的是租用时选择的规格，容器名称来自启动后的运行信息；后面排查显存和 CUDA 时，我会以实际执行命令返回的结果为准。 运行设备和挂载点都以容器内的检查结果为准。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b69c3d3bd21241f49c915afe91d2bff0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=FUA7aZ1tSCp8Zs8UpNPeNYqUsos%3D" alt="容器中的 GPU 名称和数据盘挂载情况" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b69c3d3bd21241f49c915afe91d2bff0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=2kaQb%2FVVI46eJFmHaXcGGW6yecI%3D" alt="容器中的 GPU 名称和数据盘挂载情况" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;数据盘检查之后，我才确定模型、uv 缓存和生成结果都放到 /root/autodl-tmp。系统盘空间更小，仓库本身不大，但模型分片和下载缓存加起来会占不少空间。U16_ROOT 只是当前 shell 的环境变量，新开终端时不会自动继承；后面监控命令报 /logs 不存在，就是因为我当时忘了重新 export。&lt;/p&gt;
 &lt;h3 data-id="heading-2"&gt;2. 建立工作目录，后面命令都用同一个根路径&lt;/h3&gt;
 &lt;p&gt;先把项目、模型、输出、日志和缓存目录建在数据盘。下面的 U16_ROOT 是后续命令共用的路径；如果你的挂载点不同，只改这一行。&lt;/p&gt;
@@ -4051,7 +4051,7 @@ result = json.loads(resp.choices[&lt;span class="hljs-number"&gt;0&lt;/span&gt;]
 &lt;span class="hljs-built_in"&gt;export&lt;/span&gt; UV_CACHE_DIR=&lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/cache/uv"&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;我有一次在新终端里直接启动 GPU 监控，忘记重新 export U16_ROOT，输出路径就变成了 /logs/python-gpu-monitor.csv。&lt;strong&gt;每开一个新终端，都要重新设置 U16_ROOT&lt;/strong&gt;；这几行可以先放在终端记录里，换窗口时重新执行。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/571cae17728840249986592f81fce3b1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=te8YM0o4aH3nIwirz466IlwEv%2FQ%3D" alt="设置 U16_ROOT 并创建模型、日志和输出目录" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/571cae17728840249986592f81fce3b1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=uWEAkPQmWyFzPdUUuPwCRFzN5GI%3D" alt="设置 U16_ROOT 并创建模型、日志和输出目录" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这一步只建立目录和环境变量，还没有安装 Python 包，也没有测试 GPU。模型下载、推理输出和运行日志分别落在 models、outputs、logs 下，后面查错时可以从日志定位当时执行的命令。接下来我用 df 看挂载容量、用 nvidia-smi 看设备，再让当前 Python 导入 torch，避免把路径准备误当成环境已经就绪。&lt;/p&gt;
 &lt;h3 data-id="heading-3"&gt;3. 下载权重前先确认 GPU、CUDA 和数据盘&lt;/h3&gt;
 &lt;p&gt;模型还没下载时，我先检查挂载点和 PyTorch 能不能访问 CUDA：&lt;/p&gt;
@@ -4070,7 +4070,7 @@ import torch
 PY
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;容器预检报告驱动 580.105.08、CUDA 13.0、49140 MiB 显存。系统 Python 是 3.12.3，预装 PyTorch 为 2.8.0+cu128，CUDA 和 BF16 都可用。后面的项目环境会单独使用 Python 3.11，因此这里先确认 GPU 能用，不需要改系统 Python。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/db9872e9191644cc91a7d6234e5f2431~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=WEInRa2pTNq8NmIybOiNlqIWtKY%3D" alt="数据盘、GPU、CUDA 与 BF16 的预检输出" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/db9872e9191644cc91a7d6234e5f2431~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=O3Gu4bN9Aabhj9aQe2gZrej%2F7yM%3D" alt="数据盘、GPU、CUDA 与 BF16 的预检输出" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;容器预检时的 Python 版本是系统层提供的版本，后面通过 uv 建立的项目环境会使用 3.11。两者可以同时存在，不需要卸载系统 Python；只要之后激活仓库的 .venv，推理脚本就会由项目解释器启动。这里先确认 CUDA available 和 BF16 supported 都为 True，才继续安装项目依赖。&lt;/p&gt;
 &lt;h2 data-id="heading-4"&gt;二、给 SenseNova-U1 单独建 Python 环境&lt;/h2&gt;
 &lt;h3 data-id="heading-5"&gt;1. 安装 uv，再用仓库锁文件同步依赖&lt;/h3&gt;
@@ -4089,12 +4089,12 @@ uv &lt;span class="hljs-built_in"&gt;sync&lt;/span&gt; --locked --python 3.11
 &lt;span class="hljs-built_in"&gt;source&lt;/span&gt; .venv/bin/activate
 uv pip check
 &lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d4122b5ff69a48c59416a99d182c51a9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=Oc72HvkBnZRH1LsQu1pSy06TCCc%3D" alt="安装 uv 并创建 U1.6 Python 环境的过程" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d4122b5ff69a48c59416a99d182c51a9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=Xt1BBX1dI47wZh2BC83cOuOdGAE%3D" alt="安装 uv 并创建 U1.6 Python 环境的过程" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;uv sync 返回后，仓库里会有自己的 .venv。后续每个终端都要重新激活它，再运行项目命令；我当时遇到的 pip 模块报错也发生在这套环境里，具体检查方式放在下一步。&lt;/p&gt;
 &lt;h3 data-id="heading-6"&gt;2. 确认环境结果，不要被 No module named pip 带偏&lt;/h3&gt;
 &lt;p&gt;我第一次在这个 .venv 里运行 python -m pip，终端返回 No module named pip。这里缺的是 pip 模块，不代表 torch 或 CUDA 没装好；这个环境由 uv 管理，依赖检查应使用 uv pip check。&lt;/p&gt;
 &lt;p&gt;实际结果是 Python 3.11.18、PyTorch 2.8.0+cu128、CUDA build 12.8，CUDA available 和 BF16 supported 都返回 True，55 个已安装包兼容。容器驱动报告 CUDA 13.0，PyTorch wheel 使用 CUDA 12.8；这两项来自不同层次，本次以 PyTorch 能访问 GPU 和推理完成作为实际验证。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1af0741d7d38425ca23c5103147bd1a6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=3Dt4Kk8OoIJ%2BlggDp4uA6Z4VLV8%3D" alt="Python 3.11、PyTorch、CUDA、BF16 和 uv pip check 结果" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1af0741d7d38425ca23c5103147bd1a6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=revkG3VTNWgovYgllcVzsWYYyYE%3D" alt="Python 3.11、PyTorch、CUDA、BF16 和 uv pip check 结果" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;后来我重新执行导入检查，确认 Python、PyTorch 和 GPU 都来自 U1.6 项目环境。看到 pip 模块缺失时，不需要立刻重装 PyTorch；先检查 sys.executable 和 torch.&lt;strong&gt;version&lt;/strong&gt;，再用 uv pip check 看包关系。实际结果里 &lt;strong&gt;55 个包兼容，CUDA 返回 True&lt;/strong&gt;，说明这次报错只指向 pip 命令，不是模型依赖整体失效。&lt;/p&gt;
 &lt;p&gt;我没有为了消除这条报错额外往环境里补装 pip，因为推理并不要求通过 python -m pip 启动。确认 torch 导入、CUDA 状态和 uv 的依赖检查都通过后，就按仓库要求继续下载权重，减少对已安装依赖的改动。&lt;/p&gt;
 &lt;h2 data-id="heading-7"&gt;三、从 Hugging Face 切换到 ModelScope 下载权重&lt;/h2&gt;
@@ -4103,13 +4103,13 @@ uv pip check
 &lt;pre&gt;&lt;code class="hljs language-vbnet" lang="vbnet"&gt;&lt;span class="hljs-symbol"&gt;Error:&lt;/span&gt; Local entry &lt;span class="hljs-built_in"&gt;not&lt;/span&gt; found. [Errno &lt;span class="hljs-number"&gt;101&lt;/span&gt;] Network &lt;span class="hljs-built_in"&gt;is&lt;/span&gt; unreachable
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;关键信息是 &lt;strong&gt;Network is unreachable，说明服务器到下载端点的网络请求没有打通&lt;/strong&gt;；这条错误不能证明仓库不存在，也不是显存不足。我没有继续重试同一条命令，先测试另一个下载站点。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/82a516b511b1403d9c9589b80d9bff91~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=ePZIYCUQY58HKs5pkmtkxYn9ZNw%3D" alt="Hugging Face 下载报 Network is unreachable" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/82a516b511b1403d9c9589b80d9bff91~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=utadILRf9AEUBi1%2FRWLEXKi9s0Y%3D" alt="Hugging Face 下载报 Network is unreachable" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这条错误把排查范围指向当前服务器到 Hugging Face 下载端点的连接。我先不改模型 ID，也不继续等同一个请求重试，转而检查 ModelScope 是否能返回 HTTP 响应；这个检查只用来判断站点连通性，不能代替真正的模型下载。&lt;/p&gt;
 &lt;p&gt;此时模型文件还没有开始写入目标目录，错误发生在建立远端连接的阶段，后面的模型加载和显存还没有参与进来。&lt;/p&gt;
 &lt;p&gt;我用 curl 检查 ModelScope 首页，收到 HTTP 302 响应后，再去下载实际模型。首页返回响应只说明这个站点能连通，目标权重能否取到还要看模型下载任务本身。&lt;/p&gt;
 &lt;pre&gt;&lt;code class="hljs language-arduino" lang="arduino"&gt;curl -I --connect-timeout &lt;span class="hljs-number"&gt;10&lt;/span&gt; https:&lt;span class="hljs-comment"&gt;//modelscope.cn&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/82de124a58cb4004ba88fc399acfac40~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=LjY8LIyH8HvIwb2cnvUFHHQh1r4%3D" alt="ModelScope 首页连通性检查返回 HTTP 302" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/82de124a58cb4004ba88fc399acfac40~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=MxBleXLsuyczRVgYZvX9zlHeYpo%3D" alt="ModelScope 首页连通性检查返回 HTTP 302" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;HTTP 302 是首页把请求重定向到站点页面的响应，不是模型文件下载结果。确认站点有响应后，我仍然用官方模型 ID 启动快照任务；如果仓库名称或权限有问题，下载任务会在访问模型时给出另一类错误。把站点测试和真实模型下载分成两步，排错时就不会把“首页能打开”误写成“权重已到服务器”。&lt;/p&gt;
 &lt;p&gt;所以我把这个响应当作继续测试的信号，而不是下载完成的凭据。只有 ModelScope 客户端报告目标仓库的快照目录，才进入下一步推理。&lt;/p&gt;
 &lt;h3 data-id="heading-9"&gt;2. 下载 U1.6 快照并等到任务真正结束&lt;/h3&gt;
@@ -4124,10 +4124,10 @@ modelscope download \
  &amp;nbsp;2&amp;gt;&amp;amp;1 | &lt;span class="hljs-built_in"&gt;tee&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs/python-weight-download-modelscope.log"&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;下载日志显示快照共有 20 个文件，进度到 35% 时，几个约 4.8GB 的 safetensors 分片正在传输。看到数字开始变化后，我让下载器继续运行，没有把中途进度当成完成状态。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/96a7e9381b4449a5940fe7c7f71d3a74~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=pSbS%2FoyUicS5PHauhmFv2KbBQ94%3D" alt="ModelScope 正在下载 U1.6 分片权重" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/96a7e9381b4449a5940fe7c7f71d3a74~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=TiJefYmWVMGMOMxnMMe4SGjDKGA%3D" alt="ModelScope 正在下载 U1.6 分片权重" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这个进度仍是 7/20，权重快照还没准备好。大分片传输时进度更新不一定连续，我就让当前下载任务继续运行，并通过 tee 保留日志；没有另起一个进程写同一目录。等 shell 提示符重新出现后，再检查 20/20 和 Snapshot ready 路径。这次&lt;strong&gt;完整下载约 44 分钟&lt;/strong&gt;，快照落在 /root/autodl-tmp/sensenova-u16/models/SenseNova-U1.6-8B-MoT。&lt;/p&gt;
 &lt;p&gt;只要下载进程还没有退出，我就不会把目标目录交给推理脚本；推理日志和下载日志分开保存，也方便判断问题发生在传输阶段还是模型加载阶段。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8278adc4d6714062aa9259a9e84a6521~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=qJ1qOa9SNh2ZLCjfQBCGb1EEAV0%3D" alt="ModelScope 的 20 个文件全部下载完成" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8278adc4d6714062aa9259a9e84a6521~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=Q116%2FWVeUPGGo3hs%2BPHhPY%2Fd3fE%3D" alt="ModelScope 的 20 个文件全部下载完成" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;确认快照目录后，我把模型路径原样传给 Python 脚本，不改名也不挪到 ComfyUI 的 checkpoints 目录。两个入口使用的文件组织方式不同，Python 这一套是 BF16 多文件快照；ComfyUI 那边要准备独立的 INT8 单文件。现在先用 Python 环境里的官方示例确认当前快照能被完整加载。&lt;/p&gt;
 &lt;h2 data-id="heading-10"&gt;四、运行第一条 Python 文生图命令&lt;/h2&gt;
 &lt;h3 data-id="heading-11"&gt;1. 先用固定参数验证模型和输出路径&lt;/h3&gt;
@@ -4153,11 +4153,11 @@ elapsed_seconds=$((end_time - start_time))
 &lt;span class="hljs-built_in"&gt;test&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$python_exit&lt;/span&gt;"&lt;/span&gt; -eq 0
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;执行结果里，权重加载到 1116/1116，分辨率为 2048×2048，PNG 写入 outputs/u16-python-t2i.png，&lt;strong&gt;python_exit=0，耗时约 98 秒&lt;/strong&gt;。这里要等推理命令退出，再检查文件是否生成；只看到权重加载完成，还不能说明图已经写出来。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/514779c0ec65427596a18b6a8c7fc747~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=VfylPhRDuYMxn%2B7XA3iz1E6v6B0%3D" alt="Python 推理命令、权重加载、退出码和输出文件" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/514779c0ec65427596a18b6a8c7fc747~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=kEVEAU%2BhhcyoFOasJHEs0cZzjhs%3D" alt="Python 推理命令、权重加载、退出码和输出文件" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;我把命令输出同时送到终端和日志文件，&lt;code&gt;PIPESTATUS[0]&lt;/code&gt; 取的是推理程序状态，后面的 &lt;code&gt;test&lt;/code&gt; 则在退出码不为 0 时让这段命令明确失败。遇到报错时，日志里会留下同一轮的加载进度和异常信息，排查时不必依赖终端滚屏记录。&lt;/p&gt;
 &lt;h3 data-id="heading-12"&gt;2. 打开 PNG，再判断这次运行是否完成&lt;/h3&gt;
 &lt;p&gt;我用桌面预览打开 outputs/u16-python-t2i.png，确认它不是空文件，山湖日出图也和这次输入的场景对应。命令日志、退出码和实际图片都对得上后，Python 推理链路才算跑通。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/02d9a0132bb946d4ad7fa9fb03f7e783~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=9CMJ84DhDNodAFtQT7SEHIffUtg%3D" alt="Python 路线生成的山湖日出图片" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/02d9a0132bb946d4ad7fa9fb03f7e783~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=O5PCA6e%2Fn%2FyBc3Y90HEA3GE1VqE%3D" alt="Python 路线生成的山湖日出图片" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;p&gt;这张图在这里作为部署结果：脚本能够加载 BF16 分片，并把 PNG 写到指定目录。它不是 U1.5 与 U1.6 的效果对照；那类比较还要固定输入描述、尺寸、随机种子和采样设置，再单独记录多次生成结果。&lt;/p&gt;
 &lt;h3 data-id="heading-13"&gt;3. 单独采样 GPU，别把利用率当成显存&lt;/h3&gt;
 &lt;p&gt;显存记录来自另一次相同参数的运行。我在新终端重新 export U16_ROOT，再启动每秒一次的采样；推理结束后按 Ctrl+C 停止：&lt;/p&gt;
@@ -4167,7 +4167,7 @@ nvidia-smi --query-gpu=timestamp,memory.used,utilization.gpu \
  &amp;nbsp;--format=csv -l 1 &amp;gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs/python-gpu-monitor.csv"&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;这轮采到 93 个样本，显存峰值为 8633 MiB，GPU 利用率多次达到 100%。&lt;strong&gt;100% 是利用率，不是显存占用百分比&lt;/strong&gt;；这组数据只对应当时的输入、画布和采样参数，不能直接推到其他分辨率。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e40b2318a35e4a11ab1609e279f484d5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798622541&amp;amp;x-signature=0eFobcraslSqFmgFfKCT9P%2B3wM8%3D" alt="Python 推理期间的 GPU 利用率和显存采样" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p6-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e40b2318a35e4a11ab1609e279f484d5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799224776&amp;amp;x-signature=86WjuSpU8XWShNJ0OCi5Q7tzIcs%3D" alt="Python 推理期间的 GPU 利用率和显存采样" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
 &lt;h2 data-id="heading-14"&gt;五、Python 路线跑通后，留下这组可复现记录&lt;/h2&gt;
 &lt;p&gt;这次 Python 部署确认了几件事：ModelScope 能把 U1.6 快照下载到数据盘，独立的 Python 3.11 环境能调用 CUDA，官方脚本可以保存一张 2048×2048 PNG。&lt;strong&gt;Hugging Face 的 Errno 101 按网络不可达处理；uv 环境缺少 pip 模块时，用 uv pip 检查依赖。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;本篇只记录 Python 命令行路线。服务器规格、模型目录、下载日志和输出路径都留在数据盘；下一步如果切换到 ComfyUI，要准备的是另一种 INT8 单文件 checkpoint，不能把这里的 BF16 分片改个名字直接使用。&lt;/p&gt;

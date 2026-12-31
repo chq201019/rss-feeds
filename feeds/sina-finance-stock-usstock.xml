@@ -1,27 +1,744 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>美股|美股行情|美股新闻 - 新浪财经</title><link>https://finance.sina.com.cn/stock/usstock/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/sina-finance-stock-usstock.xml" rel="self" type="application/rss+xml" /><description>美股|美股行情|美股新闻 - 新浪财经 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Thu, 31 Dec 2026 12:02:39 GMT</lastBuildDate><ttl>60</ttl><item><title>战争、网络攻击与AI竞赛位列投资者2027年地缘政治风险观察清单首位</title><description>&lt;p&gt;　　投资者展望 2027 年时，仍有一系列挥之不去的担忧：战争、网络攻击、与 AI 相关的冲击，或其他可能颠覆市场的意外事件。&lt;/p&gt;
-&lt;p&gt;　　过去一年的冲击一波接一波，其中最严重的是持续时间较长的伊朗战争。这场战争推动油价和通胀大幅上升。一系列网络安全事件也加剧了市场脆弱性，包括美国联邦调查局称由黑客实施的、从币安窃取约 &lt;strong&gt;63 亿美元&lt;/strong&gt;的事件。2026 年以美国袭击古巴收尾。&lt;/p&gt;
-&lt;p&gt;　　Cresset 首席市场策略师乔・齐德尔表示：&lt;strong&gt;“2026 年的教训是，我们确实需要保留地缘政治溢价。”&lt;/strong&gt; 他指的是投资者为应对政治冲突、经济制裁或其他中断，而在价格中加入的额外风险缓冲，尤其是在石油市场。&lt;/p&gt;
-&lt;p&gt;　　为这类冲击做准备颇具挑战，因为这些风险本质上不可预测，但投资者仍在尝试推演最突出的风险。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;战争扩大&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　投资者表示，持续中的美伊战争仍是最直接的担忧。布伦特原油曾在 3 月下旬升至每桶 &lt;strong&gt;118 美元&lt;/strong&gt;的收盘高点；美国消费者通胀在 5 月达到 &lt;strong&gt;4.2%&lt;/strong&gt;，为三年来最快增速。&lt;/p&gt;
-&lt;p&gt;　　Easterly EAB 全球宏观策略师阿尼姆・霍尔泽表示：&lt;strong&gt;“与伊朗的冲突以及霍尔木兹海峡航运中断表明，石油冲击能够多快改变通胀和利率前景。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　油价和通胀自高点后均有所回落。布伦特原油回到约 90 美元附近；11 月整体消费者通胀为 3.7%，低于 4.2% 的峰值。但霍尔木兹海峡的航运仍受干扰。投资者表示，尽管冲突已经降温并推动油价下跌，但 2027 年仍可能再度升级。&lt;/p&gt;
-&lt;p&gt;　　英国投资管理公司 Ruffer Investments 美国投资专家奥利弗・沙尔表示，他预计短期内封锁仍将持续。&lt;/p&gt;
-&lt;p&gt;　　他说：&lt;strong&gt;“伊朗内部的真实压力正在积聚。为了以武力打破封锁，他们可能更有动机加大对美国及其盟友的压力。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　他表示，这一风险意味着石油及石油相关股票仍是应对潜在能源冲击的有效组合对冲工具。&lt;/p&gt;
-&lt;p&gt;　　Cresset 的齐德尔称，投资者仍在关注俄乌战争。欧洲境内的破坏活动风险以及流弹问题，增加了另一层不可预测性。&lt;/p&gt;
-&lt;p&gt;　　另一个风险是美国空袭古巴军事设施后，当地局势的发展。德意志银行策略师在空袭前曾将古巴列为 2027 年的 “变数”，并警告称，美国可能推动政权更迭，从而加剧政治不稳定、大规模移民和地区人道主义危机。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;核心风险清单&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;美伊战争与霍尔木兹海峡&lt;/strong&gt;：可能再次推高油价、通胀和利率预期。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;俄乌战争外溢&lt;/strong&gt;：欧洲破坏活动、流弹及能源和供应链风险。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;古巴局势&lt;/strong&gt;：美国空袭后可能出现政治动荡、移民潮和区域人道主义危机。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;网络攻击&lt;/strong&gt;：加密货币盗窃、关键基础设施和金融系统安全风险。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;AI 相关冲击&lt;/strong&gt;：模型安全、知识产权、网络攻击及科技估值波动。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;地缘政治溢价&lt;/strong&gt;：投资者可能继续在原油、黄金、国防和能源相关资产中保留风险缓冲。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>美股|美股行情|美股新闻 - 新浪财经</title><link>https://finance.sina.com.cn/stock/usstock/</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/sina-finance-stock-usstock.xml" rel="self" type="application/rss+xml" /><description>美股|美股行情|美股新闻 - 新浪财经 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Thu, 31 Dec 2026 19:48:28 GMT</lastBuildDate><ttl>60</ttl><item><title>美国债市：国债随油价飙升而重挫 2年期收益率创2024年以来新高</title><description>&lt;p&gt;　　美国国债在2026年最后一个交易日大幅下跌，因为美国可能打击伊朗推动油价飙升。各期限国债收益率均上涨至少10个基点，其中2年期国债收益率一度上涨14个基点至4.99%，创2024年5月以来最高水平。&lt;/p&gt;
+&lt;p&gt;　　纽约时间下午2点刚过，各期限国债收益率仍上涨10至15个基点，除2年期外均高于5%；10年期国债收益率在5.21%附近，日内上涨约13个基点，距离10月7日触及的年内高点仅约15个基点。&lt;/p&gt;
+&lt;p&gt;　　因节假日而缩短的本周债券交易提前结束；美国证券业与金融市场协会（SIFMA）建议美元计价固定收益证券于下午2点停止交易，使得债券指数月末再平衡从下午4点提前至下午1点。&lt;/p&gt;
+&lt;p&gt;　　指数再平衡时段前后国债期货成交量显著放大，凸显了其影响；2027年3月到期的10年期美国国债期货在12：57至13：02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。&lt;/p&gt;
+&lt;p&gt;　　下午1点前的一分钟内，10年期国债期货成交近24万份合约，为过去一个月单分钟最高成交量；再前一分钟的成交量位居第二，为6.95万份；排名第三的是12月4日上午8：30公布11月就业数据后的一分钟，成交量为6.38万份。&lt;/p&gt;
+&lt;p&gt;　　早在指数再平衡之前，大多数美国国债收益率的日内涨幅就已达到至少10个基点，此前有报道称美国可能恢复对伊朗的袭击，推动基准油价上涨逾6%；2026年大部分时间里，美债收益率走势受到油价上涨的主导，油价上涨助推通胀升温，促使美联储两次加息。&lt;/p&gt;
+&lt;p&gt;　　特朗普政府宣布对进口精炼铜征收关税后，铜价飙升，也加剧了通胀担忧。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李安桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnq8658646.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnq8658646.shtml</guid><pubDate>Thu, 31 Dec 2026 19:46:20 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美国联邦航空管理局达成协议，拟入股人工智能技术承包商</title><description>&lt;p&gt;　　根据协议，美国政府有权获得初创公司Air Space Intelligence至多10%的股份，该公司为空中交通管理工具的供应商。&lt;/p&gt;
+&lt;p&gt;　　美国联邦航空官员已敲定一项协议，可能使美国纳税人获得一家人工智能技术承包商的股份。该承包商开发的人工智能工具被用于辅助空中交通管理。&lt;/p&gt;
+&lt;p&gt;　　美国联邦航空管理局（FAA）预计最早将于周四宣布这项协议。根据协议，美国政府将获得认股权证，有权收购Air Space Intelligence至多10%的股份。&lt;/p&gt;
+&lt;p&gt;　　根据一份条款清单，该认股权证将允许美国联邦航空管理局在规定期限内，以特定价格购买该公司的股票。Air Space Intelligence是一家总部位于波士顿的初创公司，成立于2018年，今年9月估值达到30亿美元。&lt;/p&gt;
+&lt;p&gt;　　美国联邦航空管理局局长布莱恩·贝德福德表示，这项协议有助于确保纳税人有机会分享新技术创造的价值。此前有报道称，美国联邦航空管理局正在与该公司就潜在入股事宜进行谈判。&lt;/p&gt;
+&lt;p&gt;　　尽管此类协议对于美国联邦航空管理局而言并不常见，但特朗普第二任期内，美国商务部和国防部已通过谈判寻求获得多家公司的股权，其中包括芯片制造商&lt;span id="usstock_INTC"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/INTC.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;英特尔&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_INTC"&gt;&lt;/span&gt;以及关键矿产供应商。&lt;/p&gt;
+&lt;p&gt;　　今年6月，美国联邦航空管理局向该公司授予了一份价值约8.75亿美元、为期12年的合同，用于建设和完善一个名为Smart的系统。该系统利用人工智能帮助空中交通管制员提前预判潜在问题，并与航空公司协作，减少航班延误和取消。&lt;/p&gt;
+&lt;p&gt;　　美国联邦航空管理局最初在华盛顿特区部署了功能有限的Smart系统，此后已将其应用范围扩大至全美。&lt;/p&gt;
+&lt;p&gt;　　Air Space Intelligence还在开发一个名为“流量管理数据与服务”（Flow Management Data and Services）的系统，用于收集Smart系统所需的天气及其他航班数据。&lt;/p&gt;
+&lt;p&gt;　　该公司表示，这项协议将有助于维持并扩大其与美国政府的合作关系，并推动美国各行业核心系统的现代化。&lt;/p&gt;
+&lt;p&gt;　　美国联邦航空管理局的Smart工具受到部分美国议员的质疑，也遭到一名空中交通管理人员的举报。据非营利倡导组织“政府问责项目”（Government Accountability Project）称，该员工声称，Smart系统曾为飞机推荐不合理的航线，增加了空中交通管制员的工作量。&lt;/p&gt;
+&lt;p&gt;　　美国联邦航空管理局表示，欢迎员工就工作中潜在的安全问题提出意见。该机构称，Smart系统并未接入用于确保飞机之间保持安全间隔的空中交通管制系统，也不会取代空中交通管制员。&lt;/p&gt;
+&lt;p&gt;　　Air Space Intelligence表示，Smart系统将空中交通管制决策权“完全交由人类航空专业人员掌握”。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,INTC --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：李安桐 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnw0704032.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnw0704032.shtml</guid><pubDate>Thu, 31 Dec 2026 19:23:59 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美国国债在月末延续跌势 期货成交量巨大</title><description>&lt;p&gt;　　在月末临近提前收盘之际，各期限美国国债收益率进一步攀升，日内涨幅均达到至少10个基点，国债期货成交量显著放大。2027年3月到期的10年期美国国债期货在纽约时间12：57至13：02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。&lt;/p&gt;
+&lt;p&gt;　　下午1点前的一分钟内成交近24万份合约，为过去一个月单分钟最高成交量；再前一分钟的成交量位居第二，为6.95万份；排名第三的是12月4日上午8：30公布11月就业数据后的一分钟，成交量为6.38万份。&lt;/p&gt;
+&lt;p&gt;　　美国证券业与金融市场协会（SIFMA）建议美国债券市场在今年最后一个交易日下午2点停止交易，因此通常于下午4点进行的月末指数再平衡提前至下午1点，与周四芝商所（CME）上市的利率期货合约的提前结算时间一致；此次再平衡预计将使彭博美国国债指数的久期延长0.09年。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+&lt;style&gt;
+    .app-kaihu-qr {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .app-kaihu-qr span {
+        font-size: 18px;
+        line-height: 31px;
+        display: block;
+        color: #4D4F53;
+    }
+
+    .app-kaihu-qr img {
+        width: 170px;
+        height: 170px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+&lt;/style&gt;
+
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4492501.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4492501.shtml</guid><pubDate>Thu, 31 Dec 2026 19:07:18 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>委内瑞拉原油追踪：2026年出口量达94.3万桶/日，创八年新高</title><description>&lt;p&gt;　　根据汇编的港口文件和船舶动态数据，在尼古拉斯·马杜罗下台后的第一年，委内瑞拉原油出口量创下了自2018年以来的最高水平。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;2026年全年概况：&lt;/strong&gt; 受对美国炼油商销量激增的推动，委内瑞拉2026年原油出口量飙升50%至94.3万桶/日。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;出口流向巨变：&lt;/strong&gt; 对美国出口量增至47.2万桶/日，较此前增长逾两倍；对印度出口量较2025年暴增12倍，使其成为第二大出口目的地。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;12月装船亮点数据：&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;总出口量：&lt;/strong&gt; 12月出口量达到104.8万桶/日，创四个月新高，环比增长10%。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;对美出口：&lt;/strong&gt; 环比增长21%。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;稀释剂进口：&lt;/strong&gt; 稀释用石脑油进口量为10.9万桶/日，低于11月的13万桶/日。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;油轮改道：&lt;/strong&gt; 此前曾将目的地标示为中国的油轮“Graff”号和“Porewit”号已更改航线。目前，“Graff”号停留在新加坡近海；“Porewit”号则在马来西亚近海的浮式储油设施“CS Brilliance”号完成卸油。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+&lt;style&gt;
+    .app-kaihu-qr {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .app-kaihu-qr span {
+        font-size: 18px;
+        line-height: 31px;
+        display: block;
+        color: #4D4F53;
+    }
+
+    .app-kaihu-qr img {
+        width: 170px;
+        height: 170px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+&lt;/style&gt;
+
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnu0113351.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnu0113351.shtml</guid><pubDate>Thu, 31 Dec 2026 18:50:57 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/116/w550h366/20270101/e61e-af8c555b2ade9f289117ee5bd2c6373f.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应。他强调，自己并不认为人类是“愚蠢或可被替代的”。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;争议言论曝光，公私双线致歉&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　此次风波源于《纽约时报》周二的一篇报道。报道称，六个月前，亚历山大·王在一场面向初创公司创始人的私人聚会上，就AI的未来发表了极具挑衅性的言论。他不仅将人类形容为“愚蠢”，使用了针对智力障碍人士的冒犯性词汇，还探讨了未来AI系统将在创建企业和创造财富方面超越人类的前景。&lt;/p&gt;
+&lt;p&gt;　　周三，亚历山大·王率先在社交平台X上公开致歉，称自己的措辞“完全愚蠢且错误”。同日，他在发给员工的内部信中表达了更为深入的歉意。&lt;/p&gt;
+&lt;p&gt;　　他在内部信中写道：“如果我不相信个人超级智能会对世界产生积极影响，我就不会在这里协助构建它。我不认为人类是愚蠢或可被替代的，这正是我们在此共同构建这一未来的原因。”&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;承认损害公司形象，辩称言论被断章取义&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　亚历山大·王坦言，作为Meta的代表，他当时的用词“错误且极其不当”，并深刻意识到这些言论正在影响外界对他所领导的“Meta超级智能实验室”的看法，“对此我无论怎么道歉都不为过”。他表示，理解员工在面对亲友质疑时，可能会觉得这些言论印证了外界对他本人及AI行业最糟糕的刻板印象。&lt;/p&gt;
+&lt;p&gt;　　不过，他也为当时的语境作了解释，称那场讨论是在一个小范围、私密的场合进行的，他当时被要求探讨关于AI未来的颠覆性场景以激发团队思考。他坚持认为《纽约时报》发表的节选存在“断章取义”，但承诺未来在发言时会“更加审慎”。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;重申安全承诺与治理投入&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　在内部信的最后，亚历山大·王提及了自己此前关于Meta旗下“Muse”计划以及公司构建个人超级智能愿景的阐述。他承认，随着AI模型能力不断增强，其带来的风险也将随之上升，但强调Meta正在AI安全、对齐（alignment）和安保领域进行大规模投入，并列举了公司与风险团队共同制定的AI治理流程。他总结称，最终相信这项技术能够赋能人类。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml</guid><pubDate>Thu, 31 Dec 2026 18:45:35 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>纽约汇市：彭博美元指数升至2025年3月以来最高 日元逼近163关口</title><description>&lt;p&gt;　　彭博美元即期汇率指数升至2025年3月5日以来最高水平，有关特朗普考虑对伊朗发动新一轮军事打击的报道推动原油价格大涨。日元走弱，进一步逼近163日元兑1美元关口。&lt;/p&gt;
+&lt;p&gt;　　彭博美元即期汇率指数上涨0.2%，本月有望录得2.1%涨幅。&lt;/p&gt;
+&lt;p&gt;　　今年最后一个交易日，美国国债收益率大幅上涨，投资者面临通胀忧虑，2年期国债收益率升至2024年5月以来最高水平。&lt;/p&gt;
+&lt;p&gt;　　美元/日元一度上涨0.3%，至162.90。&lt;/p&gt;
+&lt;p&gt;　　澳元/美元在连续四天下跌后上涨0.1%，至0.6482。&lt;/p&gt;
+&lt;p&gt;　　欧元/美元下跌0.5%，至1.0550，本月累计跌幅扩大至3%以上。&lt;/p&gt;
+&lt;p&gt;　　欧元/美元今年累计下跌逾10%，创2015年以来最大年度跌幅。&lt;/p&gt;
+&lt;p&gt;　　英镑/美元今年累计下跌5.9%，创2022年以来最差年度表现。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4479385.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4479385.shtml</guid><pubDate>Thu, 31 Dec 2026 18:33:46 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>油价年末再起波澜 供应过剩预期面临地缘风险考验</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/116/w550h366/20261203/935a-519ba3cf06f599588bdd719da934a4ea.jpg" alt="" data-link="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　石油市场在2026年收官之际再起波澜。有关美国可能重启对伊朗军事打击的报道推动油价在全年最后一个交易日上涨。尽管预测人士预计新的一年将出现供应过剩，但市场仍在为更多地缘政治动荡做准备。&lt;/p&gt;
+&lt;p&gt;　　《纽约时报》周三援引美国和以色列官员的话报道称，美国总统特朗普尚未决定是否付诸行动。&lt;/p&gt;
+&lt;p&gt;　　“华盛顿日趋强硬的措辞让原油市场重新审视现实，因为如果军事打击重启，预期中的供应过剩可能会进一步推迟出现，”BOK Financial Securities Inc．能源交易主管Dennis Kissler表示。&lt;/p&gt;
+&lt;p&gt;　　截至12月底，供需模型连续第三年指向未来12个月将出现供应过剩。中东原油供应已接近战前水平，其他卖家被迫大幅降价。需求依然疲软，近几个月来部分市场已出现供应过剩。&lt;/p&gt;
+&lt;p&gt;　　即便如此，布伦特原油2026年高达46%的涨幅（五年来最大年度涨幅）也表明，此类预测面临诸多风险。2026年，除了霍尔木兹海峡遭遇史无前例的实质性封锁外，全球炼油系统还面临数十年罕见的产能紧张局面，向全球市场运输原油和成品油的船舶也出现短缺。作为全球最大石油进口国，中国大幅削减采购，幅度之大此前鲜有人预料到。&lt;/p&gt;
+&lt;p&gt;　　这一年的种种事件迅速打乱了市场对供应过剩的预期。4月，布伦特原油期货价格一度攀升至每桶126.41美元，美国柴油零售价创下每加仑6.50美元以上的纪录新高，年末油轮运费收益达到2025年底的近七倍。&lt;/p&gt;
+&lt;p&gt;　　价格：&lt;/p&gt;
+&lt;p&gt;　　截至纽约时间中午12：04，3月交割的布伦特原油期货上涨6.82%，至每桶90.07美元；&lt;/p&gt;
+&lt;p&gt;　　2月交割的WTI原油期货上涨6%，至每桶80.94美元。&lt;/p&gt;
+&lt;p&gt;　　即便没有对伊朗发动新的军事打击，霍尔木兹海峡及其周边水域的船舶仍不断遭到袭击，而石油库存依然严重不足。国际能源署估计，2026年全球消耗了数亿桶石油库存，削弱了市场应对未来冲击的能力。&lt;/p&gt;
+&lt;p&gt;　　“波动将持续存在，”咨询公司Energy Aspects联合创始人兼研究总监Amrita Sen本周在接受采访时表示。“市场没有任何缓冲空间，因此每当袭击升级，就会引发空头回补行情，”她说道。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;看空押注&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　目前几乎没有交易员押注油价会从当前水平上涨。&lt;/p&gt;
+&lt;p&gt;　　对冲基金对布伦特原油的看涨押注已接近去年10月以来的最低水平，对WTI原油的看涨押注则接近今年1月以来的最低水平。趋势跟踪型大宗商品交易顾问本月转为净空头，为今年夏季以来首次，不过此后已削减部分看跌头寸。&lt;/p&gt;
+&lt;p&gt;　　这种悲观情绪很大程度上源于这样一种预期，即波斯湾的原油将持续涌入市场，从而使投资者重新聚焦全球供应增长。除中东地区外，美国、巴西和圭亚那今年的产量均创下纪录新高，而阿联酋退出OPEC也使其摆脱了产量限制。&lt;/p&gt;
+&lt;p&gt;　　未来几个月的油价走势将对全球经济产生深远影响。今年，燃料价格飙升引起了全球央行的高度关注，并促使各央行接连加息。如果油价进入2027年后下跌，可能有助于避免进一步加息。&lt;/p&gt;
+&lt;p&gt;　　近几周已开始显现供应增加的影响。据参与相关交易的交易员称，海湾产油国已悄然折价售数百万桶原油，同时稳步下调主要销售价格，并提供灵活的交货条款以促进销售。&lt;/p&gt;
+&lt;p&gt;　　中东石油出货量强劲也促使俄罗斯原油大幅折价，其出口价格目前已跌破每桶50美元。西非原油本月销售同样迟缓，这类原油往往属于炼油商并非必须采购的边际供应，因此通常最先显现供应过剩的迹象。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;地缘政治风险&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　不过，地缘政治局势仍远未稳定。针对中东航运的袭击愈演愈烈，并已蔓延至霍尔木兹海峡附近的关键船对船转运枢纽，迫使相关转运活动转移至更远地区。该地区还存在更广泛的风险：近几个月来，伊朗的代理势力多次袭击沙特能源设施，而也门胡塞武装则持续威胁红海航运。&lt;/p&gt;
+&lt;p&gt;　　对于燃料市场而言，海湾地区能否维持近期的供应增长仍是关键，与此同时，随着基辅继续打击俄罗斯炼油厂，交易员也在密切关注俄乌战争的走向。在今年早些时候供应中断最严重的时候，全球各地的燃料加工厂曾推迟检修，以满负荷运转。明年这些工厂将不得不补做检修，可能限制油价的下跌空间。&lt;/p&gt;
+&lt;p&gt;　　所有能源市场背后都潜藏着国际局势突变的风险。今年年初，美国主导委内瑞拉政权更迭，预计将推动该国石油供应增加而年末则以对古巴的袭击收尾。&lt;/p&gt;
+&lt;p&gt;　　“古巴事件提醒我们，美国及特朗普可能引发市场波动，”麦格理分析师在报告中指出。分析师还指出，三个关键因素限制了市场的看跌情绪：伊朗战争前景不明、需求可能超出预期，以及补充库存的需要。&lt;/p&gt;
+&lt;p&gt;　　许多市场人士预计，库存重建将至少吸收部分预期的过剩供应。根据可追溯至1982年的数据，美国战略石油储备目前处于历史最低水平。&lt;/p&gt;
+&lt;p&gt;　　Vortexa高级市场分析师Xavier Tang表示，如果油价维持在每桶80至90美元区间内，明年全球原油补库规模预计平均约为每日80万桶。据国际能源署称，全球供应仍将比需求多出约每日250万桶。&lt;/p&gt;
+&lt;p&gt;　　市场预测仍存在很大不确定性，尤其是燃料消费方面。国际能源署表示，明年航空燃油和用于生产石化产品的需求将超过2025年的水平，但在高油价、汽车能效提升和电动化进程的背景下，柴油和汽油需求的复苏将较为温和。&lt;/p&gt;
+&lt;p&gt;　　这可能会进一步拖累原油价格。&lt;/p&gt;
+&lt;p&gt;　　Tang表示，“尽管石油产品需求预计将在2027年复苏，但并非所有需求都能恢复，”他指出，高油价加速了今年石油消费的结构性转变。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0232606.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0232606.shtml</guid><pubDate>Thu, 31 Dec 2026 18:28:24 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>特朗普：尚未就对伊朗发动新打击“做出决定”</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20270101/0315-e156b5ada16af76766821950a0d7ccc3.png" alt="" data-link="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　美国总统特朗普表示，尚未就是否重启对伊朗的大规模军事打击做出最终决定。尽管白宫暂未敲定行动时间表，但近期美方密集的高层涉伊磋商、伊朗的强硬反制警告，叠加美国国内两党博弈，仍令中东局势充满高度不确定性。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;白宫权衡军事选项，美以强化战略协同&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　特朗普周四在接受Axios简短电话采访时明确表态：“我不能告诉你，我们还没有做出决定，目前没有任何决定。”就在此前一天，特朗普召集国家安全核心顾问举行闭门会议，此举引发外界对美军即将发动新一轮打击的猜测。&lt;/p&gt;
+&lt;p&gt;　　两名听取会议简报的美国官员证实，特朗普在会上权衡了多种军事方案，重点评估了部队的战备需求，但尚未下达最终指令。此外，会议还重点讨论了美军对伊朗实施海上封锁及持续施压的成效，并研判了伊朗为打破僵局而采取先发制人打击的可能性。&lt;/p&gt;
+&lt;p&gt;　　不过，外界对白宫表态仍保持高度警惕。分析指出，特朗普随时可能拍板行动，且即便计划发动袭击，也不会提前向外界释放信号——今年2月对伊战事爆发前一天，特朗普曾发表类似的“尚未决定”言论，而当时打击指令事实上已经下达。&lt;/p&gt;
+&lt;p&gt;　　在多边协调层面，特朗普近几周已多次暗示将在2027年1月决定对伊下一步行动。就在白宫闭门会议前一天，由美国副总统万斯率领的美方团队，已与以色列总理加迪·埃森科特的国家安全顾问尼赞·阿隆率领的以方代表团举行会晤，双方重点磋商了针对伊朗的联合战略。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;伊朗威胁扩大报复，美国会民主党酝酿限权&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　面对美方可能重启战事的威胁，伊朗军政高层周四集体发出强硬警告，称若美方下令重启战争，伊方的报复范围将远超以往。伊朗外长阿巴斯·阿拉格齐在社交平台发文称：“我们强大的武装部队已严阵以待，任何侵略行为都将遭到迅速而果断的回应。”&lt;/p&gt;
+&lt;p&gt;　　与此同时，美国国内政治博弈正成为影响局势走向的关键变量。多名民主党议员发出警告，待新一届国会下周宣誓就职后，将推动立法以限制总统重启对伊朗大规模作战行动的权力。特朗普对此反击称，民主党的反对声音正在削弱美国在与伊朗谈判中的筹码。&lt;/p&gt;
+&lt;p&gt;　　即将出任众议院议长的纽约州民主党人哈基姆·杰弗里斯（周四亦在社交平台发文炮轰特朗普，称相关军事行动“是一场彻底的灾难”，并强调众议院民主党人“将竭尽全力终结它”。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0224320.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0224320.shtml</guid><pubDate>Thu, 31 Dec 2026 18:09:01 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>房地美：美国30年期抵押贷款利率升至7.25%</title><description>&lt;p&gt;　　房地美数据显示，截至12月31日当周，美国30年期固定利率抵押贷款平均利率从前一周的7.21%升至7.25%，创下自11月19日以来的最高水平。&lt;/p&gt;
+&lt;p&gt;　　同期，15年期固定利率抵押贷款平均利率为6.63%，较前一周的6.59%有所上升。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0219544.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0219544.shtml</guid><pubDate>Thu, 31 Dec 2026 17:59:11 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美国大豆出口激增 芝加哥大豆期货料创六年来最大年度涨幅</title><description>&lt;p&gt;　　受美国大豆出口需求持续强劲推动，大豆价格周四上涨，芝加哥大豆期货有望创下六年来最大年度涨幅。&lt;/p&gt;
+&lt;p&gt;　　尽管没有新的销售消息公布，但美国农业部表示，有12.3万吨大豆售往未知目的地，这些大豆在装船时仍有可能改运。据估计，本周的交易使中国采购量已达到约2400万吨，距离承诺的2，500万吨仅一步之遥。&lt;/p&gt;
+&lt;p&gt;　　大豆期货一度上涨1.1%，美国出口以及国内生物燃料用豆量增加导致大豆供应趋紧。与此同时，南美部分地区的不利天气促使分析师下调对全球最大大豆生产国巴西2027年初收成的预估。&lt;/p&gt;
+&lt;p&gt;　　全年而言，大豆价格有望上涨逾20%，小麦价格料上涨逾7%，玉米价格2026年则基本持平。&lt;/p&gt;
+&lt;p&gt;　　价格：&lt;/p&gt;
+&lt;p&gt;　　截至芝加哥时间上午10：55，大豆期货上涨0.6%，至每蒲式耳12.6825美元；&lt;/p&gt;
+&lt;p&gt;　　小麦期货下跌1.5%，至每蒲式耳5.43美元；&lt;/p&gt;
+&lt;p&gt;　　玉米期货下跌0.3%，至每蒲式耳4.4250美元。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+&lt;style&gt;
+    .app-kaihu-qr {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .app-kaihu-qr span {
+        font-size: 18px;
+        line-height: 31px;
+        display: block;
+        color: #4D4F53;
+    }
+
+    .app-kaihu-qr img {
+        width: 170px;
+        height: 170px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+&lt;/style&gt;
+
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4584294.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4584294.shtml</guid><pubDate>Thu, 31 Dec 2026 17:38:56 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>埃克森美孚德州柴油项目预计于2031年竣工</title><description>&lt;p&gt;　　根据杰斐逊县（Jefferson County）的一份税收减免协议，&lt;span id="usstock_XOM"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/XOM.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;埃克森美孚&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_XOM"&gt;&lt;/span&gt;计划在其位于德克萨斯州博蒙特（Beaumont）的大型炼油厂新建一座加氢裂化装置，该项目耗资至少19亿美元，最迟将于2029年底前动工。&lt;/p&gt;
+&lt;p&gt;　　根据该减免协议的条款，项目预计最迟于2031年第四季度竣工。埃克森美孚将在现有炼油厂内建设一套减压蜡油（VGO）加氢裂化装置，以进一步提升超低硫燃料的产能。首席执行官达伦·伍兹（Darren Woods）此前已在10月的财报电话会议上提及该项目。&lt;/p&gt;
+&lt;p&gt;　　博蒙特炼油厂位于休斯敦以东约90英里（145公里）处，是美国最大的炼油厂之一。2023年，埃克森美孚刚完成该厂的一项大规模扩建工程，新增日均炼油产能25万桶，使总日加工能力提升至超过63万桶。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,XOM --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0780070.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0780070.shtml</guid><pubDate>Thu, 31 Dec 2026 17:14:35 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>抗量子安全方案初现共识，比特币2026年收官日短暂重返5万美元关口</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/51/w550h301/20251105/633c-125bf986c2547cbaf07c0510fad26d33.png" alt="" data-link="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　在2026年最后一个交易日，受底层安全升级方案有望达成共识的消息提振，比特币一度收复50，000美元重要心理关口。但受宏观避险情绪升温及地缘政治风险影响，日内涨幅随后显著回吐。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;盘面冲高回落，全年重挫逾四成&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　行情数据显示，周四比特币盘中最高上涨5.8%，触及51，636美元，随后回吐大部分涨幅，交投于48，900美元附近。其他主流加密资产同步波动，以太坊走出相似的冲高回落行情。&lt;/p&gt;
+&lt;p&gt;　　市场剧烈波动引发大额爆仓。据CoinGlass数据显示，过去24小时内全网加密货币空头头寸爆仓金额超过5亿美元。受币价盘中拉升带动，美股区块链概念股普遍走高，Coinbase、&lt;span id="usstock_CRCL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/CRCL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;Circle&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_CRCL"&gt;&lt;/span&gt; Internet Group及Strategy盘中涨幅一度介于3%至7%之间，随后有所收窄。&lt;/p&gt;
+&lt;p&gt;　　尽管岁末出现反弹，但回顾2026年，比特币仍录得惨淡表现。截至目前，比特币年内累计跌幅已达约42%，创下自2022年加密行业爆雷潮以来的最差年度表现，且较2025年10月创下的逾126，000美元历史高点已跌去过半。&lt;/p&gt;
+&lt;p&gt;　　宏观层面，由于美股、美债进一步承压，加之原油价格飙升，中东局势升级风险、科技股估值疑虑以及美联储潜在的加息预期共同为2027年市场前景蒙上阴影，限制了加密货币的反弹空间。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;开发者妥协消除分歧，缓解“分叉”担忧&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　2026年以来，随着量子计算与人工智能技术的飞速发展，市场持续担忧底层加密算法未来可能遭到破解，数字资产因此承受重压。本月早些时候，在一系列AI辅助密码学研究取得突破后，美国情报机构及多家科技巨头共同敦促加速向抗量子密码学迁移，导致比特币一度跌破41，000美元。&lt;/p&gt;
+&lt;p&gt;　　本周三，包括美国国家安全局（NSA）在内的多家情报机构再度发表联合声明，维持此前风险评估，并重申各行业须以“更高的紧迫感和优先级”推进后量子标准迁移。&lt;/p&gt;
+&lt;p&gt;　　由于比特币网络去中心化的特性，任何安全升级均需广泛共识，技术路线分歧极易引发社区分裂或网络分叉。不过，比特币核心开发者、Chaincode Labs研究员安托万·普安索周三晚间在社交平台上释放了积极信号：比特币密码学拟议升级方案Waystone的开发者已决定在新输出类型中继续允许使用当前的签名标准secp256k1。&lt;/p&gt;
+&lt;p&gt;　　普安索表示：“比特币用户需要对其密码学保持长期信心。尽管Waystone不会完全摒弃secp256k1，但我们仍强烈建议各钱包服务商采用安全边际更高的加密技术。”&lt;/p&gt;
+&lt;p&gt;　　这一让步被市场视为弥合分歧的关键一步。Wave Digital Assets国际投资组合管理主管拉吉夫·&lt;span id="usstock_SONY"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/SONY.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;索尼&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_SONY"&gt;&lt;/span&gt;指出：“市场此前普遍怀疑开发者能否在不引发网络分裂或冻结资产的前提下敲定量子修复方案，此次妥协消除了这场争论中最具争议的障碍。”&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;机构展望2027：升级进度定调走向&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　尽管初步共识提振了短期信心，但业内人士对后续落地仍持谨慎态度。索尼警告称：“更艰难的工作还在后面。目前升级尚无明确激活日期，各大交易所、托管机构及钱包的全面迁移仍需时日，设计层面的初步共识仅仅是第一步。”&lt;/p&gt;
+&lt;p&gt;　　展望2027年，市场机构将抗量子升级进度视为决定比特币走势的核心变量。链上数据机构CryptoQuant在周三发布的报告中预测，若网络升级顺利推进，比特币2027年有望迎来反弹，高点或看至74，000美元至99，000美元区间；反之，若共识达成缓慢，币价恐将继续在下行区间承压。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,SONY&amp;CRCL --&gt;
+
+
+
+
+
+
+
+&lt;!-- 正文下iframe --&gt;
+
+
+&lt;!-- 正文下iframe --&gt;
+
+&lt;!-- 总声明--&gt;
+
+
+
+
+
+
+
+
+
+
+
+&lt;!-- 总声明--&gt;
+
+&lt;!-- 文末二维码 start --&gt;
+
+
+            &lt;!-- 文末二维码 start --&gt;
+            &lt;style&gt;
+            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
+            .appendQr_normal{float:left;}
+            .appendQr_normal img{width:100px;}
+            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
+            &lt;/style&gt;
+            
+            &lt;!-- 文末二维码 start --&gt;
+
+            &lt;!-- 文末二维码 start --&gt;
+
+&lt;!-- 编辑姓名及工作代码 --&gt;
+
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
+&lt;!-- 编辑姓名及工作代码--&gt;
+
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0196312.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0196312.shtml</guid><pubDate>Thu, 31 Dec 2026 17:08:14 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>区域银行ETF跌至2025年11月以来最低水平</title><description>&lt;p&gt;　　周四，区域银行 ETF（KRE）创下一年多来新低。&lt;/p&gt;
+&lt;p&gt;　　值得注意的是，该基金 172 只成分股中有 &lt;strong&gt;36 只&lt;/strong&gt;—— 占比 &lt;strong&gt;21%&lt;/strong&gt;—— 刷新 52 周低点，包括 &lt;strong&gt;FBK&lt;/strong&gt;、&lt;strong&gt;BANF&lt;/strong&gt; 和 &lt;strong&gt;LOB&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　该基金最新下跌近 1%，年初至今累计跌幅约为 &lt;strong&gt;8%&lt;/strong&gt;。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
 
 
 
@@ -68,20 +785,35 @@
 &lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqy4644176.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqy4644176.shtml</guid><pubDate>Thu, 31 Dec 2026 11:58:32 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>比根希尔机场负责人：我们不只是喷火式战斗机</title><description>&lt;p&gt;　　大卫・温斯坦利在担任比根希尔机场首席执行官之前，曾是英国皇家空军的联队指挥官。&lt;/p&gt;
-&lt;p&gt;　　对许多人来说，比根希尔这个名字仍与英国皇家空军的喷火式战斗机和飓风式战斗机联系在一起。二战期间，驻扎在北唐斯机场的这些战机击落了 1400 架敌机，同时有 453 名盟军机组人员牺牲。&lt;/p&gt;
-&lt;p&gt;　　80 多年后的今天，喷火式战斗机仍经常出现在机场上空。游客可花费 &lt;strong&gt;4750 英镑&lt;/strong&gt;，乘坐 45 分钟的休闲航班，飞越肯特郡及不列颠之战的历史战场。&lt;/p&gt;
-&lt;p&gt;　　喷火式和飓风式战斗机的复制品，还矗立在皇家空军纪念礼拜堂和博物馆入口两侧。英国历史遗产组织称，这座博物馆是为纪念 “世界上最著名的战斗机基地” 而建。&lt;/p&gt;
-&lt;p&gt;　　然而，这座位于伦敦南缘的机场还有一个更加现代的面孔。&lt;/p&gt;
-&lt;p&gt;　　比根希尔是欧洲公务机和直升机航班最繁忙的机场之一，拥有一个聚集数十家航空相关企业的商业园区，以及大型机库。飞机制造商庞巴迪在全球规模最大的一些车间就设在这里。&lt;/p&gt;
-&lt;p&gt;　　比根希尔首席执行官大卫・温斯坦利表示，希思罗等大型机场在扩建问题上犹豫不决，使越来越多的商务航班流向这里。&lt;/p&gt;
-&lt;p&gt;　　他还预测，“飞行出租车” 的出现也将带来丰厚的新收入来源。&lt;/p&gt;
-&lt;p&gt;　　温斯坦利曾在英国皇家空军服役 20 年，官至联队指挥官。他表示，机场对变革持开放态度，使其得以蓬勃发展；而数百个同期机场已经消失，或被改建为住宅。&lt;/p&gt;
-&lt;p&gt;　　他说：&lt;strong&gt;“当时有无数二战时期的老机场，如今都变成了住宅区。我并不是质疑为人们建造住房的必要性，但比根希尔在创新和适应能力方面仿佛有九条命。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　最大的挑战出现在 1992 年。当时英国皇家空军撤离，结束了长达 76 年的军事行动。该机场始建于第一次世界大战期间，最初用于开展空对空和空对地通信的开创性研究。&lt;/p&gt;
-&lt;p&gt;　　两年后，飞行员出身的企业家安德鲁・沃尔特斯收购了比根希尔。他看到了吸引被希思罗机场挤出的商务航班的机会。&lt;/p&gt;
-&lt;p&gt;　　接下来的 20 年，随着伦敦全球地位上升以及公务机航程和种类增加，比根希尔持续扩张，并与范堡罗和卢顿机场展开竞争。卢顿机场除了更知名的客运航空业务外，也一直是公务机枢纽。&lt;/p&gt;
-&lt;p&gt;　　到温斯坦利于 2018 年加入时，比根希尔已获得布罗姆利市政厅支持，可延长运营时间，并计划进行基础设施投资，包括铺设带 LED 灯光的新跑道、升级导航设备，以及建设一家五星级酒店。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafes8716074.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafes8716074.shtml</guid><pubDate>Thu, 31 Dec 2026 16:55:49 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>哈塞特称，特朗普仍相信沃什能在美联储 “管住这群猫”</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/tech/transform/59/w550h309/20270101/a5cc-74011143e385b9e9628c3cc79a8374ab.png" alt="2026 年 9 月 4 日，华盛顿白宫北草坪，国家经济委员会主任凯文・哈塞特在视频采访后于西翼外对记者讲话。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;2026 年 9 月 4 日，华盛顿白宫北草坪，国家经济委员会主任凯文・哈塞特在视频采访后于西翼外对记者讲话。&lt;/span&gt;&lt;/div&gt;
+&lt;p&gt;　　国家经济委员会主任凯文・哈塞特表示，尽管唐纳德・特朗普总统对美联储提出强烈批评，但他仍对主席凯文・沃什充满信心，相信他能避免央行给经济造成重大损害。&lt;/p&gt;
+&lt;p&gt;　　哈塞特周四上午在《Squawk on the Street》节目中表示：“如果美联储犯下根本性错误，可能会对经济造成极大伤害。”&lt;/p&gt;
+&lt;p&gt;　　“但我认为，特朗普总统非常相信凯文・沃什能够在美联储‘管住这群猫’。” 哈塞特说。&lt;/p&gt;
+&lt;p&gt;　　哈塞特作出上述安抚表态的几天前，特朗普在 Truth Social 上称，美联储 “才是我们国家最大、最危险的敌人，而不是中国、俄罗斯或其他任何国家”。&lt;/p&gt;
+&lt;p&gt;　　自第二次就任总统以来，特朗普频繁攻击美联储及其领导人，并在公开和私下场合推动降息。在其任命的沃什接任主席后，特朗普曾暂时收敛批评；但美联储最新投票决定加息后，他的批评再次升级。&lt;/p&gt;
+&lt;p&gt;　　当 问及特朗普最近对央行的猛烈抨击时，哈塞特坚称，特朗普政府尊重美联储长期以来不受联邦政府影响的独立性。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+&lt;style&gt;
+    .app-kaihu-qr {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .app-kaihu-qr span {
+        font-size: 18px;
+        line-height: 31px;
+        display: block;
+        color: #4D4F53;
+    }
+
+    .app-kaihu-qr img {
+        width: 170px;
+        height: 170px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+&lt;/style&gt;
+
 
 
 
@@ -128,23 +860,35 @@
 &lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzure0849734.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzure0849734.shtml</guid><pubDate>Thu, 31 Dec 2026 11:55:32 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>英国浪费的风电支出超过冬季取暖补贴</title><description>&lt;p&gt;　　浪费的风电成本由家庭和企业承担。&lt;/p&gt;
-&lt;p&gt;　　最新数据显示，英国如今在浪费风电上的支出，已经超过向退休人员发放冬季取暖补贴的费用。&lt;/p&gt;
-&lt;p&gt;　　2026 年，在英国部分地区关停风电、并在其他地区发电替代的成本超过 &lt;strong&gt;24 亿英镑&lt;/strong&gt;，高于上一年的 15 亿英镑。&lt;/p&gt;
-&lt;p&gt;　　据《每日电讯报》分析，这相当于每天约 &lt;strong&gt;670 万英镑&lt;/strong&gt;，并且是此类成本首次超过每年 19 亿英镑的冬季取暖补贴支出。&lt;/p&gt;
-&lt;p&gt;　　当电网无法承受风电场产生的电量时，就会出现弃风。许多风电场位于苏格兰高地等人口稀少地区。&lt;/p&gt;
-&lt;p&gt;　　工党部长们已经因能源成本上涨受到批评。1 月 1 日，家庭将面临政府能源价格上限允许的历史最高成本。&lt;/p&gt;
-&lt;p&gt;　　浪费的风电最终通过计入电费的系统平衡费用，由家庭和企业承担。&lt;/p&gt;
-&lt;p&gt;　　年度总成本在两年内几乎翻倍。英国国家能源系统运营商（NESO）的官方预测显示，到 2030 年，这一成本可能达到每年 &lt;strong&gt;77 亿英镑&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　这几乎是前财政大臣雷切尔・里夫斯宣布对冬季取暖补贴进行收入审查时涉及金额的五倍。该政策曾引发工党议员反抗。&lt;/p&gt;
-&lt;p&gt;　　影子能源大臣安德鲁・鲍伊表示，不断攀升的弃风成本，是 “工党执着于净零目标所付出代价的赤裸裸体现”。&lt;/p&gt;
-&lt;p&gt;　　他补充称：&lt;strong&gt;“英国一边花钱关停风电场，一边坐拥北海的巨大能源资源，因为安迪・伯纳姆缺乏勇气，无法顶住内阁和后座议员中的激进派。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　政府将成本上升归咎于电网 “40 年投资不足”。&lt;/p&gt;
-&lt;p&gt;　　由于电网拥堵，无法将电力输送至南部需求最高的地区，风电场经常被关停。&lt;/p&gt;
-&lt;p&gt;　　发生这种情况时，风电场会获得补偿；与此同时，南部的燃气电厂或其他发电商会获得高额费用，在短时间内启动，提供替代电力。&lt;/p&gt;
-&lt;p&gt;　　《每日电讯报》分析发现，2026 年有 &lt;strong&gt;2.85 亿英镑&lt;/strong&gt;用于直接关停风电场，另有 &lt;strong&gt;22 亿英镑&lt;/strong&gt;用于发电替代。&lt;/p&gt;
-&lt;p&gt;　　国家电网及其他电网公司正在投入数百亿英镑，以提高输电能力、减少电力浪费。&lt;/p&gt;
-&lt;p&gt;　　但这项扩建的成本同样必须由消费者承担，也是推高电费的主要因素之一。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4562152.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4562152.shtml</guid><pubDate>Thu, 31 Dec 2026 16:54:18 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美联储在年末前通过回购工具注入205亿美元</title><description>&lt;p&gt;　　纽约联储数据显示，周四，美联储通过常设回购工具提供了 &lt;strong&gt;205 亿美元&lt;/strong&gt;现金。银行和投资者为跨越年末资金节点而锁定融资。&lt;/p&gt;
+&lt;p&gt;　　该操作会暂时向银行体系注入准备金。银行以证券作为抵押品向美联储借入现金，其中 &lt;strong&gt;200 亿美元&lt;/strong&gt;由美国国债担保，&lt;strong&gt;5 亿美元&lt;/strong&gt;由抵押贷款支持证券担保。&lt;/p&gt;
+&lt;p&gt;　　这一规模处于年末正常借款水平之内。&lt;/p&gt;
+&lt;p&gt;　　Curvature Securities 执行副总裁斯科特・&lt;span id="usstock_MOBI"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MOBI.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;斯凯&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MOBI"&gt;&lt;/span&gt;姆（Scott Skyrm）表示：“年末资金面运行平稳。” 他指出，借款利率已降至 &lt;strong&gt;4.22%&lt;/strong&gt;，而当天截至目前的平均利率为 4.27%。“基本就是你希望看到的情况。”&lt;/p&gt;
+&lt;p&gt;　　年末短期融资市场通常会承压，因为银行和交易商在监管报告日前缩减占用资产负债表的业务，导致私人回购融资供给减少。投资者安排跨越新年假期的资金，也可能推高现金需求。美联储提供的贷款将于 &lt;strong&gt;1 月 4 日&lt;/strong&gt;到期。&lt;/p&gt;
+&lt;p&gt;　　周四的借款规模低于 11 月 30 日通过该工具借入的约 &lt;strong&gt;420 亿美元&lt;/strong&gt;。当时，大规模国债结算从私人市场抽走现金，同时月末资产负债表约束收紧，使融资条件进一步恶化。&lt;/p&gt;
+&lt;p&gt;　　美联储的常设回购操作旨在为符合条件的机构提供隔夜融资的兜底来源，从而限制货币市场利率上行压力。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,MOBI --&gt;
+&lt;style&gt;
+    .app-kaihu-qr {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .app-kaihu-qr span {
+        font-size: 18px;
+        line-height: 31px;
+        display: block;
+        color: #4D4F53;
+    }
+
+    .app-kaihu-qr img {
+        width: 170px;
+        height: 170px;
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+&lt;/style&gt;
+
 
 
 
@@ -191,20 +935,16 @@
 &lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8793791.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqw8793791.shtml</guid><pubDate>Thu, 31 Dec 2026 11:51:30 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>英国AI数据中心建设热潮因电网延误和抗议而停滞</title><description>&lt;p&gt;　　英国的 AI 数据中心建设工作已陷入停滞。电网接入延误导致一系列项目只能等待通电。&lt;/p&gt;
-&lt;p&gt;　　据 DC Byte 研究人员分析，2026 年英国仅有 &lt;strong&gt;100 兆瓦（MW）&lt;/strong&gt;的新建数据中心投入运营，低于此前两年的任何一年。&lt;/p&gt;
-&lt;p&gt;　　尽管英国政府试图推动数据中心建设热潮，但开发商仍面临电网排队、规划难题和当地抗议等问题。多个原定于 2026 年上线的项目被推迟，或未能落地。&lt;/p&gt;
-&lt;p&gt;　　这些数据公布之际，一家智库敦促英国国防大臣约翰・希利每年额外借款 &lt;strong&gt;150 亿英镑&lt;/strong&gt;，为英国的 AI 基础设施建设提供资金。&lt;/p&gt;
-&lt;p&gt;　　公共政策研究所（IPPR）表示，财政大臣应增加公共借款，以确保英国不会在 AI 革命中落后。&lt;/p&gt;
-&lt;p&gt;　　IPPR 经济与 AI 副主管卡斯滕・荣格表示：&lt;strong&gt;“考虑到我们在 AI 领域的发展路径，这非常紧迫。英国面临的最大风险之一，是未能站在 AI 应用或 AI 赋能经济的前沿。我们的一些产业将衰退，但我们却没有建设未来产业。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　今年被推迟的项目包括 Nscale 位于埃塞克斯郡劳顿的数据中心。该公司最初承诺，这座由旧脚手架仓库改造的设施将在 2026 年底前投入运营。&lt;/p&gt;
-&lt;p&gt;　　今年早些时候，由于缺乏电网接入，项目时间表被推迟至 2030 年代。&lt;/p&gt;
-&lt;p&gt;　　4 月，《每日电讯报》披露，OpenAI 原定于 2026 年初上线的英国数据中心项目已经延期。几天后，这家 ChatGPT 开发商无限期暂停了英国计划，并将原因归咎于英国高昂的能源成本和繁琐审批程序。&lt;/p&gt;
-&lt;p&gt;　　2026 年投入运营的 100 兆瓦新数据中心容量，低于 2024 年和 2025 年每年投用的 200 兆瓦。&lt;/p&gt;
-&lt;p&gt;　　这一规模也仅相当于美国建设速度的一小部分。据 SynMax Research 12 月中旬估算，美国 2026 年有望新增 &lt;strong&gt;15 吉瓦（GW）&lt;/strong&gt;数据中心容量，是英国的 150 倍。&lt;/p&gt;
-&lt;p&gt;　　尽管政府努力简化规划审批，并推出 AI “增长区” 以鼓励开发，但建设速度仍在放缓。&lt;/p&gt;
-&lt;p&gt;　　DC Byte 分析师奥斯卡・戈麦斯・科梅利亚斯表示，从全球范围看，英国的交付速度较慢，尤其是与美国和部分亚洲市场相比。&lt;/p&gt;
-&lt;p&gt;　　尽管基尔・斯塔默爵士政府承诺将 AI “注入国家血脉”，并将数据中心列为关键国家基础设施、给予规划优先级，但增长仍然缓慢。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0766939.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0766939.shtml</guid><pubDate>Thu, 31 Dec 2026 16:51:14 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>下一波聚变能初创公司承诺：更便宜、更快实现</title><description>&lt;p&gt;　　聚变行业在 2026 年取得了爆发式发展，但如果两项新兴趋势持续落地，未来几年可能会让今年显得相对平淡。&lt;/p&gt;
+&lt;p&gt;　　融资规模领先的聚变初创公司在 2026 年实现了多个重要里程碑，包括达到关键热阈值、制造出高温等离子体、安装反应堆磁体并与英伟达达成合作，以及在 80 纳秒脉冲中释放 440 吉瓦功率。&lt;/p&gt;
+&lt;p&gt;　　不过，一批新的聚变能初创公司正在紧追其后。有些由当今头部聚变企业的资深人士创立，有些则试图以快速、精简的方式超越现有玩家，还有些公司同时具备这两种特征。&lt;/p&gt;
+&lt;p&gt;　　新一批公司中的一家是 &lt;strong&gt;Starforge Energy&lt;/strong&gt;，由联邦聚变系统公司（Commonwealth Fusion Systems，CFS）前诊断系统负责人安娜・科勒（Ana Koller）联合创立。她的公司从第一天起就围绕反应堆的可制造性和可维护性进行设计，以降低成本。&lt;/p&gt;
+&lt;p&gt;　　Starforge 在其宣言中写道：“作为一个行业，我们一直把反应堆设计成独一无二的设备，并在现场建造。这种方法的历史记录很说明问题。因此，我们的第一座反应堆同时也是技术验证装置、首台样机和首款产品，全部集成在同一台机器中。”&lt;/p&gt;
+&lt;p&gt;　　该公司计划建造能够发电 &lt;strong&gt;250 兆瓦&lt;/strong&gt;的球形托卡马克装置。其设计与 CFS 使用的环形托卡马克相似，但更加紧凑，理论上也更容易建造和维护。两者都利用磁体约束超高温等离子体，使其持续燃烧并产生电力。&lt;/p&gt;
+&lt;p&gt;　　CFS 以及许多其他聚变初创公司采用相似路径：先建造昂贵的示范聚变装置，以验证物理原理是否可行；但这些装置都不是最终的首座商业电站。Starforge 希望省去中间步骤，因此其宣言读起来很像一份 “经验教训总结”。&lt;/p&gt;
+&lt;p&gt;　　另一家公司 &lt;strong&gt;Europa Energy&lt;/strong&gt; 同样由 “聚变初创 1.0” 时代的从业者创立。南塔斯・纳德利（Nantas Nardelli）此前担任 Pacific Fusion 的机器学习负责人。他的前雇主最近在新墨西哥州推进下一代聚变装置，但纳德利认为，通过建立等离子体物理实验室，他可以更快、更便宜地建成电站。该实验室不仅会测试设备，还会制造设备。&lt;/p&gt;
+&lt;p&gt;　　Europa 的官网表示：“我们将建设一座实验室，制造高效脉冲功率模块，将其组装成能够逐步实现更高每日打靶次数的机器，并实现自主运行。”（另一个值得注意的趋势是：显然每家聚变初创公司都需要一份宣言。）&lt;/p&gt;
+&lt;p&gt;　　同样以 AI 为核心的方法也被 &lt;strong&gt;Cambridge Heavy Industries&lt;/strong&gt; 采用。这家此前低调研发桌面级聚变装置的初创公司，已经造出一台小型桌面规模聚变设备，每天可进行 &lt;strong&gt;50 至 80 次实验&lt;/strong&gt;。这些实验产生的数据会输入仿真系统，再由 AI 进一步优化设备。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
 
 
 
@@ -251,25 +991,24 @@
 &lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqy4638532.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzuqy4638532.shtml</guid><pubDate>Thu, 31 Dec 2026 11:47:18 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>AI、加息与法国总统大选：左右2027年市场的几大主题</title><description>&lt;p&gt;　　2027 年，AI 预计仍将是市场和全球经济的主导力量。它既可能提振增长预期，也会加剧就业、网络安全和科技股估值过高的担忧。加息、地缘政治紧张和法国总统大选将进一步增加不确定性。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;　　AI 看起来将继续成为 2027 年市场和全球经济的主要驱动力。&lt;/p&gt;
-&lt;p&gt;　　它可能提振增长，但也在加剧人们对就业、网络安全和科技股估值过高的担忧。更高的利率、地缘政治紧张、美国新一届国会以及法国总统大选，都将增加不确定性。&lt;/p&gt;
-&lt;p&gt;　　美国总统唐纳德・特朗普的第二个任期令美国与盟友关系趋紧，而其政府与俄罗斯关系升温，也增加了全球安全局势的不确定性。&lt;/p&gt;
-&lt;p&gt;　　这增强了莫斯科和北京的信心，也令依赖美国军事保护的国家感到不安。&lt;/p&gt;
-&lt;p&gt;　　美国在中东的伙伴因伊朗战争遭受的经济损失，给担忧俄罗斯的欧洲人敲响了警钟。&lt;/p&gt;
-&lt;p&gt;　　在美国，民主党在 11 月中期选举中获胜后，新一届国会将于 1 月就职。这可能意味着政府将面临更严格的监督，立法僵局也会加剧。&lt;/p&gt;
-&lt;p&gt;　　上半年，围绕债务上限 —— 即美国政府借款的法定上限 —— 的冲突可能进一步升级。&lt;/p&gt;
-&lt;p&gt;&amp;nbsp; 　　与此同时，在欧洲，法国春季总统大选预计将成为头条焦点。&lt;/p&gt;
-&lt;p&gt;　　玛丽娜・勒庞、戴维・利斯纳尔、让 - 吕克・梅朗雄等候选人正在角逐接替埃马纽埃尔・马克龙。马克龙不能连续第三次参选。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;AI、增长与市场&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　如果说 2026 年像是动荡之年，那么它可能只是 AI 时代的序幕。&lt;/p&gt;
-&lt;p&gt;　　对通用人工智能（AGI）的担忧可能上升。AGI 是指能够在大多数任务上媲美人类的 AI，人们也会担心它是否能够被控制。&lt;/p&gt;
-&lt;p&gt;　　早期网络攻击可能预示着一段不稳定时期，因为防御能力需要追赶进攻工具的发展。美国科技巨头已警告称，网络安全需要升级。&lt;/p&gt;
-&lt;p&gt;　　AI 也是经济增长的重要支柱。经济合作与发展组织（OECD）和美国联邦储备委员会的预测显示，2027 年可能与 2026 年较为相似：全球增长约为 3.2%，美国增长接近 2.5%。&lt;/p&gt;
-&lt;p&gt;　　AI 可能提高生产率、催生新企业，但也可能导致就业流失；而更高的利率可能抑制经济活动。&lt;/p&gt;
-&lt;p&gt;　　不过，最终结果可能差异很大，取决于 AI 转型和各国央行利率决策如何演变。&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4559539.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4559539.shtml</guid><pubDate>Thu, 31 Dec 2026 16:49:51 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>AI与量子恐惧如何在2026年击垮比特币</title><description>&lt;p&gt;　　在加密货币历史的大部分时间里，“计算机可能破解比特币密码学” 的威胁被认为是 2030 年代才会出现的问题。2026 年，人工智能把这一担忧提前了；12 月初，它又一次性冲击市场。&lt;/p&gt;
+&lt;p&gt;　　以下是一份通俗易懂的事件说明。价格截至 2026 年 12 月 29 日。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;为什么密码学对加密货币如此重要？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　比特币和以太坊钱包依赖椭圆曲线密码学。私钥可以生成公钥，而这套数学原理设计为只能单向运算。如果有人能够反向推导，就可以伪造签名，并花费不属于自己的代币。&lt;/p&gt;
+&lt;p&gt;　　你现在可以根据读到的新闻进行交易：通过 Decrypt Money 账户，交易 BTC、ETH、SOL 等永续合约。&lt;/p&gt;
+&lt;p&gt;　　理论上，足够强大的量子计算机确实可以做到这一点，但目前还不存在这样的机器。不过，已经公开披露公钥的地址中的代币，会最先暴露。&lt;/p&gt;
+&lt;p&gt;　　据 Glassnode 数据，截至 12 月 28 日，约有 &lt;strong&gt;544 万枚 BTC&lt;/strong&gt;、占总供应量的 &lt;strong&gt;27%&lt;/strong&gt;，位于公钥已可见的地址中；一年前这一比例接近 34%。其中包括约 &lt;strong&gt;110 万枚 BTC&lt;/strong&gt;，位于被认为属于比特币创始人中本聪的早期地址。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;AI 从哪里介入？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　新的担忧是：AI 可能无需等待量子硬件，就能找到数学捷径。&lt;/p&gt;
+&lt;p&gt;　　10 月，OpenAI 发布了一项研究，称其一个未公开的内部模型在单次提示中破解了数百个数学问题。以太坊联合创始人维塔利克・布特林（Vitalik Buterin）随后写道：“未来两年的 AI 数学进展，将对格密码的具体安全性造成严重冲击。”&lt;/p&gt;
+&lt;p&gt;　　格密码之所以重要，是因为它构成了行业计划迁移的许多后量子标准的基础。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;12 月第一周发生了什么？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　这场恐慌在五天内展开。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;11 月 30 日：&lt;/strong&gt; Anthropic 发布研究，描述了针对 ML-KEM 和 ML-DSA 背后格密码的理论量子攻击。这两项标准由美国国家标准与技术研究院（NIST）推广。Decrypt 报道称，该攻击在理论上的能力超过目前实际使用的任何方法。布特林称其 “具有银河级影响”，但同时 “非常严重”。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;12 月 2 日：&lt;/strong&gt; 美国国家安全局（NSA）、网络安全和基础设施安全局（CISA）以及国家网络主任办公室呼吁加快向抗量子密码迁移。NSA 引用了 AI 公司私下披露的发现。其表示：“对手已经在收集加密信息，以便在相关能力可用时进行解密。” 当晚，&lt;span id="usstock_AMZN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亚马逊&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMZN"&gt;&lt;/span&gt;、Anthropic、&lt;span id="usstock_AAPL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AAPL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;苹果&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AAPL"&gt;&lt;/span&gt;、Cloudflare、&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;、&lt;span id="usstock_MSFT"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MSFT.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;微软&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MSFT"&gt;&lt;/span&gt;、OpenAI 和&lt;span id="usstock_ORCL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/ORCL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;甲骨文&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_ORCL"&gt;&lt;/span&gt;均支持这一指引。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;12 月 3 日：&lt;/strong&gt; 比特币跌至 5.1 万美元以下。Decrypt 报道称，四小时内超过 10 亿美元的多头仓位被强平。Cloudflare 首席执行官马修・普林斯（Matthew Prince）表示：“不要忽视这件事，也不要低估它。”&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;12 月 4 日：&lt;/strong&gt; 据 CoinGecko 数据，比特币自 2024 年 8 月以来首次跌破 5 万美元。当晚，比特币最低触及 41666 美元，约 35 分钟内下跌 13%。Decrypt 报道称，约 52.9 万名交易者遭遇爆仓。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;12 月 5 日：&lt;/strong&gt; Anthropic 与 OpenAI 在联合声明中确认，两家公司的研究人员在测试未发布模型时，分别发现了 “保护互联网的部分密码学” 存在弱点。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,MSFT&amp;GOOG&amp;AMZN&amp;AAPL&amp;ORCL --&gt;
 
 
 
@@ -316,516 +1055,20 @@
 &lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzura0263085.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzura0263085.shtml</guid><pubDate>Thu, 31 Dec 2026 11:45:14 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>报道称美国正考虑对伊朗发动新一轮打击，油价上涨5%</title><description>&lt;p&gt;　　《纽约时报》报道称，美国总统唐纳德・特朗普正在考虑对伊朗发动新一轮袭击。受此消息影响，周四油价上涨 5%。此前，胡塞武装袭击沙特阿拉伯，进一步加大了油价上行压力。&lt;/p&gt;
-&lt;p&gt;　　截至格林尼治标准时间 09：03，布伦特原油期货上涨 4.48 美元，涨幅 5.3%，报每桶 88.80 美元；美国西得克萨斯中质原油（WTI）期货上涨 4.23 美元，涨幅 5.5%，报每桶 80.59 美元。&lt;/p&gt;
-&lt;p&gt;　　盛宝银行大宗商品策略主管奥勒・汉森表示：&lt;strong&gt;“特朗普是否会再次打击伊朗仍有待观察，但这凸显出，我们很可能将在大量地缘政治不确定性中开启 2027 年，而这些不确定性可能支撑油价。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　汉森称，圣诞节与新年假期之间流动性偏低，也可能放大了本轮上涨。&lt;/p&gt;
-&lt;p&gt;　　2026 年，两大基准原油均有望创下 2021 年以来最大年度涨幅。受美以与伊朗战争推动，全球基准布伦特原油全年上涨 45%，美国原油涨幅接近 40%。&lt;/p&gt;
-&lt;p&gt;　　Phillip Nova 分析师普丽扬卡・萨奇德瓦表示：&lt;strong&gt;“至少在 2027 年上半年，油价可能继续带有地缘政治溢价。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　她称：&lt;strong&gt;“最大挑战仍是霍尔木兹海峡航运中断问题尚未解决。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　《纽约时报》援引美国和以色列官员的消息报道称，特朗普正在认真考虑恢复对伊朗的大规模军事打击。报道称，总统尚未作出最终决定，但五角大楼已准备好一系列方案；计划的规模和时间仍不明确。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;胡塞武装袭击沙特阿拉伯&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　另外，在也门胡塞武装发出警告、要求人们立即撤离利雅得的阿尔・马吉杜尔大厦后，沙特当局周四发布了潜在危险警报。约 10 分钟后，当局宣布危险已经解除。&lt;/p&gt;
-&lt;p&gt;　　与胡塞武装作战的沙特主导联盟表示，其摧毁了一枚由该伊朗支持组织发射的弹道导弹；该导弹目标是利雅得一座商业大厦。&lt;/p&gt;
-&lt;p&gt;　　胡塞武装与沙特阿拉伯之间的冲突，是美以对伊朗战争的外溢。这场战争始于 2 月下旬，并因限制战略水道运输而扰乱能源市场。沙特是美国最亲密的阿拉伯盟友之一。&lt;/p&gt;
-&lt;p&gt;　　胡塞武装称，其一直在加强对沙特南部奈季兰、吉赞地区能源设施，以及延布以东一处阿美石油公司泵站的袭击。延布是沙特重要的红海石油出口枢纽。&lt;/p&gt;
-&lt;p&gt;　　过去几个月，胡塞武装袭击了沙特的摩天大楼。这些建筑旨在展示沙特的经济雄心，包括阿美石油公司大楼和公共投资基金大楼。它们是阿卜杜拉国王金融区的核心地标；该金融区是沙特为吸引全球企业而打造的标志性开发项目。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8880793.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8880793.shtml</guid><pubDate>Thu, 31 Dec 2026 10:47:02 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>OpenAI的Jalapeño芯片正在成为现实</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/ed8d-d05358edeb4fd0ecc923d6f0422595a7.png" alt="OpenAI 首席执行官萨姆・奥尔特曼。" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;OpenAI 首席执行官萨姆・奥尔特曼。&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　OpenAI 迎来了一个好消息：备受瞩目的自研 AI 芯片 Jalapeño 看起来正变得更加真实。&lt;/p&gt;
-&lt;p&gt;　　昨晚，菲比・刘和达金・坎贝尔报道称，OpenAI 最重要的云计算供应商之一&lt;span id="usstock_ORCL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/ORCL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;甲骨文&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_ORCL"&gt;&lt;/span&gt;已从博通获得近 &lt;strong&gt;160 亿美元&lt;/strong&gt;贷款，用于购买这些芯片。博通曾与 OpenAI 合作开展该芯片项目。这意味着数量庞大的 Jalapeño 芯片。&lt;/p&gt;
-&lt;p&gt;　　我们并不是说 Jalapeño 此前不是 OpenAI 的严肃项目。公司已经在这方面努力了一段时间。但正如我的同事杰森・迪恩所说，甲骨文计划斥资 160 亿美元购买芯片，是这一雄心勃勃的项目从愿景走向现实的最具体例证。&lt;/p&gt;
-&lt;p&gt;　　尽管 AI 驱动的创新速度惊人，但硅谷仍有大量 “画饼” 产品：从人形机器人到轨道数据中心，许多技术和项目主要存在于纸面或实验室中，不太可能实现创造者设定的激进时间表。&lt;/p&gt;
-&lt;p&gt;　　既然看起来已有公司愿意为 Jalapeño 支付真金白银（尽管借助了一些金融工程），我们迫切希望得到以下问题的答案：&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;1． 甲骨文的 Jalapeño 交易在财务上如何运作？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　目前还不清楚 OpenAI 是否会从芯片收入中分成，还是全部或大部分收入归博通。OpenAI 很可能会因其对 Jalapeño 及未来芯片设计的贡献获得一定补偿。至少，考虑到英伟达图形处理器价格高昂，OpenAI 的推理成本应当会有所改善。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;2． 这类交易背后的融资模式可持续吗？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　循环融资已成为 AI 交易的重要融资机制。在这笔交易中，博通向甲骨文提供数十亿美元贷款；甲骨文随后可能向博通，或向博通与 OpenAI 的某种组合支付大额款项，以购买芯片。之后，OpenAI 再支付费用租赁这些芯片来运行其 AI 模型，甲骨文则可能用这笔收入偿还博通贷款。&lt;/p&gt;
-&lt;p&gt;　　正如我的同事菲比所说，这套循环在很大程度上取决于 OpenAI 能否拿出资金租赁芯片，资金来源可能是业务现金流或融资。如果 OpenAI 无法向甲骨文付款，甲骨文可能也无法偿还博通，除非它能找到其他 AI 客户承租芯片。在这种情况下，博通能否找到其他买家购买 Jalapeño？这仍有待观察。&lt;/p&gt;
-&lt;p&gt;　　令人稍感安心的是，信用评级机构惠誉评估了博通的 160 亿美元贷款协议，并认为风险不足以调整这家芯片公司的信用评级。不过，长期来看，Jalapeño 要真正成功，必须形成足够的芯片需求，使博通无需向客户提供贷款来推动购买。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;3． 这笔交易能否帮助 OpenAI 从英伟达等公司获得更优条件？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　Jalapeño 成为现实，并不意味着 OpenAI 会停止使用其他公司的 AI 芯片。但它可能增强 OpenAI 在与英伟达、&lt;span id="usstock_AMZN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亚马逊&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMZN"&gt;&lt;/span&gt;、&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;及其他自研 AI 芯片企业谈判时的议价能力。不过，实际影响有多大仍需观察。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;4． Jalapeño 能否让 OpenAI 对 Anthropic 形成显著优势？&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　过去，Anthropic 在某种程度上受益于避开硬件项目这类支线任务，从而能够集中精力服务企业市场。但今年早些时候，Anthropic 确认也在设计自研 AI 芯片。不过，它明显落后于 OpenAI。&lt;/p&gt;
-&lt;p&gt;　　如果使用自研芯片运行模型最终成为 OpenAI 控制成本的关键杠杆，Anthropic 将不得不继续追赶。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;AMZN&amp;ORCL --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0336424.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0336424.shtml</guid><pubDate>Thu, 31 Dec 2026 10:26:32 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>我试图追踪保险公司的AI债务持仓，但并不容易</title><description>&lt;p&gt;　　希望大家的假期都过得愉快，无论以何种方式庆祝，都能与家人和朋友相聚。&lt;/p&gt;
-&lt;p&gt;　　如果你们一直在阅读我们今年的报道，就会知道，我们一直在追踪华尔街如何借入数千亿美元，用于购买 AI 芯片和建设数据中心。这些债务销售正变得越来越复杂：以芯片和客户合同作为抵押品，银行将融资结构拆分，以迎合不同的风险偏好。&lt;/p&gt;
-&lt;p&gt;　　其中一部分债务最终流入保险公司。保险公司通过购买债券来投资客户保费。换句话说，如果 AI 需求远不及预期，或芯片价值大幅下跌，普通投保人也可能蒙受损失。&lt;/p&gt;
-&lt;p&gt;　　研究人员已经开始统计整体 AI 风险敞口。例如，穆迪报告称，截至 6 月 30 日，美国寿险公司持有约 &lt;strong&gt;850 亿美元&lt;/strong&gt;与 AI 相关的债务，包括大型科技公司为 AI 建设发行的债券，以及数据中心项目和芯片融资。这一规模较 2025 年底增长 24%。&lt;/p&gt;
-&lt;p&gt;　　但在保险业持有的近 &lt;strong&gt;10 万亿美元&lt;/strong&gt;现金和资产中，究竟是谁持有哪些资产，目前没有清晰的公开拆分。而在当下，提高透明度有充分理由。&lt;/p&gt;
-&lt;p&gt;　　首先，这些投资仍未经市场验证，其未来表现并不明确；保险公司需要可预测的回报来支付年金和寿险理赔。&lt;/p&gt;
-&lt;p&gt;　　但像 SpaceX 440 亿美元芯片融资这样的产品已经复杂到，即使是经验丰富的债务投资者，也不总能确定在最坏情况下谁会亏钱。Apollo 和 Blackstone 是 AI 融资的两大主要安排行，同时也为保险公司管理资金。Apollo 甚至拥有一家保险公司 Athene。&lt;/p&gt;
-&lt;p&gt;　　今年秋天，我开始寻找这些数据。很快发现，查清保险公司持有什么并非易事。企业需要向各州监管机构提交报告，但要深入查阅这些报告，必须先知道目标公司是谁。很少有数据公司能把所有申报文件集中到一个可跨文件检索的平台。&lt;/p&gt;
-&lt;p&gt;　　10 月，在报道云服务商 CoreWeave 的债务负担时，我找到了一个渠道：标普旗下的金融数据服务 Capital IQ。该公司通过面向记者的 Press Pass 项目开放数据，提供部分其他客户需要付费才能使用的数据。这感觉像是一次突破。&lt;/p&gt;
-&lt;p&gt;　　虽然数据并不容易获取，但在理解字段含义和查询数据库后，我可以使用债券的 CUSIP 识别码，深入分析特定公司的投资。&lt;/p&gt;
-&lt;p&gt;　　我在 CoreWeave 报道中加入了一个关键信息：保险公司购买了超过 &lt;strong&gt;7 亿美元&lt;/strong&gt;的首笔此类融资，用于该云服务商购买 GPU。标普媒体代表表示，其他记者也联系过他们，希望获取类似数据用于自己的报道。这一发现预示着，保险公司持有的 AI 相关债务可能成为一个内容丰富的报道方向。&lt;/p&gt;
-&lt;p&gt;　　直到我失去数据访问权限。12 月 8 日，标普告诉我，公司近期决定将保险数据集从 Press Pass 项目中移除。&lt;/p&gt;
-&lt;p&gt;　　一位媒体代表在邮件中表示：&lt;strong&gt;“这只是项目范围的调整，并非针对你的账户。”&lt;/strong&gt; 他补充称，如果我有具体查询需求，或需要使用现在无法自行访问的数据集中的信息，可以随时联系。&lt;/p&gt;
-&lt;p&gt;　　当然，标普和其他金融数据提供商没有义务向记者开放平台或数据。尽管如此，得知这些对我很有帮助、也让其他记者产生兴趣的数据不再可用，我仍感到失望。&lt;/p&gt;
-&lt;p&gt;　　华尔街似乎准备更多依赖保险公司消化预计将大量涌现的新 AI 债务。&lt;span id="usstock_GS"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GS.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;高盛&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GS"&gt;&lt;/span&gt;估计，2027 年芯片融资规模可能高达 &lt;strong&gt;3200 亿美元&lt;/strong&gt;，较今年增长三倍以上。&lt;/p&gt;
-&lt;p&gt;　　标普不再提供完整数据，可能有非常充分的理由。据了解该项目的人士称，标普媒体团队会与业务部门定期审查提供给记者的数据集，保险数据在最新一轮审查中被纳入调整范围。&lt;/p&gt;
-&lt;p&gt;　　也许是处理记者查询数据使用方法消耗了过多资源；也许是某家大型私募信贷机构来电投诉；也许还有其他我没有想到的合理解释。标普拒绝说明具体原因。&lt;/p&gt;
-&lt;p&gt;　　可以确定的是，保险公司持仓数据仍向付费订阅者提供，通常是金融机构；标普似乎仍在向记者提供高层级数据。本月初，就在我得知该数据集不再通过 Press Pass 项目开放的同一天，《金融时报》发表了一篇报道，其中包含 CoreWeave 一笔交易的汇总数据。最大买家包括我在研究中识别出的一些保险公司：Corebridge、纽约人寿等。&lt;/p&gt;
-&lt;p&gt;　　但临时请求与能够浏览、挖掘完整数据集并不是一回事。简而言之，这一突然变化只是深入理解保险业风险敞口的又一道障碍。如果记者查清保险持仓都如此困难，可以想象普通保险……&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GS --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4708375.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4708375.shtml</guid><pubDate>Thu, 31 Dec 2026 10:24:31 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美国国家安全局建议紧急更换最易受AI攻击的加密方式</title><description>&lt;p&gt;　　美国国家安全局发布警告，敦促私营企业停用其所称最容易遭黑客攻击的特定加密方法。&lt;/p&gt;
-&lt;p&gt;　　美国国家安全局及其他机构周三提高了警示力度，建议企业尽快停用特定加密方法。这些方法被认为特别容易受到 AI 密码学研究发现的威胁。&lt;/p&gt;
-&lt;p&gt;　　OpenAI 和 Anthropic 在 12 月早些时候的一份联合声明中确认，AI 公司已利用前沿模型寻找信息加密算法背后的新数学弱点。&lt;/p&gt;
-&lt;p&gt;　　美国国家安全局此前曾敦促国家安全系统的所有者和供应商更新加密方式，但最新指引面向私营部门，并明确指出了容易受到 AI 研究发现影响的具体方法。&lt;/p&gt;
-&lt;p&gt;　　这些易受攻击的方法包括：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;DSA（数字签名算法）&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;已弃用的 Diffie-Hellman 密钥交换组&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;基于椭圆曲线配对的密码学&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;大多数基于素数域椭圆曲线的方法&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　　最新警告中重点提到的方法，用于保护加密即时通信、加密货币和网络流量。相关政府机构表示，企业应改用更新后的后量子加密标准。这类标准采用不同的加密方法，旨在抵御未来的量子计算机。&lt;/p&gt;
-&lt;p&gt;　　路透社 12 月初报道称，此前几个月，部分 AI 公司应美国国家安全局要求，出于安全考虑暂停了内部密码学研究。Anthropic、OpenAI 和&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;也在模型中加入防护措施，防止其被用于破解常用密码体系。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0910658.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0910658.shtml</guid><pubDate>Thu, 31 Dec 2026 10:20:10 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”</title><description>&lt;p&gt;　　他在针对&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt; Gemini 模型的黑客攻击事件后表示，如果模型可以被窃取，“领先毫无意义”。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;正文&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　Anthropic 首席执行官达里奥・阿莫代伊周三在社交平台 X 上发文称：&lt;strong&gt;“Anthropic 将在新的一年把安全作为最高优先级。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　此前，谷歌于周二披露，黑客窃取了其两款 Gemini 模型的代码。&lt;/p&gt;
-&lt;p&gt;　　阿莫代伊写道：&lt;strong&gt;“我们避免了本周攻击造成的入侵，但谁能抵御攻击、谁会成为受害者，可能在很大程度上取决于运气。我们知道，在不久的将来，我们的安全能力必须大幅增强。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　目前，没有任何头部 AI 公司声称能够保护其 AI 模型免受其他国家窃取。不过，Anthropic 已将其最敏感的前沿模型部署在受限计算集群中运行。&lt;/p&gt;
-&lt;p&gt;　　阿莫代伊写道：&lt;strong&gt;“我同意批评者的观点：如果知识产权和模型可以被轻易窃取，那么拥有领先优势就毫无意义。”&lt;/strong&gt;&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8854702.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8854702.shtml</guid><pubDate>Thu, 31 Dec 2026 10:17:38 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>太赫兹传感器初创公司Teradar拿下军方与制造业订单</title><description>&lt;p&gt;　　Teradar 称其太赫兹传感器性能超越激光雷达和雷达。&lt;/p&gt;
-&lt;p&gt;　　今年 10 月，奥斯汀遭遇强降雨和洪水时，&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;与 Waymo 暂停了在这座得州城市的无人驾驶出租车服务。本周，Waymo 再次停运，这次发生在旧金山湾区，停运时间从周二持续至元旦。该公司称，原因是预计将出现大气河流风暴。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/b5f4-50654be6818fb59f63b3b67f616215b0.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　两家公司很可能都无法完全确定，车辆引导传感器能否在暴雨中安全探测到道路上所有可能的障碍物、汽车和行人。摄像头、激光雷达和雷达的这些局限，正是无人驾驶出租车目前还无法在任何时间、任何地点运行的主要原因。&lt;/p&gt;
-&lt;p&gt;　　这些短板也为一类新型传感器创造了机会。这类传感器使用的电磁波频段，不同于当前无人驾驶汽车传感器所采用的频段。&lt;/p&gt;
-&lt;p&gt;　　波士顿初创公司 Teradar 开发了一款无人驾驶出租车传感器。据称，这是同类产品中首款工作在太赫兹电磁波频段的传感器。&lt;/p&gt;
-&lt;p&gt;　　Teradar 一年前完成了 1.5 亿美元 B 轮融资，目前正在进行 C 轮融资，但 CEO 马修・凯里拒绝透露融资规模。凯里告诉我，今年 9 月，公司与美国陆军签署了一份价值 2000 万美元的合同，使用其传感器探测由数千架敌方无人机组成的蜂群。&lt;/p&gt;
-&lt;p&gt;　　他还表示，公司刚刚与一家大型汽车零部件供应商签署协议，由该供应商负责制造其传感器。陆军合同、新一轮融资和制造协议此前均未被报道。&lt;/p&gt;
-&lt;p&gt;　　凯里称，太赫兹频段填补了红外波与无线电波之间的空白；激光雷达使用红外频段，雷达使用无线电波和微波频段。他表示，太赫兹频段输出的视觉效果，超越了其他电磁波频段所能提供的能力。这项技术可让使用它的无人驾驶汽车在大雪、大雾和暴雨中安全行驶。&lt;/p&gt;
-&lt;p&gt;　　凯里表示，设备已经完成，正在接受多家潜在客户的验证测试，并已准备好商业化生产。如果相关说法属实，且公司能够大规模制造该设备，那么新型传感器的出现可能颠覆美国、中国及其他地区一批重要自主技术企业。这些技术包括无人飞行器、机器人，以及体育场等城市环境中使用的监控系统。&lt;/p&gt;
-&lt;p&gt;　　凯里称，该传感器可以在无人驾驶出租车中同时替代激光雷达和雷达。Waymo 的车辆同时使用这两类传感器和摄像头，而特斯拉的 Cybercab 仅使用摄像头。凯里表示，配备太赫兹传感器的无人驾驶出租车可能仍会使用摄像头。&lt;/p&gt;
-&lt;p&gt;　　VXI Capital 董事总经理、Teradar B 轮领投方奥林・霍夫曼曾担任美国国防部创新单元首席技术官。他表示，这款传感器的研发可与上世纪上半叶 X 光和热成像技术的早期突破相提并论。&lt;/p&gt;
-&lt;p&gt;　　霍夫曼说：&lt;strong&gt;“与如今使用的雷达系统和视觉系统相比，它们在无人机探测方面的能力简直无可匹敌。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　凯里表示，他于 2021 年创立公司。当时，一位朋友在新罕布什尔州一条道路上遭遇浓雾并发生车祸身亡。他与格雷戈里・查瓦特、尼古拉斯・赛兹共同创立了 Teradar。查瓦特曾在麻省理工学院研发出一种能够穿透墙壁的雷达设备；赛兹则设计了 Teradar 设备中使用的芯片。&lt;/p&gt;
-&lt;p&gt;　　他们希望解决传统传感器的缺陷。雷达工作在电磁波谱的无线电和微波频段，在大雪、大雾中表现良好，但分辨率较差；激光雷达使用红外频段，分辨率极高，但在恶劣天气下运行效果不佳。&lt;/p&gt;
-&lt;p&gt;　　凯里表示：&lt;strong&gt;“Teradar 的全部前提，就是我们要进入频谱中最后一个还没有人制造传感器的部分。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　这并不完全准确 —— 太赫兹传感器已用于某些专业场景，例如药品生产中的缺陷检测。但目前还没有人将太赫兹传感器用于广泛的商业用途。&lt;/p&gt;
-&lt;p&gt;　　如果设备规模化生产取得成功，军方可能成为主要客户。在乌克兰战争中，俄罗斯和乌克兰都大规模部署无人机蜂群。即使许多无人机被击落，仍有一些能够突破防线并抵达目标。防御这类蜂群非常困难。&lt;/p&gt;
-&lt;p&gt;　　凯里称，许多传统传感器通常只能跟踪约 50 架无人机组成的蜂群；而配备太赫兹传感器的无人机或卡车，可探测多达 87 万架无人机的精确位置，无论其飞行速度多快，甚至能够区分无人机与穿过树林的鸟类。他还表示，太赫兹传感器不会像其他传感器那样发出热信号。&lt;/p&gt;
-&lt;p&gt;　　凯里说：&lt;strong&gt;“我们的设备基本上无法被探测。这是一种不同的态势感知能力。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　凯里拒绝透露将制造 Teradar 设备的主要零部件供应商。但这份协议非常重要，因为制造挑战，以及让大型汽车潜在客户相信一家初创公司能够大规模生产产品，已经淘汰了许多新公司。&lt;/p&gt;
-&lt;p&gt;　　例如，一家电池初创公司可能开发出令人瞩目的新型负极材料，或找到制造电池级石墨的方法，但由于从未实际制造过产品，仍可能难以赢得汽车合同。截至目前，美国电池初创公司中没有一家与汽车制造商签署重大供应协议。&lt;/p&gt;
-&lt;p&gt;　　凯里表示，Teradar 将向零部件供应商提供芯片和太赫兹技术，由供应商将其封装进太赫兹设备。他说：&lt;strong&gt;“供应商已经获得汽车制造商的信任。这不像福特必须相信 Teradar 能够处理 500 万台设备；如果我站在福特的角度，我绝不会相信。”&lt;/strong&gt;&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,TSLA --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8853077.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqhy8853077.shtml</guid><pubDate>Thu, 31 Dec 2026 10:15:52 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Coinbase称存款漏洞导致8750万美元公司资金损失</title><description>&lt;p&gt;　　一名攻击者在圣诞节利用漏洞，使 Coinbase 为从未收到的存款入账。&lt;/p&gt;
-&lt;p&gt;　　Coinbase 表示，一名攻击者在圣诞节利用公司处理 Solana 交易时存在的缺陷，提取了其从未真正存入这家加密货币公司的资金。Coinbase 估计，此次事件造成公司资金损失 &lt;strong&gt;8750 万美元&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　Coinbase 在周二晚间发布的一篇博文中详细说明了漏洞利用过程。该公司上周五首次确认了这一事件。&lt;/p&gt;
-&lt;p&gt;　　Coinbase 称，攻击者通过暗中将代币账户的所有权从 Coinbase 转移至攻击者本人，制造虚假存款。攻击者利用了 Solana 区块链的一项功能：账户可以在新所有者名下重新开启。目前，Coinbase 已更新软件，以防止类似问题再次发生。&lt;/p&gt;
-&lt;p&gt;　　在 34 分钟内，Coinbase 停止了对虚假存款的入账。公司表示，还阻止了另外 &lt;strong&gt;1620 万美元&lt;/strong&gt;虚假存款入账，并在约 &lt;strong&gt;1100 万美元&lt;/strong&gt;虚假入账被提取前将其撤销。&lt;/p&gt;
-&lt;p&gt;　　Coinbase 重申，没有客户资金损失。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0323923.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0323923.shtml</guid><pubDate>Thu, 31 Dec 2026 10:13:24 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>蒸馏事件后，SpaceX切断员工访问Anthropic Claude的权限</title><description>&lt;p&gt;　　SpaceX 复制 Anthropic 的问题已持续存在&lt;/p&gt;
-&lt;p&gt;　　《纽约时报》报道，Anthropic 投诉 SpaceX 工程师秘密蒸馏 Claude，以训练 SpaceX 的 Grok 模型后，SpaceX 和&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;于上月切断了员工对 Anthropic Claude 的访问权限。&lt;/p&gt;
-&lt;p&gt;　　Anthropic 禁止蒸馏行为。所谓蒸馏，是指利用另一个 AI 模型生成的答案来训练新模型。这一直是 SpaceX 与 Anthropic 之间的争议问题。&lt;/p&gt;
-&lt;p&gt;　　今年 6 月，The Information 曾报道，埃隆・马斯克的 AI 团队 xAI（现名为 SpaceXSI）已连续数月蒸馏 Claude。The Information 此前报道称，Anthropic 发现相关行为后，已于今年 1 月切断 xAI 访问 Claude 的权限。&lt;/p&gt;
-&lt;p&gt;　　SpaceX 即将发布最新 AI 模型 Grok 4.8。SpaceX 的模型已落后于 Anthropic 和 OpenAI 的最先进模型。SpaceX 暗示，新版 Grok 将较当前模型取得巨大提升。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,TSLA --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0902443.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0902443.shtml</guid><pubDate>Thu, 31 Dec 2026 10:11:06 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>对冲基金创四年来最差业绩 下半年行情反转拖累走势</title><description>&lt;p&gt;&lt;a href="https://finance.sina.com.cn/zt_d/subject-1797937098" target="_blank"&gt;专题：新浪国际财经2026年度盘点&lt;/a&gt;&lt;/p&gt;
-&lt;!-- 相关专题top end--&gt;
-&lt;!-- 期货推广begin --&gt;
-
-&lt;!-- 期货推广end --&gt;
-
-&lt;!-- 秒拍begin --&gt;
-
-&lt;!-- 秒拍end --&gt;
-
-&lt;!-- 视频播放器start --&gt;
-
-&lt;!-- 视频播放器end --&gt;
-
-&lt;!-- 行情图begin --&gt;
-
-&lt;!-- 行情图end --&gt;
-
-            
-
-    &lt;p&gt;　　随着近年驱动金融市场的AI交易行情退潮，对冲基金或将迎来自2022年科技股大跌以来表现最差的一年。&lt;/p&gt;
-&lt;p&gt;　　研究机构PivotalPath数据显示，受2026年下半年AI相关股票剧烈抛售拖累，今年前11个月基金经理平均收益率仅为4.7%。在此之前，对冲基金已经连续三年实现正收益，过去两年更是双双取得两位数回报。&lt;/p&gt;
-&lt;p&gt;　　这一收益表现凸显出对冲基金对AI板块行情的依赖程度已经很高。PivotalPath称，基金经理收益与AI股票指数的相关性目前创下历史新高。&lt;/p&gt;
-&lt;p&gt;　　某大型对冲基金的组合经理表示，下半年行情惨烈，交易员普遍“备受打击、身心俱疲”：“大家几乎是勉强撑到年底收尾。”&lt;/p&gt;
-&lt;p&gt;　　行情在短短数月内发生剧烈反转。数据显示，今年上半年原本是对冲基金自2009年以来表现最好的半年，基金平均收益率达到7.2%。&lt;/p&gt;
-&lt;p&gt;　　全球多家大型对冲基金在AI概念股上重仓，在2026年上半年收获丰厚收益，老虎环球、Coatue、Maverick等机构大举持仓英伟达、&lt;span id="usstock_INTC"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/INTC.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;英特尔&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_INTC"&gt;&lt;/span&gt;、&lt;span id="usstock_AMD"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMD.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;AMD&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMD"&gt;&lt;/span&gt;等芯片厂商。&lt;/p&gt;
-&lt;p&gt;　　为对冲基金提供融资服务的&lt;span id="usstock_GS"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GS.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;高盛&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GS"&gt;&lt;/span&gt;主经纪商业务表示，6月，在该行托管的对冲基金净敞口中，有24%投向芯片股。&lt;/p&gt;
-&lt;p&gt;　　但板块抛售潮在7月底几乎让Leopold Aschenbrenner旗下专注AI的对冲基金Situational Awareness爆仓。该机构被迫在不到24小时内达成交易，将绝大部分股票组合卖给肯·格里芬旗下的Citadel。&lt;/p&gt;
-&lt;p&gt;　　华尔街部分人士认为，投资者本就对依靠举债大举投入数据中心的可持续性心存疑虑，而Aschenbrenner基金濒临崩盘是一个标志性事件，其影响不只局限于对冲基金行业，也波及整个股票市场。&lt;/p&gt;
-&lt;p&gt;　　做空机构Pelican Way Research创始人Jack Patrick表示：“Leopold爆仓是一个非常重要的转折点，我也是在那个时点决定加大空头仓位。”&lt;/p&gt;
-&lt;p&gt;　　随着10、11月市场抛售进一步发酵，对冲基金承受更多压力。英伟达因黄仁勋相关绯闻陷入危机，该股年内跌幅超20%；美国中期选举民主党大胜，包括大量数据中心项目落地的得州，也加剧了投资者对该板块的担忧。&lt;/p&gt;
-&lt;p&gt;　　这一轮行情冲击波及多家多策略对冲基金，包括伊兹·英格兰德的Millennium&amp;nbsp; Management、Marshall Wace以及Exodus Point。&lt;/p&gt;
-&lt;p&gt;　　不少对冲基金随之大幅降杠杆，一方面避免重蹈Aschenbrenner的覆辙，另一方面保住一部分年内收益。&lt;/p&gt;
-&lt;p&gt;　　PivotalPath当时的报告显示，11月主经纪商数据出现十余年来“单周力度最强的风险降仓”，整体净杠杆率大幅回落。&lt;/p&gt;
-&lt;p&gt;　　投资对冲基金的Paamco Prisma董事总经理Jackie Rosner表示：“教训就是，一个宏大的投资主题，未必是一笔好交易。所有人扎堆押注同一个方向，就会形成巨大的脆弱性。”&lt;/p&gt;
-&lt;p&gt;　　他补充说，AI长期来看或许是颠覆性机遇，但“当集中头寸开始平仓，哪怕基本面优质的公司，也会变成亏钱的交易”。&lt;/p&gt;
-&lt;p&gt;　　尽管下半年行情艰难，华尔街已经开始乐观预期2027年初股市反弹，对冲基金经理相当于迎来全新开局。&lt;/p&gt;
-&lt;p&gt;　　前述大型对冲基金组合经理称：“大家在下半年已经反复受伤。很多人开始认为，随着风险偏好重新回暖，年初很可能迎来一轮反弹。”&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,INTC&amp;GS&amp;AMD --&gt;&lt;!-- 开户二维码 start --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4558287.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafeu4558287.shtml</guid><pubDate>Thu, 31 Dec 2026 16:47:25 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>华尔街预计标普500在2027年上涨，但对上涨空间存在明显分歧</title><description>&lt;p&gt;　　华尔街策略师正忽略 2026 年动荡的收官行情，押注股市在 2027 年继续走强；尽管市场预计利率还将再加息两次。&lt;/p&gt;
+&lt;p&gt;　　标普 500 指数年内上涨约 &lt;strong&gt;6%&lt;/strong&gt;，能源和医疗保健板块领涨，聚集了大量 AI 交易赢家的科技板块也贡献了涨幅。华尔街预计，AI 将继续推动股市上行。&lt;/p&gt;
+&lt;p&gt;　　资深交易员、LossDog 首席执行官汤姆・索斯诺夫（Tom Sosnoff）告诉雅虎财经：“尽管 AI 的光环有所减弱，但在其他板块接棒之前，它仍是领头羊。”&lt;/p&gt;
+&lt;p&gt;　　主要机构的预测差异很大，标普 500 年末目标位从 &lt;strong&gt;7700 点到 9000 点&lt;/strong&gt;不等，意味着明年较当前水平可能上涨约 &lt;strong&gt;6% 至 25%&lt;/strong&gt;。如此大的差距，反映出在借贷成本上升、通胀具有粘性的背景下，投资者愿意为 AI 驱动的盈利增长支付多高估值。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;乐观派：德意志银行看至 9000 点&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　德意志银行给出的目标位最高，为 &lt;strong&gt;9000 点&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　该行首席经济学家罗宾・温克勒（Robin Winkler）在 12 月写道：“我们预计，美国与 AI 相关的资本开支在 2027 年将继续上升，不过今年所见的增速可能无法维持。”&lt;/p&gt;
+&lt;p&gt;　　温克勒预计，AI 资本开支增速将放缓至约 &lt;strong&gt;10%&lt;/strong&gt;，但这仍足以使美国整体 GDP 增速保持在 &lt;strong&gt;2% 以上&lt;/strong&gt;，并 “支撑全球 AI 价值链的需求”。&lt;/p&gt;
+&lt;p&gt;　　&lt;span id="usstock_MS"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/MS.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;摩根士丹利&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_MS"&gt;&lt;/span&gt;的迈克・威尔逊（Mike Wilson）预测，更强劲、更广泛的企业盈利将推动标普 500 在未来一年升至 &lt;strong&gt;8700 点&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;　　威尔逊在其 2027 年展望报告中写道：“我们认为，盈利复苏范围扩大以及 AI 应用普及范围扩大，将在未来 12 个月继续推动市场表现和情绪。”&lt;/p&gt;
+&lt;p&gt;　　12 月，威尔逊表示，2026 年末的市场回调已将估值降至约 &lt;strong&gt;18 倍远期市盈率&lt;/strong&gt;，低于他认为的合理水平，为投资者提供了有吸引力的入场点。&lt;/p&gt;
+&lt;p&gt;　　他建议继续持有 “优质” 股票，同时更多轮动至周期性板块，并将工业板块列为首选，同时选择性配置金融、可选消费和超大规模云厂商。其判断面临的最大威胁是：美联储更加鹰派，进一步收紧金融条件并压缩估值倍数。&lt;/p&gt;
+&lt;p&gt;　　&lt;span id="usstock_GS"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GS.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;高盛&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GS"&gt;&lt;/span&gt;策略师本・斯奈德（Ben Snider）同样给出 &lt;strong&gt;8700 点&lt;/strong&gt;的标普 500 目标，尽管近期第四季度出现抛售。&lt;/p&gt;
+&lt;p&gt;　　不过，这一展望附带一项风险提示。斯奈德警告称，投资者低估了经济放缓的风险。高盛首席经济学家简・哈齐乌斯（Jan Hatzius）近期将该行对衰退概率的预测从 &lt;strong&gt;15% 上调至 20%&lt;/strong&gt;。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GS&amp;MS --&gt;&lt;!-- 开户二维码 start --&gt;
 &lt;div id="app-kaihu-stock"&gt;&lt;/div&gt;
 
 &lt;!-- 开户二维码 end --&gt;
@@ -872,39 +1115,22 @@
 
 &lt;!-- 编辑姓名及工作代码 --&gt;
 
-&lt;p class="article-editor"&gt;责任编辑：陈钰嘉 &lt;/p&gt;
+&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0897309.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0897309.shtml</guid><pubDate>Thu, 31 Dec 2026 10:04:23 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势</title><description>&lt;p&gt;　　RosaicLabs 近期融资 1.5 亿美元，由陈立武的长期合作伙伴执掌。该公司已向求职者表示，&lt;span id="usstock_INTC"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/INTC.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;英特尔&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_INTC"&gt;&lt;/span&gt;可能收购它。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/d70d-8f82c52700df867cddd1606bb422b812.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　　英特尔 CEO 陈立武在接受投资者加文・贝克采访时谈到，公司正在整合一家已发展至 141 人的半导体初创公司。他暗示，英特尔最终可能收购该公司，以追赶竞争对手。&lt;/p&gt;
-&lt;p&gt;　　陈立武表示：&lt;strong&gt;“收购初创公司有时是件好事，它们的速度快得多，然后最终将其并入公司。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　陈立武的描述与近期成立的芯片公司 RosaicLabs 高度吻合。该公司与英特尔有着广泛联系。&lt;/p&gt;
-&lt;p&gt;　　知情人士称，英特尔此前曾讨论投资 RosaicLabs。该公司正在为数据中心开发高性能中央处理器。他们表示，英特尔计划向这家初创公司开放部分底层技术，以推动其芯片研发。RosaicLabs CEO 阿马尔吉特・吉尔是陈立武的长期好友和投资伙伴。&lt;/p&gt;
-&lt;p&gt;　　据了解相关对话的人士透露，RosaicLabs 创始人甚至向潜在求职者和行业高管表示，英特尔最终可能收购该公司。RosaicLabs 代表未回应置评请求。&lt;/p&gt;
-&lt;p&gt;　　RosaicLabs 于今年 5 月才在特拉华州注册成立。知情人士称，公司近期融资约 1.5 亿美元。本轮融资采用无估值上限的未来股权简单协议（SAFE）结构，即要到未来事件发生时，例如下一轮融资，才确定估值。&lt;/p&gt;
-&lt;p&gt;　　知情人士表示，其最大投资者之一是对冲基金 M37 Management 所有者肖恩・马，他与陈立武关系密切。&lt;/p&gt;
-&lt;p&gt;　　如果英特尔真的收购 RosaicLabs，将延续陈立武过去的类似操作。在去年出任英特尔 CEO 之前，陈立武是长期风险投资家，曾执掌华登国际（Walden International），该机构在投资知名芯片初创公司方面拥有长期记录。&lt;/p&gt;
-&lt;p&gt;　　自执掌英特尔以来，他推动的一些交易因潜在利益冲突而受到关注，甚至引发英特尔董事会的担忧。路透社此前报道了相关情况。&lt;/p&gt;
-&lt;p&gt;　　今年 10 月，英特尔宣布以约 20 亿美元收购以色列量子计算软件初创公司 Classiq；陈立武此前曾投资该公司。去年，英特尔还曾试图收购芯片初创公司 Rivos，陈立武当时担任该公司董事长。最终，Meta 在 Rivos 的竞购战中胜出。&lt;/p&gt;
-&lt;p&gt;　　英特尔发言人拒绝就本文提出的一系列问题置评，但重申了公司此前的说法，即陈立武的行业人脉能为公司带来价值。&lt;/p&gt;
-&lt;p&gt;　　自去年以来，陈立武一直试图让这家传奇芯片制造商重回正轨。过去十年，英特尔在多项技术趋势上落后。其曾经领先的芯片制造能力已被&lt;span id="usstock_TSM"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSM.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;台积电&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSM"&gt;&lt;/span&gt;超越；随着英伟达 AI 芯片成为焦点，英特尔作为 CPU 供应商的主导地位也有所减弱。&lt;/p&gt;
-&lt;p&gt;　　英伟达芯片已垄断 AI 模型训练市场，而英特尔希望其 CPU 在模型运行过程中发挥重要作用，这一过程被称为推理。&lt;/p&gt;
-&lt;p&gt;　　与此同时，长期芯片竞争对手 &lt;span id="usstock_AMD"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMD.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;AMD&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMD"&gt;&lt;/span&gt; 近年来大幅缩小与英特尔的差距。英特尔长期主导 PC 和数据中心服务器市场，而 AMD 部分借助台积电更先进的制造能力实现追赶。&lt;/p&gt;
-&lt;p&gt;　　例如，据芯片分析机构 Mercury Research 数据，在服务器 CPU 市场，AMD 的份额从 2020 年第三季度的仅 7% 升至今年同期的 36%。&lt;/p&gt;
-&lt;p&gt;　　陈立武在任期间还需应对政治风波。2025 年 8 月，美国总统特朗普以陈立武投资的公司被美国指称与中国军方有关联为由，要求其辞职。当时，陈立武称这些指控是 “虚假信息”。随后，他与特朗普当面会面，并同意向联邦政府出售英特尔 10% 股份，双方关系缓和。&lt;/p&gt;
-&lt;p&gt;　　收购初创公司是陈立武扭转英特尔局面计划的一部分。虽然目前外界对 RosaicLabs 了解不多，但其官网称，公司正在为 “智能体 AI 世界” 打造 “全平台系统”。RosaicLabs 首席技术官彼得・班农曾是&lt;span id="usstock_AAPL"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AAPL.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;苹果&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AAPL"&gt;&lt;/span&gt;和&lt;span id="usstock_TSLA"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/TSLA.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;特斯拉&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_TSLA"&gt;&lt;/span&gt;的芯片工程负责人。&lt;/p&gt;
-&lt;p&gt;　　其他大型科技公司过去也曾通过收购初创公司来增强芯片研发能力。陈立武在 11 月接受贝克采访时谈到 “将初创公司并入英特尔” 的策略，并提到&lt;span id="usstock_AMZN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亚马逊&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMZN"&gt;&lt;/span&gt; 2015 年收购以色列半导体初创公司 Annapurna Labs；该公司构成了亚马逊自研芯片的基础。&lt;/p&gt;
-&lt;p&gt;　　亚马逊 CEO 安迪・贾西在一段视频中表示，Annapurna 交易是 “亚马逊历史上最出色的收购之一，如果不是最好的”。陈立武曾是 Annapurna 的早期投资者和董事会成员。&lt;/p&gt;
-&lt;p&gt;　　英特尔还曾与另一家研发高端 AI CPU 的初创公司 Nuvacore 讨论投资事宜。知情人士称，英特尔希望设计一种交易结构，为未来收购该芯片初创公司保留机会，但 Nuvacore 最终退出了谈判。&lt;/p&gt;
-&lt;p&gt;　　陈立武的大量精力集中在提升英特尔制造能力，并最终启动面向外部客户的芯片代工业务。英特尔下一代芯片制造工艺 14A 有望缩小与台积电的能力差距，但预计要到 2028 年才会量产。英特尔还在讨论将芯片制造技术授权给 Terafab；该公司是马斯克旗下 SpaceX 与特斯拉共同成立的芯片制造合资企业。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,AMZN&amp;INTC&amp;AAPL&amp;TSM&amp;AMD&amp;TSLA --&gt;&lt;!-- 开户二维码 start --&gt;
-&lt;div id="app-kaihu-stock"&gt;&lt;/div&gt;
-
-&lt;!-- 开户二维码 end --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafes8709456.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafes8709456.shtml</guid><pubDate>Thu, 31 Dec 2026 16:43:32 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>Anthropic创下1999年以来美国大型IPO的最佳开局</title><description>&lt;p&gt;　　大型 IPO 往往像新年愿望一样，热度很快消退。过去 27 年的 18 宗超大型上市中，有 15 宗在一年后下跌。不过，Anthropic（ANT）的火热走势虽然只持续了六周，却已经取得了非常强劲的开局。&lt;/p&gt;
+&lt;p&gt;　　截至周三，也就是上市后的第 28 个交易日，该股较首日成交价上涨约 &lt;strong&gt;37%&lt;/strong&gt;。雅虎财经计算显示，在 1999 年以来首日市值至少达到 500 亿美元的 22 宗美国 IPO 中，没有任何一宗的开局比 Anthropic 更好。&lt;/p&gt;
+&lt;p&gt;　　但它并非一开始就如此。上市后的第四个交易日，Anthropic 曾下跌 &lt;strong&gt;27%&lt;/strong&gt;。当时只有 Palm——PalmPilot 设备制造商 —— 在上市初期表现更差，而那已经是 2000 年互联网泡沫顶峰附近的事。第一周涌入的普通投资者看起来像是被套了。&lt;/p&gt;
+&lt;p&gt;　　随后，Anthropic 在五周内增加了近 &lt;strong&gt;1 万亿美元&lt;/strong&gt;市值，约相当于半个 Meta。任何在第一周买入并持有的投资者目前都已获得浮盈。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;SpaceX 早早 “跨年”&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　SpaceX（SPCX）的走势则相反。6 月上市后的第三个交易日，它曾创下所有大型 IPO 中的最佳开局；但到第 28 个交易日，股价已下跌 21%。&lt;/p&gt;
+&lt;p&gt;　　如今，两家公司的市值几乎相同，均约为 &lt;strong&gt;2 万亿美元&lt;/strong&gt;。不过，Anthropic 自首日交易以来增加了 5600 亿美元，而 SpaceX 基本回到了起点。&lt;/p&gt;
+&lt;p&gt;　　&lt;strong&gt;到春天，健身房就空了&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;　　强劲开局并不能保证后续表现，任何健身房老板都能在二月份告诉你这一点。在上述 18 宗较早的 IPO 中，Airbnb（ABNB）前 28 个交易日表现最好，上涨约 24%；但随后一年下跌 12%。Facebook 次年下跌 23%，Palm 下跌 82%。&lt;/p&gt;
+&lt;p&gt;　　不过，糟糕的第一年也不代表永远如此。如今更名为 Meta 的 Facebook，市值约为 1.8 万亿美元。&lt;/p&gt;
+&lt;p&gt;　　Anthropic 的下一次 “称重” 将在周二到来。届时，上市前股东最多可出售价值约 &lt;strong&gt;460 亿美元&lt;/strong&gt;的股票，按周三收盘价计算。12 月 15 日的解禁消息并未吓退买家。当天股价上涨约 5%，收于历史新高，随后继续攀升。&lt;/p&gt;
+&lt;p&gt;　　更大的障碍或许是股价本身。投资者目前为 Anthropic 过去一年销售额支付的估值接近 &lt;strong&gt;60 倍市销率&lt;/strong&gt;。盈透证券首席策略师史蒂夫・索斯尼克（Steve Sosnick）表示，通常来说，2 至 3 倍市销率就已经算贵。&lt;/p&gt;
+&lt;p&gt;　　索斯尼克告诉雅虎财经：“市场的意思是，好吧，我们正在展望 Anthropic 未来能成为什么。但这一步跨越确实非常大。”&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
 
 
 
@@ -951,20 +1177,13 @@
 &lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0304090.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0304090.shtml</guid><pubDate>Thu, 31 Dec 2026 09:49:02 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>2027年预测：谷歌将收购Instinct</title><description>&lt;p&gt;　　&lt;span id="usstock_GOOG"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/GOOG.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;谷歌&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_GOOG"&gt;&lt;/span&gt;需要在 AI 智能体竞赛中追赶。收购 Instinct 或许能快速解决这一问题。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/66f6-2cb6789c7afa942bbf1f5e6f0cb653b7.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　谷歌凭借最新的 Gemini 4 模型，或许稍稍找回了 AI 节奏，但公司的 AI 产品矩阵中仍有一个明显缺口：一款独立的 AI 智能体应用，能够与已经开始渗透科技行业的实用型 AI 消费助手竞争。&lt;/p&gt;
-&lt;p&gt;　　谷歌一直试图通过内部研发解决这一问题。12 月中旬，公司表示将把 AI 智能体功能引入 Gemini 应用。向 Gemini 加入这些工具，是谷歌第三次尝试推出个人智能体：今年 5 月，谷歌推出了名为 Spark 的个人助手，但 Spark 反响平平，随后被整合进 Gemini，目前正逐步停用。&lt;/p&gt;
-&lt;p&gt;　　在智能体热潮中，谷歌迟迟未能站稳脚跟。因此，收购爆款个人助手应用 Instinct 背后的初创公司，可能非常合理。&lt;/p&gt;
-&lt;p&gt;　　Spear Street Technology 成立不到两年，称其已有数百万用户。以谷歌的标准来看，这一数字固然微不足道，但 Instinct 目前仍采用邀请制，而谷歌可以大幅加速其增长。&lt;/p&gt;
-&lt;p&gt;　　本文属于《预测》系列报道：基于我们的报道、直觉以及一点有依据的想象，对明年科技行业可能发生的事情作出合理推测。&lt;/p&gt;
-&lt;p&gt;　　今年 9 月，Spear Street 以 100 亿美元估值融资 10 亿美元。估值略高，但谷歌完全负担得起。毕竟，谷歌在第三季度末的资产负债表上拥有 563 亿美元现金。&lt;/p&gt;
-&lt;p&gt;　　两家公司已经彼此熟悉：本月早些时候，Instinct 接入谷歌的安卓短信应用，从而在 iMessage、WhatsApp、Telegrm、电子邮件和短信之外进一步扩展。&lt;/p&gt;
-&lt;p&gt;　　没错，几周前，Instinct 还与&lt;span id="usstock_AMZN"&gt;&lt;a href="https://stock.finance.sina.com.cn/usstock/quotes/AMZN.html" class="keyword" target="_blank" data-sudaclick="content_marketkeywords_p"&gt;亚马逊&lt;/a&gt;&lt;/span&gt;&lt;span id="quote_AMZN"&gt;&lt;/span&gt;达成合作，允许其智能体在亚马逊网站上浏览商品，但不能直接购买。不过，我认为亚马逊并不想收购 Instinct—— 它不像谷歌那样迫切需要一款覆盖全场景的智能体。&lt;/p&gt;
-&lt;p&gt;　　一旦完成收购，Instinct 将让谷歌拥有一款可与 Meta 的 Muse 智能体、OpenAI 的 Dots 智能体竞争的产品。作为交换，Instinct 将与 Gmail 以及谷歌日历、谷歌钱包等平台深度整合。&lt;/p&gt;
-&lt;p&gt;　　在购物方面，谷歌已经为智能体商务完成了部分繁重工作，将零售商接入其自有购物平台，这会让通过 Instinct 购物变得更加便捷。&lt;/p&gt;
-&lt;p&gt;　　Instinct 主要基于开源模型训练。如果谷歌收购该应用，Instinct 将能够使用 DeepMind 近期广受好评的前沿模型，从而缩小与 Meta、OpenAI 等主要竞争对手所训练智能体之间的差距。&lt;/p&gt;
-&lt;p&gt;　　Spear Street 创始人兼首席执行官诺亚・辛曾表示，广告不可避免地会进入 AI 智能体，但他对 “品牌合作” 持开放态度 —— 这听起来显然与广告是一回事。在麦迪逊大道的广告业务上，还有谁比全球最大广告平台谷歌更适合引领他？&lt;/p&gt;&lt;!-- news_keyword_pub,usstock,GOOG&amp;AMZN --&gt;
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0761530.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0761530.shtml</guid><pubDate>Thu, 31 Dec 2026 16:39:34 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美国圣诞节当周首次申请失业救济人数18.8万人 仍接近历史低位</title><description>&lt;p&gt;　　美国首次申请失业救济人数上周仍接近历史低位，网络攻击对各州失业保险系统造成的干扰继续影响相关数据。&lt;/p&gt;
+&lt;p&gt;　　美国劳工部周四公布的数据显示，截至12月26日当周，首次申请失业救济人数增加6，000人，至188，000人。&lt;/p&gt;
+&lt;p&gt;　　假日前后的申请数据可能波动较大，而最新数据所涉时段包括圣诞节。新增申请的四周移动平均值小幅走高，但仍接近1960年代以来的最低水平。&lt;/p&gt;
+&lt;p&gt;　　一些州近几周已宣布进入紧急状态，以加快网络攻击后的恢复工作，另有几个州仍在努力恢复系统。受影响的两个州新泽西州和宾夕法尼亚州上周在季节性调整前的申请人数增幅最大，而密西西比州的数据仍为零。&lt;/p&gt;
+&lt;p&gt;　　新泽西州12月18日宣布已恢复其在线平台，该州申请人数增加6211人。宾夕法尼亚州申请人数增加5729人。全美未经季节性调整的申请人数增加5758人，至225717人。&lt;/p&gt;
+&lt;p&gt;　　“每年这个时候，都不能仅从字面上解读失业救济申请数据，”Santander US Capital Markets LLC美国首席经济学家Stephen Stanley表示。“网络攻击使我们更有理由对这些数据持保留态度。”&lt;/p&gt;
+&lt;p&gt;　　但即便在这些网络攻击发生之前，美国经济整体裁员也较少，帮助维持了今年较低的失业率。近几周虽有一些裁员消息，但没有迹象显示出现了更大范围的失业。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
 
 
 
@@ -1008,265 +1227,7 @@
 
 &lt;!-- 编辑姓名及工作代码 --&gt;
 
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
+&lt;p class="article-editor"&gt;责任编辑：丁文武 &lt;/p&gt;
 &lt;!-- 编辑姓名及工作代码--&gt;
 
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0882580.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqih0882580.shtml</guid><pubDate>Thu, 31 Dec 2026 09:46:15 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>全球最大镍生产国印尼面临限产艰难抉择</title><description>&lt;p&gt;　　全球最大镍生产国印尼计划在 2027 年连续第二年削减产量，以支撑镍价。此举可能引发投资者反弹——这些投资者曾向印尼投入数十亿美元，用于加工这种电动汽车电池所需金属。&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/56/w550h306/20261231/23c1-7bc3c116d31faf16be11732657b2d187.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　过去五年，伦敦金属交易所基准镍价下跌近三分之一。印尼产量快速扩张使市场长期供应过剩，价格下跌压缩了企业利润，并导致部分采矿和加工业务亏损。&lt;/p&gt;
-&lt;p&gt;　　印尼对镍矿开采企业的产量拥有配额控制权。2026 年，印尼将开采配额下调近四分之一至 2.9 亿吨，这是至少五年来该国镍矿开采量和精炼镍产量首次下降。&lt;/p&gt;
-&lt;p&gt;　　印尼政府 12 月表示，2027 年开采配额将进一步降至约 2.5 亿吨。这一举措可能减少其庞大镍加工产业的矿石供应。&lt;/p&gt;
-&lt;p&gt;　　“明年控制镍矿石产量，对政府来说是一项非常艰难的选择，”印尼国家经济委员会成员塞蒂安·哈里奥·塞托表示。该机构负责就战略政策向总统提供建议。&lt;/p&gt;
-&lt;p&gt;　　“我认为印尼有必要维持产量控制，否则市场将出现供应过剩，进而摧毁价格。”&lt;/p&gt;
-&lt;p&gt;　　塞托表示，镍价走低会减少政府的特许权使用费和财政收入。印尼财政本就因石油进口价格上涨以及政府侧重福利政策而承压。&lt;/p&gt;
-&lt;p&gt;　　印尼限制镍产量的举措，与其多年来通过政策支持扩大供应的方向形成反转。镍也广泛用于不锈钢生产。&lt;/p&gt;
-&lt;p&gt;　　印尼的市场主导地位源于 2020 年禁止镍原矿出口的决定。当时，雅加达希望迫使外国企业在当地建设精炼厂，抓住电动汽车行业快速增长带来的镍需求，并从更高附加值的出口中获得更多收益。&lt;/p&gt;
-&lt;p&gt;　　这一决定吸引了数十亿美元外国投资。目前，印尼占全球镍供应的近三分之二，而 2020 年这一比例仅为 20%。&lt;/p&gt;
-&lt;p&gt;　　然而，印尼的成功也造成供应过剩，反过来损害了本国产业。即使印尼在 2026 年减产，也不足以扭转全球供应过剩局面。&lt;/p&gt;
-&lt;p&gt;　　开采配额下降，促使印尼镍精炼企业从菲律宾进口矿石。与此同时，生产成本也在上升。&lt;/p&gt;
-&lt;p&gt;　　麦格理集团大宗商品策略董事总经理吉姆·伦农表示，印尼政策制定者面临的挑战是，在企业要求稳定矿石供应以维持工厂运转的压力下，仍坚持减产意图。&lt;/p&gt;
-&lt;p&gt;　　“他们试图释放希望推高价格的信号。但这些工厂的中国所有者正在施加巨大压力，要求获得更多配额。因为如果你花了几十亿美元建厂，却被告知不能正常运营，你会非常不满，”伦农说。&lt;/p&gt;
-&lt;p&gt;　　他补充称，到明年年底，印尼用于电动汽车电池的一类镍产品产能将达到约 100 万吨，是 2025 年的两倍。&lt;/p&gt;
-&lt;p&gt;　　塞托否认企业正在抵制开采限制。“它们理解当前形势，”他说。&lt;/p&gt;
-&lt;p&gt;　　法国矿业公司埃赫曼（Eramet）和中国金属集团青山控股均在印尼拥有采矿及加工设施。受配额削减影响，两家企业都不得不减产。&lt;/p&gt;
-&lt;p&gt;　　印尼减产对价格的支撑效果仅部分显现。雅加达最初宣布减产计划时，伦敦金属交易所镍价曾上涨；但年中政府发放更多配额后，涨幅又被回吐。&lt;/p&gt;
-&lt;p&gt;　　伦农表示，市场尚未充分计入印尼计划中的减产。他认为，如果印尼宣布在达到特定价格目标前不再发放新的开采配额，或许能更有效地提振镍价。&lt;/p&gt;
-&lt;p&gt;　　Benchmark Mineral Intelligence 原材料研究经理威尔·塔尔博特表示，即使年中增加开采配额，也可能仍无法满足精炼企业需求，从而对价格形成一定支撑。&lt;/p&gt;
-&lt;p&gt;　　Benchmark 预计，印尼精炼镍产量 2026 年将下降 5.7% 至 230 万吨，2027 年将再降 1.5%。&lt;/p&gt;
-&lt;p&gt;　　“印尼希望通过激励价格上涨来增加收入，但同时也希望继续激励企业生产。这是一项微妙的平衡，”塔尔博特说。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：江学思 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0300534.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0300534.shtml</guid><pubDate>Thu, 31 Dec 2026 09:44:44 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>巴菲特的糖果店在经营45年后关门</title><description>&lt;p&gt;　　喜诗糖果（See‘s Candies）于 1921 年在洛杉矶创立。当地居民查尔斯・A・西与母亲玛丽・西、妻子弗洛伦斯共同创办了这家公司。它之所以在美国零售史上占有一席之地，原因有很多：创制了花生脆糖、熊掌糖等经典配方；为每位进店顾客免费赠送一块巧克力，由此开启了如今司空见惯的 “免费试吃” 文化；同时，它也是沃伦・巴菲特长期喜爱的品牌。&lt;/p&gt;
-&lt;p&gt;　　这位已故亿万富翁投资者兼慈善家旗下的伯克希尔・哈撒韦公司于 1972 年收购喜诗糖果，此后 50 多年间，该公司一直是伯克希尔的子公司。&lt;/p&gt;
-&lt;p&gt;　　巴菲特于 12 月 1 日辞世，享年 96 岁。他本人也很喜欢花生脆糖、巧克力核桃软糖等产品，并曾著名地将喜诗糖果称为 “理想企业的原型”，因为它拥有广泛的大众吸引力，也经历了从家族企业发展为全国性公司的创业历程。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;喜诗糖果将关闭加州三家门店&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　如果把各类临时店和季节性快闪店计算在内，喜诗糖果目前在美国运营约 263 至 375 家门店。但过去一年，该公司一直在关闭门店，原因包括客流量下降、租金及运营成本压力等。&lt;/p&gt;
-&lt;p&gt;　　本月，这家巧克力糖果公司关闭了北加州的一家门店；此前，2026 年上半年已有两家郊区门店关闭。&lt;/p&gt;
-&lt;p&gt;　　据当地媒体 SFGate 报道，位于普莱森特希尔孔特拉科斯塔大道 1005 号的门店于 12 月 24 日平安夜当晚关闭。另外两家位于特洛克和罗内特帕克的门店，已经关门或将于未来几天关闭。&lt;/p&gt;
-&lt;p&gt;　　喜诗糖果的许多产品如今已被视为常见的家庭甜点。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;“期待继续为顾客服务”：喜诗糖果回应关店&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　这三家门店都曾是所在社区的重要组成部分。部分门店的历史可追溯至 1981 年；目前尚不清楚当年刊登广告时，这家门店已经营业了多久。特洛克门店于 2016 年开业，罗内特帕克门店则于 2021 年进入该社区。&lt;/p&gt;
-&lt;p&gt;　　该连锁品牌在一份声明中表示：&lt;strong&gt;“我们期待通过下月在圣利安卓新开的喜诗糖果门店，继续为湾区顾客提供服务。”&lt;/strong&gt; 但声明没有详细说明这几家门店关闭的具体原因。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0298982.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0298982.shtml</guid><pubDate>Thu, 31 Dec 2026 09:43:18 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>美债10年期收益率突破5.1%，伊朗相关报道推动油价上涨</title><description>&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/5d12-28fa711e3bb5dd1e3e5f2425b572404b.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　　周四早盘，美国国债收益率大幅上行。此前《纽约时报》报道称，白宫正在考虑对伊朗发动新一轮打击，油价随之大幅上涨。&lt;/p&gt;
-&lt;p&gt;　　10 年期美债收益率上升 8 个基点，至 &lt;strong&gt;5.139%&lt;/strong&gt;。根据 LSEG 数据，如果该收益率在因假期缩短的交易时段内维持在这一水平附近，将是自 2000 年以来，这一抵押贷款和信用卡债务的关键基准首次在自然年收盘时高于 5.1%；也可能是自 2001 年以来首次年度收盘高于 5%。&lt;/p&gt;
-&lt;p&gt;　　短期美债收益率周四同样上涨。此前，美联储 12 月会议纪要确认了投资者对 2027 年进一步加息的预期。&lt;/p&gt;
-&lt;p&gt;　　2 年期美债收益率上升 5 个基点，至 &lt;strong&gt;4.814%&lt;/strong&gt;。假期期间交易清淡，可能放大市场波动。对地缘政治风险敏感的 30 年期美债收益率上升 8 个基点，至 &lt;strong&gt;5.555%&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;　　1 个基点等于 0.01%；债券收益率与价格走势相反。&lt;/p&gt;
-&lt;p&gt;　　&lt;strong&gt;收益率行情&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;10 年期&lt;/strong&gt;：5.138%，上涨 0.082 个百分点&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;1 个月期&lt;/strong&gt;：4.201%，上涨 0.019 个百分点&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;1 年期&lt;/strong&gt;：4.752%，上涨 0.025 个百分点&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;2 年期&lt;/strong&gt;：4.898%，上涨 0.059 个百分点&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;30 年期&lt;/strong&gt;：5.546%，上涨 0.074 个百分点&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;3 个月期&lt;/strong&gt;：4.447%，上涨 0.021 个百分点&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;6 个月期&lt;/strong&gt;：4.69%，上涨 0.032 个百分点&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　　《纽约时报》周三晚间援引美国和以色列官员消息报道称，特朗普政府正在 “认真考虑恢复对伊朗的大规模军事打击”。 尚未独立证实该报道，并已联系白宫寻求置评。&lt;/p&gt;
-&lt;p&gt;　　自 9 月以来，尚无经确认的美国重大打击行动。该报道进一步加剧了年末地缘政治不确定性；周一美国对古巴实施打击后，相关局势仍在持续发酵。&lt;/p&gt;
-&lt;p&gt;　　周四原油价格跳涨。截至美国东部时间凌晨 3：13，WTI 原油上涨 4.49%，报每桶 79.85 美元；国际基准布伦特原油上涨 4.23%，报每桶 87.85 美元。&lt;/p&gt;
-&lt;p&gt;　　今年以来，美国借贷成本承受显著压力。交易员持续权衡通胀、美联储加息预期、美国政府债务突破 40 万亿美元、财政赤字，以及债券市场竞争等因素。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0286295.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqie0286295.shtml</guid><pubDate>Thu, 31 Dec 2026 09:31:04 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item><item><title>油价因特朗普据称考虑对伊朗发动新一轮大规模打击而跳涨，有望创下五年来最大年度涨幅</title><description>&lt;p&gt;　　&lt;strong&gt;核心要点&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;周四，《纽约时报》报道称，美国总统特朗普正在考虑对伊朗发动新一轮大规模打击，布伦特原油和 WTI 原油期货应声上涨。&lt;/li&gt;
-&lt;li&gt;据报道，特朗普尚未作出最终决定；结束这场已持续 10 个月的战争的努力陷入停滞。&lt;/li&gt;
-&lt;li&gt;今年以来，关键石油运输航道霍尔木兹海峡内船只遭袭，推动油价走高。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;　&lt;/p&gt;
-&lt;div class="img_wrapper"&gt;&lt;img src="https://n.sinaimg.cn/finance/transform/59/w550h309/20261231/40d3-a701ff35a5195250d5e488b8d4c144a7.png" alt="" referrerpolicy="no-referrer"&gt;&lt;span class="img_descr"&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;p&gt;　周四油价跳涨。此前，《纽约时报》报道称，美国总统唐纳德・特朗普正在考虑对伊朗发动新一轮大规模打击。&lt;/p&gt;
-&lt;p&gt;　　截至美国东部时间凌晨 2：30，全球基准的近月布伦特原油期货上涨 4.3%，报每桶 87.88 美元；美国 WTI 原油期货上涨 4.4%，报每桶 79.75 美元。&lt;/p&gt;
-&lt;p&gt;　　《纽约时报》周三晚间援引美国和以色列官员的消息报道称，在结束与伊朗长达 10 个月战争的外交谈判陷入僵局之际，总统正在认真考虑恢复大规模军事行动。&lt;/p&gt;
-&lt;p&gt;　　报道称，特朗普尚未作出最终决定，所考虑计划的实施时间和规模仍不明确。&lt;/p&gt;
-&lt;p&gt;　　白宫、五角大楼和伊朗政府均未立即回应置评请求。&lt;/p&gt;
-&lt;p&gt;　　伊朗外交部长阿巴斯・阿拉格齐周四在 Telgram 上发文称：&lt;strong&gt;“伊朗不是一个可以被威胁压垮、被迫屈服的国家。”&lt;/strong&gt; 他补充道：&lt;strong&gt;“不要威胁我们。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　特朗普政府此前曾在多种情况下考虑恢复对伊朗的打击，但近几个月已将策略转向对德黑兰施加高强度经济压力。&lt;/p&gt;
-&lt;p&gt;　　不过，途经霍尔木兹海峡的船只仍持续遭到袭击。阿拉格齐在 12 月 24 日接受欧洲新闻台采访时表示：&lt;strong&gt;“任何制裁、任何压力都无法迫使我们投降。”&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;　　特朗普在 12 月早些时候对记者表示，他与以色列新任总理加迪・艾森科特对伊朗 “没有立即采取军事行动的计划”。但不到两周前，他曾表示美国 “可能采取攻势，直接把一切了结”。&lt;/p&gt;
-&lt;p&gt;　　油价已较 2026 年高点大幅回落，当时布伦特和 WTI 期货均远高于每桶 100 美元。但由于霍尔木兹海峡的封锁和船只遇袭造成供应受限，油价全年仍录得大幅上涨。&lt;/p&gt;
-&lt;p&gt;　　布伦特原油有望在 2026 年上涨 44%，创下 2021 年以来最大年度涨幅；WTI 原油预计全年上涨 39%，同样有望创下五年来最大年度涨幅。&lt;/p&gt;
-&lt;p&gt;　　周一，美军对古巴实施了特朗普所称的 “精确打击”。特朗普称，此次打击针对的是一个无人机和导弹项目。今年 1 月，美国对委内瑞拉实施 “大规模打击”，并抓获该国总统尼古拉斯・马杜罗及其妻子。&lt;/p&gt;&lt;!-- news_keyword_pub,usstock, --&gt;
-
-
-
-
-
-
-
-&lt;!-- 正文下iframe --&gt;
-
-
-&lt;!-- 正文下iframe --&gt;
-
-&lt;!-- 总声明--&gt;
-
-
-
-
-
-
-
-
-
-
-
-&lt;!-- 总声明--&gt;
-
-&lt;!-- 文末二维码 start --&gt;
-
-
-            &lt;!-- 文末二维码 start --&gt;
-            &lt;style&gt;
-            .appendQr_wrap{border:1px solid #E6E6E6;padding:8px;}
-            .appendQr_normal{float:left;}
-            .appendQr_normal img{width:100px;}
-            .appendQr_normal_txt{float:left;font-size:20px;line-height:100px;padding-left:20px;color:#333;}
-            &lt;/style&gt;
-            
-            &lt;!-- 文末二维码 start --&gt;
-
-            &lt;!-- 文末二维码 start --&gt;
-
-&lt;!-- 编辑姓名及工作代码 --&gt;
-
-&lt;p class="article-editor"&gt;责任编辑：郭明煜 &lt;/p&gt;
-&lt;!-- 编辑姓名及工作代码--&gt;
-
-</description><link>https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4657703.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzqia4657703.shtml</guid><pubDate>Thu, 31 Dec 2026 09:27:29 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item></channel></rss>
+</description><link>https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0760793.shtml</link><guid isPermaLink="false">https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafey0760793.shtml</guid><pubDate>Thu, 31 Dec 2026 16:37:50 GMT</pubDate><dc:creator>环球市场播报</dc:creator></item></channel></rss>

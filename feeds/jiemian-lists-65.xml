@@ -1,5 +1,216 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jiemian-lists-65.xml" rel="self" type="application/rss+xml" /><description>界面新闻是中国具有影响力的原创财经新媒体，以财经、商业新闻为核心，布局近40个内容频道，旗下同时拥有正午故事、箭厂视频、歪楼等数个知名新媒体品牌。 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jiemian.com/favicon.ico</url><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link></image><lastBuildDate>Wed, 30 Dec 2026 23:26:20 GMT</lastBuildDate><ttl>60</ttl><item><title>从一片全国产晶圆到十万卡集群，国产GPU还要闯几关？</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/20261230/a9556c59486ddfa7716dc64b7b2d7427_a700x398.jpg" alt="图片来源：摩尔线程供图" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;在张建中看来，缩小中美AI算力差距，关键在于解决芯片供应问题。在张建中看来，缩小中美AI算力差距，关键在于解决芯片供应问题。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;徐美慧&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/jiemian-lists-65.xml" rel="self" type="application/rss+xml" /><description>界面新闻是中国具有影响力的原创财经新媒体，以财经、商业新闻为核心，布局近40个内容频道，旗下同时拥有正午故事、箭厂视频、歪楼等数个知名新媒体品牌。 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>zh</language><image><url>https://www.jiemian.com/favicon.ico</url><title>科技_界面新闻</title><link>https://www.jiemian.com/lists/65.html</link></image><lastBuildDate>Thu, 31 Dec 2026 03:50:34 GMT</lastBuildDate><ttl>60</ttl><item><title>【出海头条】AI加入战场后，中国公司如何在海外续写短剧故事？</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcgimgtoimg/yuan/20260315/177353904193159500_a700x398.png" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;中国团队曾经依靠成熟的产业链建立了一个完整的短剧生产体系。但在AI和行业发展周期碰撞时，从业者必须开始思考新的挑战。中国团队曾经依靠成熟的产业链建立了一个完整的短剧生产体系。但在AI和行业发展周期碰撞时，从业者必须开始思考新的挑战。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;佘晓晨&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;2026年2月，中文在线在内部召开了一场战略会议。会议的主题非常明确：要转型。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;推动公司做出这一决定的关键事件是Seedance 2.0的发布——在这之后，中文在线坚定了要追赶AI短剧产能的目标。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;几年之前，海外市场就掀起了一场由华人主导的短剧风暴。像中文在线这样的中国公司在海外短剧市场发挥着极其重要的角色。一些中国团队在海外推出短剧平台，更多团队在国内拍摄外语短剧，再将内容输送到海外。有从业者在一档视频播客表示，2023年底到2024年初，美国短剧市场中，95%的团队都由华人老板成立。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;但变化比从业者预期得还要快。AI短剧的暴增、更多国内公司的加入，让2026年的竞争变得更加激烈。一位从业者向界面新闻表示：“竞争比之前还夸张，虽然大家还是‘都不挣钱’。”&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;中国团队在短剧出海这件事上有先发优势，早期不仅输送了这一内容形式，也用他们擅长的“信息流投放”点燃了市场。但今天，挑战变得更加复杂。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;h3&gt;&lt;span&gt;&lt;span&gt;AI来了：产能大爆发&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;如果不是AI，Eddie很难想象，公司能靠几个人的规模，做出一部称得上“小爆款”的海外短剧。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;和很多入局者最初的设想一样，光影原力最开始也是看中了短剧市场的机会，想从国内开始做起。但在筹备的过程中，AI的发展让他们快速转向，决定投身于海外市场。今年4月，他们和麦芽传媒合作制作的短剧《One Move God Mode》在海外爆火，目前的播放量达到了12亿。15天、两个人，完成了整个制作过程。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;这是一个在真人实拍的时代难以想象的流程。动画制作师出身Eddie之前从来没有用过AI软件，也不做短剧，但制作的过程颠覆了他的认知。“真的很‘可怕’。原来用AI做人物的微表情，还不能做到真人演员的水平。现在只要提示词写得够细、够精准，演出来的微表情可能都超出一般的演员。”Eddie说。两个月之内，光影原力陆续招到了30个员工，开始筹备公司的海外自制剧和其他AIGC业务。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;相比国内，海外短剧市场的发展节奏相对缓慢，供给量更不像国内如此饱和，其中存在的巨大机会早已是共识。但直到AI技术有了巨大提升，大量从业者才开始入局。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;一位AI短剧负责人向界面新闻拆解了AI在制作环节提升的效率：团队最初制作一部70集、总时长约120分钟的作品，需要花费超过一个半月的时间；现在大约只需要两周。资金成本更是倍数级的降低。一位海外短剧公司负责人称，以大场面合成为例，以往，赛车、动作戏以前动辄数十万美元，现在演员只需要在绿幕前拍摄静态场面照片交给AI，节省的特效和实拍费用可能达到数万美元。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;以往大家选择东南亚市场，一部分是因为文化的相似性，另一部分也是因为成本。去年3月，南京一家短剧制作公司八点光线就开始思考如何布局海外市场，最终优先选择在东南亚市场试水。今年，八点光线开始布局美国市场。公司经理告诉界面新闻，在美国拍短剧的成本和门槛都会更高，但AI的出现让他们不再依赖线下拍摄。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;figure class="content-img-focus img-focus"&gt;&lt;img alt="" src="https://img.jiemian.com/101/original/vcg/20231120/1700463400718.png" referrerpolicy="no-referrer"&gt;
+&lt;figcaption&gt;图片来源：界面图库&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;在这批公司入局之前，几个国内的短剧公司已经在海外市场拿下半壁江山。他们的反应要比中小团队更早，也更加迅猛。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;2025年4月，中文在线推出海外短剧平台FlareFlow，又在2026年将用于海外短剧拍摄的横琴国际影视基地投入了运营。在海外短剧行业的变局时刻，中文在线一是让FlareFlow加速AI转型，二是把AI短剧生产与多渠道分发放在了更突出的位置。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;今年上半年，中文在线收紧了海外真人实拍的项目。中文在线战略总经理马韬告诉界面新闻，今年他们做AI短剧的月产能达到了200部到300部，年产能达到了3000部。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;昆仑万维也是国内最早一批做短剧出海的公司之一，在海外运营了两个短剧平台，分别采用付费和免费模式。昆仑万维董事长兼CEO方汉向界面新闻表示，在AI工具的辅助下，目前昆仑万维的短剧业务比原本的产能翻了10倍。2026年7月，短剧平台月度上新的剧集中，超90%内容已经为AI生成。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;AI扩充的不仅是产能，还有题材。过去真人实拍的成本较高，制作方往往优先选择霸总、甜宠、豪门等相对容易控制制作成本的题材，修仙、奇幻等需要复杂场景和视觉特效的内容则较难尝试。“以前拍‘霸总’和拍‘修仙’的成本肯定不一样，现在用AI制作，两者的成本差别就没那么大了。想拍什么题材，都有了更多尝试的空间。”马韬说。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;h3&gt;&lt;span&gt;&lt;span&gt;继续流向渠道的钱&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;产量的提升只是变化的开始。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;因为高昂的拍摄成本，很长一段时间里，海外短剧平台处于“供不应求”的状态，而产能问题解决之后，用户数据也变得更好看了。方汉在接受界面新闻采访时表示，AI短剧的制作成本约为真人短剧的1/20。而随着内容供给增加，平台的用户留存和付费数据也出现了爆发式的增长。据SensorTower数据，2026年前三季度，昆仑万维海外短剧的MAU（月活跃用户数）排名第一。2026年三季报显示，昆仑万维短剧业务的单月流水已接近1亿美元。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;但在所有平台的产能都上升时，针对用户的又一轮争抢也同步开启。多位从业者告诉界面新闻，今年海外短剧市场最大的变化是，渠道的重要性再次提升。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;TikTok的全面下场是一个关键的节点。去年，Tiktok已经推出短剧平台，进行小范围的业务试水。直到今年2月，TikTok全面开放短剧内容合作，除了推出短剧板块，提供最高20倍额外激励系数的收益支持。一位在年初入局北美市场的短剧公司负责人告诉界面新闻，半年时间里，他们在TikTok上的业务量上涨了三倍。在不错的扶持下，更多团队被召唤了进来。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;但投流成本的攀升还在继续。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;短剧进入大众视野的第一步是流量投放，这极度依赖平台在各大社交媒体等分发渠道的流量采买。点点数据发布的《2026中国短剧出海市场研究报告》显示，买量投流已占短剧出海总成本的50%，北美市场单用户获取成本达5.28美元。方汉称，当下他们已经能够看得出来，在北美这样的“兵家必争之地”，短剧的获客成本已经在上升。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;为了不让自己陷入被动的境地，海外短剧平台已经开始转变商业模式。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;今年下半年，中文在线改变了旗下平台FlareFlow的定位。FlareFlow上线时的定位是北美地区的真人短剧平台。2月以来，FlareFlow已经成为以AI短剧为主要增量的海外分发平台，给更多短剧内容做发行。这种转变一方面能让自制内容有更为可控的出口，另一方面也能找到更多确定性的机会。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;财务数据直接地反映了这一举措的效果。中文在线财报显示，FlareFlow2025年全年收入约3.5亿元、净亏损超4.7亿元；2026年上半年单体收入2.53亿元、净利润1.52亿元，二季度实现月度经营性盈亏平衡。“如果按照过去只用APP端的渠道来发布短剧的话，可能大家还是会在卷，盈利会比较困难，出路还是在多元化的渠道增长。”马韬告诉界面新闻。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;对于内容制作方来说，风向的变化同样指引他们作出调整。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;Eddie告诉界面新闻，今年以来，承制方收到的报价已经从一分钟几千块降到了一分钟后三四百，但制作要求没有变化，交付时间也不断压缩。光影原力设立在上海，人力成本高昂，希望合作的项目又是精品类型，如果短剧平台给出的价格越来越低，公司最终的结果只能是微薄的利润。今年6月，公司决定不再做承制项目，彻底转向自制——至少能自己把控制作和发行，有赢的可能性。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;海外短剧市场来到了这样一个阶段：头部短剧平台需要考虑利润问题。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;根据第三方机构Sensor Tower发布的数据，2026年前三季度，ReelShort、DramaBox、PineDrama等8款短剧App在美国市场的月活跃用户同比增长93%，下载量增长35%。与此同时，这些App的应用内净收入连续三个季度同比下滑，分别下降7%、33%和28%。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;一位短剧从业者分析称，在海外短剧市场，头部、中部剧能够较好地实现回本、覆盖投放与制作成本，但剩下的短剧都有提升空间。市场的基本逻辑是用盈利项目的收益抵消多数项目的亏损。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;目前，头部海外短剧平台都开始在APP之外做渠道分发，包括各类海外社交媒体。商业模式也开始更加多元。马韬总结称，过去，头部平台主要依靠IAP（应用内购）获得收入，如今则逐渐采用混合变现模式，除用户付费解锁剧集外，还会通过IAA（应用内广告）、版权合作等方式拓展收入来源。与此同时，平台的营收来源也开始向上游延伸，承接一些品牌定制内容项目。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;在没有“一家独大”局面的海外短剧市场，AI的到来加速了行业的洗牌。方汉认为，目前海外&lt;/span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;的流量成本还没有到不可接受的地步，但“窗口期也只有两到三年”，甚至更快。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;h3&gt;&lt;span&gt;&lt;span&gt;重新寻找优势&lt;/span&gt;&lt;/span&gt;&lt;/h3&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;中国团队曾经依靠成熟的产业链建立了一个完整的短剧生产体系。但在AI和行业发展周期碰撞时，从业者必须开始思考新的挑战。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;一方面，AI进一步降低了内容生产的门槛，过去需要真实场地和演员完成的工作，通过AI工具，可以在更短时间内实现。另一方面，海外本土制作公司也开始进入市场。美国洛杉矶的专业短剧摄影棚持续扩建，NBC环球、福克斯等传统影视公司也开始布局竖屏内容。根据DataEye研究院数据，2026年上半年，已经有10款本土短剧App进入海外收入榜TOP50，其中4款进入TOP20。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;与中国市场相比，海外影视行业对AI的态度更加谨慎，尤其是演员工会、编剧工会等传统行业组织，具有较强的话语权。马韬表示，这是海外市场存在的挑战之一。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;另一个值得警惕的问题是AI带来的内容供给过剩。过去真人拍摄需要遵循一定的制作流程和行业标准，现在一些团队为了追求速度，开始用AI批量生产内容，容易出现劣币驱逐良币的现象。马韬认为，短剧虽然是一种工业化程度较高的内容产品，但最终仍然需要创作者与用户建立连接。“短剧呼唤的仍然是持之以恒式的创作英雄，而不是血汗工厂。”&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;新入局的制作团队已经意识到了精品化的必然趋势，甚至想要找到“短剧”之外的机会。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;Eddie观察到，海外短剧市场早期也是走下沉、短平快的路线，但如今开始出现向中长剧延伸的趋势，制作方希望通过更完整的故事吸引更广泛的受众。今年7月，他参与制作的《黑日》（译作《Eclipse》，尝试将短剧的叙事节奏与更长的单集时长结合起来。前几集控制在10分钟左右，随着剧情推进逐渐拉长，最后一集达到40分钟。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;figure class="content-img-focus img-focus"&gt;&lt;img alt="" src="https://img.jiemian.com/101/original/20261230/179863036128021100.jpg" referrerpolicy="no-referrer"&gt;
+&lt;figcaption&gt;《黑日》截图&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;与此同时，团队又将这部作品拆分为每集5分钟以内的版本，在NetShort上进行自然流量测试。Eddie表示，在没有额外投流的情况下，作品在欧美和北美市场获得了数百万播放量，目前已经有多个海外平台表达了采购意向。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;在他看来，这反映出海外平台对内容形态的需求正发生变化。短剧不一定要局限于过去一两分钟一集的形式，随着市场发展，制作方也开始尝试在保留短剧叙事节奏的同时，容纳更完整的故事和更长的观看时间。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;Eddie的判断是，海外短剧市场可能会经历与国内类似的发展过程。当越来越多公司以三到五天一部剧的速度推出内容，快速生产、快速投放的模式仍然能够获得一定市场空间，但用户也可能逐渐产生审美疲劳。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;技术带来发挥更大空间的同时，也放大了同质化的现象。根据DateEye发布的2026年Q1的海外AI剧/漫剧素材榜TOP20，情感题材占比达55%，系统、黑帮、逆袭紧随其后，另外还有伦理、狼人、诡异等标签上榜。其中，西幻/神话类题材在2026年迎来规模化爆发，在多个榜单中，类似的题材频频出现。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;不过，对于中国团队的竞争力，马韬的看法相对乐观。他认为，部分传统影视团队进入短剧赛道时，容易将短剧理解为一种缩短时长的影视作品，但短剧实际上是网文与短视频的结合，既需要网文式的情节推进，也需要短视频对用户注意力的把握。影视行业的专业制作经验固然有价值，却不意味着可以直接复用到短剧生产中。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;中文在线此前也曾尝试引入大量影视从业人员、明星和成熟IP，甚至与韩国团队合作，但最终没有取得预期效果。在马韬看来，影视行业的专业制作经验固然有价值，却不意味着可以直接复用到短剧生产中。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;方汉也认为，目前非中国制作体系的海外短剧供给已经开始出现，但在制作速度和爆款率上，与国内厂商相比仍有差距。人才就是一个典型的影响因素：海外本土制作人才尚未充分培养出来，尤其是AI短剧制作人才，仍需要时间积累。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;从国内短剧的发展历程来看，快速增长往往伴随着一轮又一轮的行业洗牌。海外市场的剧情可能有所不同，但对于仍在寻找增长空间的中国团队来说，这绝对不再是一个有关“复制”的故事了。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15505872.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15505872.html</guid><pubDate>Thu, 31 Dec 2026 03:43:01 GMT</pubDate><dc:creator>佘晓晨</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/yuan/20260315/177353904193159500_a318x239.png" type="image/png" /><category>硬科技</category></item><item><title>一边租算力一边“偷师”？SpaceX被曝用Claude训练Grok</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260826/178775496725113800_a700x398.png" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;在Anthropic高管提出交涉后，SpaceX叫停了涉及数百名工作人员的上述训练项目。在Anthropic高管提出交涉后，SpaceX叫停了涉及数百名工作人员的上述训练项目。&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;SpaceX与Anthropic在算力合作之外，正因模型使用权限及竞争边界产生新的分歧。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;据财联社报道，马斯克旗下太空探索公司SpaceX一边向美国AI公司Anthropic出租算力，一边被曝秘密利用对方的Claude模型训练自家聊天机器人Grok。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;消息传出后，12月30日周三美股早盘时段，市场交易情绪快速反应。SpaceX股价盘中跌幅迅速扩大，午盘刷新日低时跌超4%；此前早盘曾涨逾1.6%的特斯拉，受关联事件情绪传导影响盘中短暂小幅转跌，随后快速收回失地；Anthropic股价在早盘几度小幅转跌后，跌幅很快收窄，未到午盘便由跌转涨并持续保持上行态势。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;截至当日收盘，三家公司股价最终分化明显：SpaceX收跌超2%，特斯拉收涨逾0.8%，Anthropic收涨约2%。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;财联社援引媒体当地时间12月30日的报道称，SpaceX工程师曾秘密利用Anthropic旗下的Claude模型训练自家聊天机器人Grok。在Anthropic高管提出交涉后，SpaceX叫停了涉及数百名工作人员的上述训练项目。SpaceX和特斯拉的工程师也一度失去了对Anthropic模型的访问权限。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;报道指出，SpaceX和特斯拉的工程师高度依赖Claude等AI工具协助完成日常工作及编程任务。知情人士透露，一年多来，SpaceX的工程师及数据标注人员一直在比较Grok与Anthropic模型生成的回答，有时甚至会将后者的回答直接上传至Grok。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;根据Anthropic公布的商业服务条款，未经明确许可，客户不得利用其服务训练具有竞争关系的AI模型。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;这并非双方首次围绕访问权限发生分歧。据报道，今年1月，Anthropic曾切断马斯克旗下AI团队对其工具的访问权限。部分工程师随后被指改用个人账户，账户遭停用后又借助Blackbox AI等第三方服务继续访问相关模型。今年4月，双方关系一度缓和，SpaceX同意向Anthropic出租算力，许多SpaceX工程师同月恢复模型访问权限。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;不过，合作并未消除围绕模型输出的担忧。今年10月，马斯克宣布Grok Bot将根据任务选用表现最佳的模型，其中包括Claude。Claude随后成为支撑Grok Bot运行的主要模型之一。不到一个月后，Anthropic高管向SpaceX表达担忧，认为相关安排可能使SpaceX获得Claude完成任务的详细记录，并据此改进自家模型。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;与上述争议并行的是，SpaceX与Anthropic存在大额算力合作。Anthropic今年11月披露的招股书显示，该公司与SpaceX旗下全资子公司达成的多项算力协议涉及最高1205亿美元的支出。按照协议，全部算力交付后，Anthropic每月需支付约31亿美元。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;公开资料显示，Anthropic是一家2021年成立的人工智能研究与商业公司，由一批前OpenAI核心成员创立，核心团队包括Dario Amodei、Daniela Amodei等人。Claude是Anthropic推出的全系列大语言模型及配套AI产品的统称，相当于Anthropic的核心产品线和对外服务载体。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15508652.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15508652.html</guid><pubDate>Thu, 31 Dec 2026 02:34:14 GMT</pubDate><dc:creator>江怡曼JYM</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260826/178775496725113800_a318x239.png" type="image/png" /><category>硬科技</category></item><item><title>美的集团两名副总裁同日离任，三位业务骨干接棒</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/20261231/179867949176527000_a700x398.jpg" alt="图片来源：视觉中国" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;三名新任公司副总裁都在美的集团工作多年，此前都具有管理具体业务的经验。三名新任公司副总裁都在美的集团工作多年，此前都具有管理具体业务的经验。&lt;/p&gt;&lt;p&gt;12月30日晚，美的集团（000333.SZ）发布多个高管人事变动公告，王金亮、顾炎民两名副总裁离任，离任于2026年12月30日生效，二位副总裁原定任期均至第五届董事会届满之日。&lt;/p&gt;
+
+&lt;p&gt;据公告，&lt;span&gt;公司于近日收到公司副总裁王金亮的书面离任报告，因个人原因申请辞去副总裁职务。离任后不再在公司担任其他职务。截至本公告披露日，王金亮持有公司股份378000股，所持股份将继续按照《深圳证券交易所股票上市规则》《深圳证券交易所上市公司自律监管指引第18号——股东及董事、高级管理人员减持股份》等法律法规及规范性文件的有关规定进行管理。王金亮不存在未履行完毕的公开承诺事项，并将按照公司相关规定做好工作交接，上述离任不会影响公司的正常经营。&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;另一份高管离任公告显示，公司于近日收到公司副总裁顾炎民的书面工作调整安排报告，因工作调整原因不再担任副总裁职务。离任后，顾炎民仍担任公司执行董事职务。截至本公告披露日，顾炎民先生未持有公司股份。顾炎民先生不存在未履行完毕的公开承诺事项，并将按照公司相关规定做好工作交接，上述离任不会影响公司的正常经营。&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;同期，美的发布第五届董事会第二十二次会议决议公告，&lt;/span&gt;美的集团第五届董事会第二十二次会议以通讯表决方式召开，经总裁方洪波提名，董事会全票通过议案，聘任曹志杰、肖毅、付鉴为公司副总裁，任期与本届董事会保持一致。&lt;/p&gt;
+
+&lt;p&gt;三名新任公司副总裁都在美的集团工作多年，此前都具有管理具体业务的经验。&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;曹志杰现年48岁，具有硕士学位，2000年加入本公司，曾任公司工业技术事业部副总裁、空压产品公司总经理、冰箱事业部总裁，现任本公司家用空调事业部总裁，目前持有公司股票87600股。&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;肖毅现年44岁，具有硕士学位，2005年加入本公司，曾任公司洗衣机事业部海外营销公司总经理、集团总裁办联席总监，现任本公司洗衣机事业部总裁，目前本人未持有公司股票。&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;付鉴现年44岁，具有硕士学位，2004年加入本公司，曾任美的开利巴西子公司副总经理、美的国际业务区域总经理、美的国际副总裁兼美洲区域总裁，现任本公司美的国际事业部总裁，目前本人未持有公司股票。&lt;/span&gt;&lt;/p&gt;
+
+&lt;p&gt;此次高管人事变动，美的公告没有给出更多解释性说明，但从调整结果看，属于新老交替、管理层年轻化，推进公司战略落地的配套调整。&lt;/p&gt;
+
+&lt;p&gt;&lt;span&gt;此次离任的两位副总裁&lt;/span&gt;王金亮、顾炎民，都是长期在美的任职的老将，深耕国内营销、海外战略、机器人自动化等板块，据公告和此前公开信息显示两人现年都已在60岁左右。新聘任的曹志杰、肖毅、付鉴均为内部成长起来的一线事业部负责人，分别执掌空调、洗衣机、国际业务，年龄都在40多岁，属于业务一线骨干进入集团高管层。&lt;/p&gt;
+
+&lt;p&gt;美的近年持续推进渠道零售转型、海外品牌出海、机器人与工业技术等第二曲线投入。本次人事同步落地，相当于把核心业务操盘手放到副总裁岗位，让集团高管层更贴近一线业务，缩短决策链条。&lt;/p&gt;
+
+&lt;p&gt;财报显示，公司2026年前三季度实现营业收入3673.65亿元，同比增长1.19%，归母净利润413.93亿元，同比增长9.27%。业务板块方面，前三季度楼宇科技收入309 亿元，增长10%；机器人与自动化收入249亿元，增长10%；工业技术收入183 亿元，下降13%。&lt;/p&gt;
+
+&lt;p&gt;据美的投资者交流材料披露，公司2026年上半年，OBM（自主品牌制造） 业务收入已达到智能家居业务海外收入的50%以上，2026年第三季度，公司海外 OBM业务收入同比增长超过20%。&lt;/p&gt;
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15508009.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15508009.html</guid><pubDate>Thu, 31 Dec 2026 02:30:34 GMT</pubDate><dc:creator>沈霄戈</dc:creator><enclosure url="https://img.jiemian.com/101/original/20261231/179867949176527000_a318x239.jpg" type="image/jpeg" /><category>家电圈</category></item><item><title>AI早报 | 马斯克等五家美国科技企业CEO将出席国会听证会；美国联邦调查局调查谷歌Gemini模型代码失窃事件</title><description>&lt;p&gt;豆包工作上线创作入口；Seedance ARR近45亿美元？字节跳动回应。豆包工作上线创作入口；Seedance ARR近45亿美元？字节跳动回应。&lt;/p&gt;&lt;h3&gt;马斯克、奥尔特曼等五家美国科技企业CEO将出席国会听证会，接受AI安全质询&lt;/h3&gt;
+
+&lt;p&gt;当地时间12月29日消息，SpaceX首席执行官埃隆·马斯克、OpenAI首席执行官萨姆·奥尔特曼、Anthropic首席执行官达里奥·阿莫代伊、Meta首席执行官马克·扎克伯格及谷歌母公司Alphabet首席执行官桑达尔·皮查伊已同意于明年2月9日出席美国众议院能源与商务委员会听证会，就各自企业的人工智能技术安全问题作证。委员会发言人表示，五人均自愿同意出席，无需传唤。&lt;/p&gt;
+
+&lt;h3&gt;Seedance ARR近45亿美元？字节跳动回应&lt;/h3&gt;
+
+&lt;p&gt;据第一财经，12月30日，字节跳动方面表示，字节最近获得的国产算力没有用于Seedance的推理。Seedance推理主要由老旧型号芯片完成。另外，关于Seedance ARR（年化收入）接近45亿美元的信息完全错误，与实际差距较大。&lt;/p&gt;
+
+&lt;h3&gt;豆包工作上线创作入口&lt;/h3&gt;
+
+&lt;p&gt;12月30日，豆包工作正式上线“创作”入口，面向电商带货、社媒营销、品牌视觉等专业场景，提供多种创作模板和效果示例。用户无需编写专业复杂的提示词，通过简单点选即可批量生成图片，还可根据需要自主选择生成模型、图片比例、视频时长等。&lt;/p&gt;
+
+&lt;h3&gt;华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来&lt;/h3&gt;
+
+&lt;p&gt;&lt;span&gt;12月30日，华为轮值董事长徐直军发表2027年新年致辞，表示&lt;span&gt;2027年是迈向发展的关键一年，我们要进一步战略聚焦，稳步前进，持续激活组织和队伍，实现高质量发展。&lt;/span&gt;&lt;/span&gt;其中提到，&lt;span&gt;&lt;span&gt;把有限资源投入到构筑&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来。同时，各产业都要面向&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;AI&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;时代提升竞争力，抓住智能化机会。&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;联接产业要抓住&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;AI&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;带动数据中心网络建设的机会，终端要追求&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;AI&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;体验领先，&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;AIDC&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;供电解决方案部要构筑AIDC供电解决方案竞争力，云计算要将可获取的算力资源转换为价值。我们要以商业价值和市场需求为导向，加强战略聚焦和商业闭环，该投入的投足，该收缩的收缩，该关闭的关闭。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
+
+&lt;h3&gt;美国联邦调查局据报调查谷歌Gemini模型代码失窃事件&lt;/h3&gt;
+
+&lt;p&gt;12月30日消息，据报道，&lt;span&gt;美国联邦调查局（FBI）正在调查谷歌两款先进Gemini人工智能模型代码遭窃事件。谷歌已向FBI报告此次入侵，并配合联邦调查人员开展调查。此次网络攻击发生于12月24日至25日，黑客侵入谷歌托管Gemini 4 Hydrogen和Gemini 4 Carbon模型的测试环境，获取了模型代码副本。调查人员目前重点关注黑客是否还获取了模型权重，即决定模型智能水平和能力的数值参数。&lt;/span&gt;&lt;/p&gt;
+
+&lt;h3&gt;甲骨文拟向博通借款157亿美元采购OpenAI定制芯片&lt;/h3&gt;
+
+&lt;p&gt;12月29日，据报道，甲骨文已安排向博通借款至多157亿美元，用于采购OpenAI定制设计的数据中心芯片Jalapeño。甲骨文或将直接拥有该批芯片并出租给OpenAI，总采购金额可能超过上述贷款规模。此外，甲骨文与英伟达曾就为OpenAI融资采购额外芯片进行单独磋商，但双方在融资结构上存在分歧，目前谈判进展尚不明确。Jalapeño是OpenAI与博通联合研发的大语言模型推理芯片，于2026年6月发布。&lt;/p&gt;
+
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15506818.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15506818.html</guid><pubDate>Thu, 31 Dec 2026 00:15:00 GMT</pubDate><dc:creator>沈霄戈</dc:creator><enclosure url="https://img.jiemian.com/101/original/20250422/174533626864700100_a318x239.jpg" type="image/jpeg" /><category>硬科技</category></item><item><title>科技早报 | 华为2026年销售收入预计超1万亿元；京沪市场监管部门联合约谈三大外卖平台</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/20250908/175734158353578900_a700x398.jpg" alt="界面新闻制图" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;SK海力士将向阿斯麦采购65.3亿欧元DUV设备；王兴兴近一周成立三家新公司；抖音电商：2026年超10万商家店播成交同比增长500%。SK海力士将向阿斯麦采购65.3亿欧元DUV设备；王兴兴近一周成立三家新公司；抖音电商：2026年超10万商家店播成交同比增长500%。&lt;/p&gt;&lt;h3&gt;华为徐直军：2026年销售收入预计超过1万亿元&lt;/h3&gt;
+
+&lt;p&gt;12月30日，华为轮值董事长徐直军发表2027年新年致辞，表示2026年销售收入预计超过1万亿元人民币，创历史新高。其中提到，公司助力运营商建成60万个5G-A站点，为1.8亿用户带来极速体验；昇腾950系列产品开始规模服务互联网企业和模型公司，为大模型训练与推理应用提供强劲的算力支撑；在金融、公共事业、制造、电力等行业，发展CANN等开发者生态，将AI技术与行业场景深度融合；鸿蒙手机及平板/PC设备数超过1亿台，跨越生态发展的规模临界点；基于六年实践探索，我们总结出芯片设计“韬定律”，为产品竞争力提供支撑，也为产业演进提供了新的路径。&lt;/p&gt;
+
+&lt;h3&gt;京沪市场监管部门联合约谈美团外卖、淘宝闪购、京东外卖&lt;/h3&gt;
+
+&lt;p&gt;12月30日，据“北京市场监管”微信公众号消息，为推动外卖平台以案促治，维护外卖商家自主经营权，2026年12月29日，北京市市场监督管理局、上海市市场监督管理局联合约谈美团外卖、淘宝闪购、京东外卖等三家全国主要外卖平台，通报案件基本情况，提出明确整改要求：一是针对案件查实的违法行为，立即深入整改；二是举一反三，抵制“内卷式”竞争，梳理外卖业务相关协议、规则和技术手段，在经营授权、商品定价、促销参与、收费结算、数据保护等方面明确具体保障举措，完善合规管理体系，加强内部员工行为管理，充分尊重平台内经营者自主经营权。&lt;/p&gt;
+
+&lt;p&gt;三家外卖平台负责人表示，平台高度重视平台内经营者自主经营权，严格落实本次约谈提出的合规要求，共同承诺《外卖平台保障平台内经营者自主经营权益12项措施》（见附件），主动公开整改情况，接受公众监督。&lt;/p&gt;
+
+&lt;p&gt;下一步，京沪市场监管部门将加强协同，对外卖平台加大政策宣贯和典型案例引导力度，推动平台健全长效合规机制，推动餐饮外卖行业公平竞争、规范有序、健康发展，营造良好的行业生态。&lt;/p&gt;
+
+&lt;h3&gt;SK海力士将向阿斯麦采购65.3亿欧元DUV设备&lt;/h3&gt;
+
+&lt;p&gt;12月30日，一份监管文件显示，SK海力士计划向阿斯麦（ASML）采购DUV光刻设备，总金额约为65.3亿欧元，以支持其存储芯片生产。&lt;/p&gt;
+
+&lt;p&gt;设备将在两年内分批采购，并根据每台设备的交付情况分期付款；预计最终交付将于2028年12月31日前完成。&lt;/p&gt;
+
+&lt;h3&gt;王兴兴近一周成立三家新公司&lt;/h3&gt;
+
+&lt;p&gt;天眼查App显示，近日，上海长昇科技有限公司成立，法定代表人为闻均飞，注册资本100万人民币，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等。股东信息显示，该公司由芯灵创新（上海）企业管理咨询合伙企业（有限合伙）、芯生创新（上海）企业管理咨询合伙企业（有限合伙）共同持股。值得一提的是，上述两家合伙企业的成立时间分别是2026年12月24日、2026年12月23日，实际控制人均为宇树科技创始人王兴兴。&lt;/p&gt;
+
+&lt;h3&gt;抖音电商：2026年超10万商家店播成交同比增长500%&lt;/h3&gt;
+
+&lt;p&gt;12月30日，抖音电商发布的《2026抖音电商数据报告》显示，2026年，粉丝量在100万以下的中小达人贡献了达人带货成交额的近85%。超过124万名达人的带货成交额同比增长100%，其中超97万名达人增幅达到200%以上。&lt;/p&gt;
+
+&lt;p&gt;报告显示，过去一年，超16万商家成交额实现了从零到百万元的跨越，超3万个单品成交额在千万元以上；近15万新入驻商家在年内便突破百万门槛，超1.7万新商家成交额从百万增长至千万，近2万新商家店播成交额超百万元，超10万商家的店播成交额同比增长500%。&lt;/p&gt;
+
+&lt;h3&gt;美的集团：顾炎民因工作调整原因不再担任副总裁职务&lt;/h3&gt;
+
+&lt;p&gt;美的集团12月30日公告，公司于近日收到副总裁顾炎民的书面工作调整安排报告，顾炎民因工作调整原因不再担任副总裁职务。顾炎民担任公司副总裁的原定任期为公司第五届董事会届满之日。离任后，顾炎民仍担任公司执行董事职务。顾炎民的副总裁职务离任自2026年12月30日起生效。&lt;/p&gt;
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15507204.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15507204.html</guid><pubDate>Thu, 31 Dec 2026 00:05:00 GMT</pubDate><dc:creator>宋佳楠</dc:creator><enclosure url="https://img.jiemian.com/101/original/20250908/175734158353578900_a318x239.jpg" type="image/jpeg" /><category>科技早报</category></item><item><title>从一片全国产晶圆到十万卡集群，国产GPU还要闯几关？</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/20261230/a9556c59486ddfa7716dc64b7b2d7427_a700x398.jpg" alt="图片来源：摩尔线程供图" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;在张建中看来，缩小中美AI算力差距，关键在于解决芯片供应问题。在张建中看来，缩小中美AI算力差距，关键在于解决芯片供应问题。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;徐美慧&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
 
 &lt;p&gt;三年前，摩尔线程启动了一项名为“庐山”的工程。三年后，摩尔线程创始人、董事长兼CEO张建中在台上举起了这项工程生产的第一片全国产化晶圆。&lt;/p&gt;
 
@@ -28,7 +239,7 @@
 &lt;p&gt;而这次，摩尔线程宣布全国产化“庐山”工程，贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，打通先进算力全链条国产化。&lt;/p&gt;
 
 &lt;figure class="video-focus"&gt;
-&lt;video controls="controls" preload="none" poster="https://img.jiemian.com/101/original/20261229/179853430783979000.png" src="https://v.jiemian.com/74/38/743801f0c246d7ff0a659d5494ea4c7b_3072.mp4?sign=9ebbf16f089e791abf132acc37be8497&amp;amp;t=6b35abd3" style="height:auto; width:100%" vid="320730" webkit-playsinline=""&gt;&amp;nbsp;&lt;/video&gt;
+&lt;video controls="controls" preload="none" poster="https://img.jiemian.com/101/original/20261229/179853430783979000.png" src="https://v.jiemian.com/74/38/743801f0c246d7ff0a659d5494ea4c7b_3072.mp4?sign=a78a8c1abf61e80da2b8ef8a573f6058&amp;amp;t=6b35e9cb" style="height:auto; width:100%" vid="320730" webkit-playsinline=""&gt;&amp;nbsp;&lt;/video&gt;
 &lt;/figure&gt;
 
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;
@@ -199,175 +410,4 @@
 &lt;p&gt;&lt;span&gt;&lt;span&gt;尽管同台竞争在所难免，头部AI视频平台依然在加快涌向办公桌面。在个人娱乐端付费尚未成熟、短剧存量竞争又不断加剧的阶段，切入企业日常工作流是一条更务实的变现路径。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;span&gt;&lt;span&gt;瑞瑞尔常拿早年的电视广告来类比AI视频的走向，如今的观众早已不在意电脑特效的存在，只看重短片最终传递的内容。等到技术的新鲜感褪去，在办公桌前随手做条视频，或许也会像今天写份文档一样平常。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15505039.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15505039.html</guid><pubDate>Wed, 30 Dec 2026 08:07:10 GMT</pubDate><dc:creator>陆柯言</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/yuan/20260919/178980948653167900_a318x239.png" type="image/png" /><category>硬科技</category></item><item><title>坚果手机宣布云相册将停服，距最后一款产品发布已六年</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20251111/176282514068869000_a700x398.jpg" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;这一消息迅速引发大量老用户关注。这一消息迅速引发大量老用户关注。&lt;/p&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;沉寂已久的坚果手机，因一则服务停服公告重新引发关注。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;近日，&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;坚果手机官方发布公告，宣布因业务调整，欢喜云旗下云相册服务将于2027年3月29日正式停止服务。这一消息迅速引发大量老用户关注&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;img alt="" class="img-focus" src="https://img.jiemian.com/101/original/20261230/17986157246745600.png" referrerpolicy="no-referrer"&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;官方提醒，曾开启云相册功能的用户，即使已经更换手机，也应及时登录查看并取回照片。2027年6月27日，照片取回通道将正式关闭，此后相关数据将面临删除或匿名化处理，法律法规另有要求的除外。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;公开信息显示，欢喜云早年主要为锤子及坚果手机用户提供相册、联系人、便签等数据同步服务。此次停止服务的仅为云相册功能，并非欢喜云所有服务，手机本地相册及其他基础功能也不在此次调整范围内。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;有老用户感慨，没想到多年后还能再次看到坚果手机的消息。有用户调侃：“还以为要发新的手机。”也有用户表示，自己的老款坚果手机至今仍在使用，“依然不卡”。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;据了解，这&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;距离最后一款坚果手机产品发布，已经过去6年时间。坚果手机最后一款产品是2020年10月20日发布的坚果R2。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;回顾坚果手机的发展历程，2015年8月，罗永浩在上海发布首款坚果手机，产品售价899元起，定位千元机市场，面向年轻用户群体。同年10月，锤子科技又推出文青版坚果手机，新增8款专属配色，进一步强化产品的差异化定位。此后该系列产品凭借差异化的系统交互设计，在国内手机市场积累了大量辨识度极高的用户群体。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;2018年5月15日，锤子科技在鸟巢举办发布会上正式宣布，旗下所有手机产品线统一整合到“坚果”品牌之下，原有的“锤子手机”中文品牌名称不再用于新机型，Smartisan作为英文品牌名继续保留。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;然而到了&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;2018年下半年，锤子科技的资金链问题彻底爆发，公司经营陷入前所未有的困境。当年12月，罗永浩卸任锤子科技董事长，仅保留执行董事职务&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;随后，&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;字节跳动完成对坚果手机团队和部分专利使用权的收购，原锤子科技坚果手机核心团队整体并入字节跳动，后续组建新石实验室，继续运营坚果手机相关业务。后续坚果手机先后推出坚果Pro 3、坚果R2等产品。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;不过，坚果R2发布后，坚果手机未能继续更新。2021年1月，字节跳动旗下硬件团队宣布业务调整，暂停坚果手机的研发工作。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;近年来&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;，&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;罗永浩&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;则&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;先后转战直播电商、A&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;I&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;创业等领域，早已脱离锤子科技的日常运营，&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;他&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;也多次公开表示自己已经彻底告别手机行业。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;此前，他曾在多次在公开活动中提到坚果手机，他在2025年底透露，即便品牌早已停止更新，当时仍然有超过百万台坚果旧手机保持日常活跃，大量老用户还在坚持使用当年的产品。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;今年&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;5月25日，天眼查工商信息显示，锤子科技旗下核心子公司锤子软件（北京）有限公司发生工商变更，锤子科技创始人罗永浩由该公司执行董事改任董事，这是罗永浩近年来又一次退出锤子系企业核心管理岗位&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;此前，&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;罗永浩&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;已经&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;陆续退出了多家锤子系子公司的法定代表人职务，本次变动是其进一步淡出锤子科技管理架构的最新动作。&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15505443.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15505443.html</guid><pubDate>Wed, 30 Dec 2026 07:45:45 GMT</pubDate><dc:creator>江怡曼JYM</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20251111/176282514068869000_a318x239.jpg" type="image/jpeg" /><category>消费电子</category></item><item><title>网友称“借3.5万还款4.2万”，美图回应金融产品已全部下架</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/vcg/20230412/1681303950265_a700x398.jpg" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;客服表示，如果存量用户对此前借贷还款有疑问，目前还可以通过美图APP上“我的钱包”渠道进行咨询。客服表示，如果存量用户对此前借贷还款有疑问，目前还可以通过美图APP上“我的钱包”渠道进行咨询。&lt;/p&gt;&lt;p&gt;&lt;span&gt;12月30日，一名网友发帖称在&lt;/span&gt;美图秀秀借款35000还42000，相关话题冲上了热搜，引发热议。&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;平台相关话题显示，发帖内容为：【杰青4号】美图秀秀前前后后借了35000，一共还了42000，利息一共7000多，并附有两张借款截图，显示为2025年到2026年陆续的多笔借款和结清日期，金额在几千元不等，但并没有显示还款具体金额和借贷利率，截图上也没有显示具体借款人信息和借款机构名称。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;话题评论区留言中，有些人称“不知道一个P图软件还能借这么多钱”，还有人震惊于7000多的高额利息，并质疑这位网友明知借贷利息高还要用，也有人怀疑“这是真的还是玩梗”。&lt;/p&gt;
-
-&lt;p&gt;12月30日，界面新闻记者致电美图公司求证相关情况，工作人员回应：美图已于2026年5月下架全部金融类产品，旗下所有官方App及网站均不再提供借贷、理财、分期等金融信息的导流服务。对于网传“35000还42000”个案是否属实，以及此前金融借贷利率，客服则表示具体情况无法回复，并表示金融业务全面停止之后，如果存量用户对此前借贷还款有疑问，目前还可以通过美图APP上“我的钱包”渠道进行咨询。&lt;/p&gt;
-
-&lt;p&gt;美图的借贷导流业务布局较早，公开资料显示，美图曾通过美图e钱包等形式，在美图秀秀等流量 App 中设置借钱入口，定位为信息导流平台，放款主体为合作第三方持牌机构与助贷服务商。&lt;/p&gt;
-
-&lt;p&gt;据2025年美图公开的借钱用户协议，内容写明：美图只提供信息导流服务，利率、授信、放款条件由第三方服务商决定，美图不承诺利率；协议本身不附带统一利息表。&lt;/p&gt;
-
-&lt;p&gt;其实，像美图这样提供金融信息服务的工具类应用曾经不在少数，这些应用依托庞大用户流量植入借贷入口，宣传页面常突出 “低日息、快速放款” 等宣传语，将利息、担保费、服务费等拆分在多份合同中，用户很难一次性看清全部综合融资成本；部分流量平台只承担导流角色，不明确提示放款与增信主体，出现纠纷后多方责任推诿。&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;据广州日报2021年的相关报道，美图秀秀的“借钱”界面只标注“日利率低至万3”，并没有明示年化利率。上传身份证信息、同意协议后，方显示预估可借额度5万元，参考年化利率9.96%-36%。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;2021年3月，央行发布公告要求所有从事贷款业务的机构，在网站、移动端应用程序、宣传海报等渠道应当以明显的方式向借款人展示年化利率，&lt;/span&gt;后续监管进一步细化助贷管理，推动这类流量入口借贷业务规范整改。&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;2024年11月4日，厦门美图金融服务有限公司工商信息发生多项变更，其中&lt;/span&gt;经营范围中的“互联网信息服务、金融信息服务”等删去，增添了“科技中介服务”等，公司同步更名厦门鸿天创智科技有限公司；公司法人代表由吴泽源变更为陈翠娥，吴泽源即“吴欣鸿”，为美图创始人之一，陈翠娥是美图财务主管。&lt;/p&gt;
-
-&lt;p&gt;从当前业务来看，美图公司重心已经转向AI影像、设计生产力产品与订阅服务。财报公告显示，2026年上半年美图总营收22.13亿元，同比增长22.1%，净利润同比提升；截至三季度，付费订阅用户合计达到1983万，单季度净增139万，影像与设计产品单季收入10亿元，同比增长28.2%。美图秀秀、美颜相机、Wink 等生活场景应用仍是基本盘，同时公司持续加码 AI 生产力工具，推出面向创作者的专业修图应用，海外市场订阅用户增长表现突出。&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15504532.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15504532.html</guid><pubDate>Wed, 30 Dec 2026 06:02:47 GMT</pubDate><dc:creator>沈霄戈</dc:creator><enclosure url="https://img.jiemian.com/101/original/vcg/20230412/1681303950265_a318x239.jpg" type="image/jpeg" /><category>互联网日常</category></item><item><title>具身智能公司仍在加速数据竞争</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcgimgtoimg/yuan/20260921/178996089266511400_a700x398.png" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;具身智能下一阶段的数据训练趋势，不只是如何以更低成本实现规模化采集。具身智能下一阶段的数据训练趋势，不只是如何以更低成本实现规模化采集。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;佘晓晨&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;穹彻智能联合创始人、CEO卢策吾在近期接受界面新闻等媒体采访时给出一个判断：具身智能下一阶段的数据训练趋势，&lt;/span&gt;不只是如何以更低成本实现规模化采集，还包括如何提高数据处理和利用效率，让不同来源的数据持续转化为模型能力。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;穹彻智能做具身智能基础模型研发，围绕模型训练建立了从数据采集、数据治理到训练基础设施的体系。目前，穹彻的数据规模已经从约10万小时走向即将达到近100万小时。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;尽管穹彻的数据采集路线和行业里其他公司有所不同——其数据管线走的是“无本体”路线，但处理不断扩容的训练数据，已经成为不少具身公司现阶段必须面对的课题。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;通过自研RoboPocket设备，穹彻已经建立覆盖全国近百座城市的数据采集网络，累计采集真实世界数据数十万小时，并通过自研数据管理平台DM3进行管理和处理。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;和数据库厂商的合作呼应了这样的现实。界面新闻了解到，穹彻智能已经和蚂蚁集团旗下的数据库厂商OceanBase达成合作，双方将围绕具身智能多模态数据底座展开合作。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;卢策吾认为，这是AI行业发展到一定阶段后很自然的需求。穹彻已经走过从0到1的阶段，确认Scaling&amp;nbsp;Law在模型研发中是持续有效的。与此同时，穹彻并不主张盲目扩大数据规模，而是持续验证数据增长能否带来模型能力增量。卢策吾的判断是，只有当数据斜率符合预期，扩大数据规模才有意义，否则盲目扩张只会推高成本。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在具身智能进入家庭等大规模真实场景之后，数据的处理会进入一个新的阶段。卢策吾表示，这些数据会更加丰富、数量也更大，但其中既有高价值数据，也有大量低价值甚至无效数据。企业需要解决的不只是数据能否存下来，还包括如何高效筛选、治理和调用数据，同时兼顾成本、处理效率和传输带宽。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在这种情况下，数据管理、处理和利用就不再只是增加存储资源，而是成为一个高度专业的问题。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;OceanBase从分布式数据库起步，今年11月发布了AI数据平台OceanLake。而具身智能已经成为OceanBase重点关注的AI应用领域。OceanBase CTO杨传辉表示，具身智能企业自身并非没有数据工程能力，但专业数据基础设施厂商可以投入更多团队资源，承担数据管线中的工程工作。他举例称，具身智能企业可能投入十几、二十人处理数据，而OceanBase在相关业务上的团队规模达到一百至两百人。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;对于数据库公司来说，这是新的机会，也是全新的挑战。杨传辉解释称，传统数据库更多提供标准化接口，主要在性能、成本和可用性上做技术优化。但在AI场景中，数据、模型和应用之间的边界开始变得模糊，尤其是具身智能，数据处理需要深入具体业务流程。OceanBase需要与客户共同定义数据处理方式，甚至将行业相关的算子和业务逻辑下沉到数据底座中。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;figure class="content-img-focus img-focus"&gt;&lt;img alt="" src="https://img.jiemian.com/101/original/vcg/20231124/1700834843343.png" referrerpolicy="no-referrer"&gt;
-&lt;figcaption&gt;图片来源：界面图库&lt;/figcaption&gt;
-&lt;/figure&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;事实上，此类合作也折射出一个更深层次的变化：随着模型训练逐渐走向规模化，单纯扩大数据采集量已经不够。数据的采集成本、质量等级，以及如何提高数据处理和利用效率，开始成为新的竞争问题。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;和这一话题相关的另一层讨论不得不被提及：行业中开始出现通用大模型能否取代专业具身基础模型的疑问。一些观点认为，未来机器人可以直接建立在通用模型之上，不再需要单独训练一套庞大的具身模型。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;卢策吾不完全认同这种判断。他认为，通用大模型的训练数据主要来自文本、图像和视频，但这些信息并不能完全替代真实的物理接触经验。他的比喻是，“就像一个人看了很多游泳视频、读了很多游泳教材，知道手应该怎么抬、脚应该怎么蹬，但真正下水之前，仍然很难获得完整的游泳经验。具身智能也是如此，真实物理接触和操作经验，无法完全由观看和阅读替代。”&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;但这并不意味着穹彻拒绝吸收通用模型的能力。卢策吾表示，穹彻团队正在纯技能数据之外增加高维空间认知数据，并有针对性地筛选通用数据中对具身智能有价值的部分。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;模型之间的互相吞没暂时没有确切的答案，但可以确定的是，随着通用大模型厂商也开始规模化采集真实物理体验数据，具身智能的数据竞争正在被提升至更高的位置。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;如何判断哪些数据真正有价值，以及如何提高已有数据的利用效率，都将影响模型训练的速度。卢策吾认为，新的数据不断产生，如何通过AI技术进一步挖掘旧数据中包含的信息，也是具身智能企业的一项重要竞争力。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;这也是为什么卢策吾反复强调数据基础设施的重要性。卢策吾预计，2027年至2028年，随着更多具身智能企业进入数据规模化阶段，如何建设高效、可靠且能够持续演进的数据基础设施，将逐渐成为行业共同面对的课题。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15501766.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15501766.html</guid><pubDate>Wed, 30 Dec 2026 03:01:28 GMT</pubDate><dc:creator>佘晓晨</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/yuan/20260921/178996089266511400_a318x239.png" type="image/png" /><category>硬科技</category></item><item><title>2027年手机将退出国补，消费品以旧换新转向新能源车、家庭适老改造等</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/101/original/vcg/20221027/1666841539740_a700x398.jpg" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;新闻联播12月29日消息，明年冰箱、电视、手机等品类不再进入补贴范围。新闻联播12月29日消息，明年冰箱、电视、手机等品类不再进入补贴范围。&lt;/p&gt;&lt;p&gt;12月29日，国家发改委、财政部发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号）。&lt;/p&gt;
-
-&lt;p&gt;根据通知，2027年将&lt;span&gt;优化消费品以旧换新实施方式。突出精准化精细化要求，在促进消费的同时，更加注重发挥政策推动节能降碳、智能升级和保安全惠民生的综合效应。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;消费品以旧换新包含三类：&lt;span&gt;支持乘用车新能源替代。支持个人消费者报废或置换个人名下乘用车、皮卡车，并购置新能源乘用车、新能源皮卡车；支持个人消费者新购新能源乘用车、新能源皮卡车。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;支持家庭安全节能适老更新改造、家庭清洁机器人购置。支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造、购置家庭清洁机器人。&lt;/p&gt;
-
-&lt;p&gt;支持北方地区清洁取暖“煤改气”壁挂炉换新。支持北方地区清洁取暖“煤改气”用户更换燃气壁挂炉，加大对最低生活保障对象和特困人员所在家庭补助力度。&lt;/p&gt;
-
-&lt;p&gt;新闻联播12月29日消息，明年冰箱、电视、手机等品类不再进入补贴范围。&lt;/p&gt;
-
-&lt;p&gt;需要明确的是，该调整不等于地方不能另行出台地方性促消费补贴，厂商、电商平台自主推出的以旧换新和降价优惠也不受影响。&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;据中新经纬，针对2027年新政策为什么没有再提家电、手机的问题，国家节能降碳中心能效促进处赵励远接受象牙财经记者采访时解释，一是补贴几年来家电、手机等产品的消费潜力已得到较好释放；二是这类商品&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;&lt;span&gt;市场主体&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;众多、产品供给丰富、销售渠道完善，企业具备通过产品升级和自主促销持续激发消费潜力的良好条件；三是经过连续多年政策支持，家电、手机等产品的绿色化、智能化水平明显提升，相关政策已经取得阶段性成效。&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;手机购买在2025年首次纳入国补政策范围：发改环资〔2025〕13号（2025‑01‑05 发文）提出实施手机等数码产品购新补贴；商务部等五部门 2025年1月13日印发实施方案，各地据此落地执行。&lt;/p&gt;
-
-&lt;p&gt;具体情况，个人消费者购买手机、平板、智能手表（手环），单件售价不超过 6000元；按扣除各类优惠后的最终售价15%补贴；每人每类限补贴1件，单件上限500元。&lt;/p&gt;
-
-&lt;p&gt;2026年延续该全国统一补贴规则，品类扩至手机、平板、智能手表（手环）、智能眼镜。&lt;/p&gt;
-
-&lt;p&gt;中国信通院数据显示，2025年国内手机全年出货量3.07亿部，同比下降2.4%，其中智能手机2.85亿部；2026年1至11月国内手机出货量2.39亿部，同比下降 15.2%，5G 手机占比90.9%；11月单月出货2090.3万部，同比下滑30.7%。&lt;/p&gt;
-
-&lt;p&gt;IDC 统计则显示，2026年第三季度中国大陆智能手机出货约5790万台，同比下降15.4%，市场呈现量跌价升态势，华为、苹果、OPPO、vivo、小米、荣耀位列头部，华为是头部品牌中唯一同比双增的品牌。&lt;/p&gt;
-
-&lt;p&gt;与此同时，上游供应链成本压力也导致手机价格上涨，AI服务器需求挤占存储芯片产能，移动内存、闪存供给偏紧、价格上行，手机厂商主动缩减低毛利入门机型，转向高端化产品策略。&lt;/p&gt;
-
-&lt;p&gt;此前两年，国补一定程度上降低了中端机型、价格敏感群体的购机成本。不过，行业分析认为，国补拉动效应本身已边际递减，影响集中在中端价位段，高端机型受冲击相对有限。&lt;/p&gt;
-
-&lt;p&gt;明年手机退出全国统一国补后，地方仍可能出台地方性促消费政策，厂商需要加大自有以旧换新、渠道优惠等营销投入，也会更依赖产品力、差异化布局拉动销售，竞争进一步加剧。&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15503098.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15503098.html</guid><pubDate>Wed, 30 Dec 2026 02:14:58 GMT</pubDate><dc:creator>沈霄戈</dc:creator><enclosure url="https://img.jiemian.com/101/original/vcg/20221027/1666841539740_a318x239.jpg" type="image/jpeg" /><category>消费电子</category></item><item><title>解读银企直联支付账户遭AI攻击：假指令为何拿到真签名？</title><description>&lt;figure&gt;&lt;img src="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260911/178911008198083200_a700x398.png" alt="图片来源：界面图库" referrerpolicy="no-referrer"&gt;&lt;/figure&gt;&lt;p&gt;在此次攻击事件中，攻击者利用漏洞或欺骗手段，诱导签名模块对伪造的支付指令完成签名，拿到合法有效的数字签名。在此次攻击事件中，攻击者利用漏洞或欺骗手段，诱导签名模块对伪造的支付指令完成签名，拿到合法有效的数字签名。&lt;/p&gt;                    &lt;blockquote class="author" data-type="1"&gt;&lt;p&gt;&lt;span&gt;界面新闻记者 | &lt;/span&gt;&lt;span class="author_name"&gt;肖芳&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;界面新闻编辑 | &lt;/span&gt;&lt;span class="edit_name"&gt;文姝琪&lt;/span&gt;&lt;/p&gt;&lt;/blockquote&gt;                    
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;“网络安全的同行们一直在喊‘狼来了’，这次狼真的来了，我觉得很多企业、很多同行还没有做好思想准备。”12月29日，360集团创始人周鸿祎在媒体沟通会上谈及近日多起企业银企直联支付账户遭AI攻击事件时表示。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;根据公开信息，在此次攻击事件中，攻击者并未直接攻破银行核心系统，而是入侵受害企业的内网，借助ERP、OA等系统篡改付款信息，再利用银企直联通道完成出款。截至目前，具体的攻击工具、入侵入口与损失规模，仍有待官方调查结论。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;这是AI智能体被广泛应用后一起非常典型的AI攻击事件，攻击者直奔金融企业和支付接口，直接对有钱、有转账能力的系统下手。周鸿祎透露，360的AI智能体与安全专家分析了多起攻击，并溯源捕获了攻击工具和数据，发现最近半年发生的网络安全事件都是都是AI发起的，或者是人利用AI发起的全自动化攻击，60%的任务都命名为“出金”，这是币圈、灰产常用的术语，就是直接奔着钱去的。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;这起AI攻击事件背后，更值得关注的是AI给网络安全形势带来的新变化。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;多名技术专家均对界面新闻表示，比起单一案件的得失，此事件更值得警惕的地方在于：AI正在把过去门槛高、成本高、周期长的高级攻击，变成任何人花几百元、几小时就能批量发起的自动化攻击，网络攻防的力量对比正出现严重失衡。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;h3&gt;&lt;strong&gt;&lt;span&gt;&lt;span&gt;假指令为何能拿到真签名？&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在此次攻击事件中，攻击者利用漏洞或欺骗手段，诱导签名模块对伪造的支付指令完成签名，拿到合法有效的数字签名。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;奇安信安全专家汪列军向界面新闻还原了这条攻击链路：第一步是进门，攻击者从企业没关的管理后台、VPN和远程运维入口、没打补丁的老版本ERP等薄弱环节切入，批量试探容易被命中；第二步是摸底，植入恶意程序，摸清银企前置机的报文格式；第三步是篡改，也是最为关键的一步，攻击者不去破解密码，而是直接修改权限判断、收款人、金额和审批状态的代码，且改动发生在数字签名之前；第四步是签名放行，当U盾长期插在前置机上且免按键、签名由程序自动完成，或前置机只核对来源地址而不看ERP是否真的审批过时，假指令就这样拿到了真签名；第五步是出款，银行验签通过，若企业没开通网银二次审核、限额和白名单又没在银行侧生效，指令便自动执行。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在过往的网络安全实践中，签名依赖私钥受控、先校验报文完整性，只有合法报文才会被签，验签端核对签名和原文是否匹配，篡改或伪造指令无法通过校验。但此次攻击中，签名环节并没能拦住假指令。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;汪列军表示，签名保护的是签名之后报文不被改动，它只能证明钥匙被用过，证明不了这笔钱该付。而此次攻击事件中，改动发生在签名之前，签名反倒替假指令做了担保。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;亚信集团副总裁范孟飞对界面新闻表示，AI真正的改变在于压缩攻击时间。阅读代码、反编译插件、比对历史报文和适配利用载荷的时间被大幅缩短，漏洞披露后从探测到批量利用的窗口明显前移。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;从公开披露的信息来看，近期出现了微软.NET Framework代码注入、金蝶云·星空反序列化远程代码执行等多个高危漏洞。但这些漏洞只是排查线索，不等同于已坐实的入侵入口，受袭风险主要在企业侧ERP、OA、前置机及相关接口，并非银行核心被直接攻破，某品牌软件被涉及也不等于漏洞就在该软件。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在范孟飞看来，此类攻击事件中最容易被忽略的是合法系统做非法付款。企业自己的服务器、账号、证书和流程被借用后，单看每个环节都合规。内网来源、白名单IP和验签通过一旦被设为免检条件，就会成为攻击者的隐身衣。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;h3&gt;&lt;strong&gt;&lt;span&gt;&lt;span&gt;攻防严重失衡的时代到来&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;此次攻击事件中，攻击者通过漏洞库批量探测系统，因为探测到360的智能体而被发现。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;360集团高级威胁研究院副院长边亮披露，从捕获的攻击平台看，攻击者部署了22万套攻击知识库、1万多套可用于攻击的代码，攻击目标约150多个。对方服务器基本全天候满负载运行，CPU使用率达100%，对全网多种服务器进行饱和式探测、攻击。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;这起事件真正暴露的，是AI时代网络攻防力量的严重失衡。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;一方面，攻击者的门槛和成本都非常低。攻击者只要提出目标，剩下的工作基本由AI自动完成，攻击一个单位可能只需花几百到几千元买Token，而过去一次攻击可能花费上百万美元；另一方面，攻击强度大幅增加，只要算力足够，智能体就能复制成百上千份，攻击者能够同时攻击几十个甚至上百个目标。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在周鸿祎看来，AI提升了整个黑客群体的能力，攻击智能体蒸馏了高水平黑客的经验，其能力不亚于前几年一些国家网军的能力。“整个攻防力量出现了严重的不平衡。”&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;“留给防守方的时间窗口变得非常短。”他表示，过去发现的国家级APT攻击从谋划、踩点、渗透、潜伏到行动，整个周期以年计，防守方采集日志、人工研判也以天、以周计；而现在有的单位从被入侵到钱被转走，可能以小时、分钟计。“人的反应速度已经跟不上机器的速度了，常规的网络安全应对措施基本上无效了。”&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;此次攻击事件也在改变企业的安全投入逻辑。MiniMax安全负责人Atum Li对界面新闻表示，过去企业安全投入主要由合规驱动，重点是购买防火墙和终端设备。现在应先做一次全面的安全体检，再决定把钱花在哪里。“企业应该把安全测试变成日常工作，由企业一把手牵头，把风险限制在局部，并让AI 全天候寻找设备可能漏报的异常。”&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;汪列军则认为，未来企业预算应该显著向资金安全与业务连续性上倾斜，资金更多投向自动化响应（SOAR）、应用运行时保护（防篡改）和AI攻击专项威胁情报等能直接阻断业务风险的实战化能力。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;这意味着，网络安全将进入AI全自动防御时代。大模型和智能体进行全自动防守，重要的事情才由人做决定。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-
-&lt;p&gt;&lt;span&gt;&lt;span&gt;在周鸿祎看来，能不能实现全自动防御，将是衡量一家网安企业能否在AI攻击时代生存的基本指标。&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15502502.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15502502.html</guid><pubDate>Wed, 30 Dec 2026 02:08:18 GMT</pubDate><dc:creator>肖芳XF</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/upscale/20260911/178911008198083200_a318x239.png" type="image/png" /><category>硬科技</category></item></channel></rss>
+&lt;!--------------------- 来源 --------------------&gt;</description><link>https://www.jiemian.com/article/15505039.html</link><guid isPermaLink="false">https://www.jiemian.com/article/15505039.html</guid><pubDate>Wed, 30 Dec 2026 08:07:10 GMT</pubDate><dc:creator>陆柯言</dc:creator><enclosure url="https://img.jiemian.com/jiemian/original/vcgimgtoimg/yuan/20260919/178980948653167900_a318x239.png" type="image/png" /><category>硬科技</category></item></channel></rss>

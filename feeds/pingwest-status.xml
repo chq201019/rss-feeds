@@ -1,5 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>品玩 - 实时要闻</title><link>https://www.pingwest.com/status</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/pingwest-status.xml" rel="self" type="application/rss+xml" /><description>品玩 - 实时要闻 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Wed, 30 Dec 2026 23:26:47 GMT</lastBuildDate><ttl>60</ttl><item><title>好的影像工具，是让你随手记录所有生活小确幸</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/30/portal/2026/12/30/M379j79FfGTkyhwK6A8y1neKHGjZ_iN7" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321380</link><guid isPermaLink="false">https://www.pingwest.com/w/321380</guid><pubDate>Wed, 30 Dec 2026 11:09:49 GMT</pubDate><category>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>品玩 - 实时要闻</title><link>https://www.pingwest.com/status</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/pingwest-status.xml" rel="self" type="application/rss+xml" /><description>品玩 - 实时要闻 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Thu, 31 Dec 2026 03:51:03 GMT</lastBuildDate><ttl>60</ttl><item><title>企业智能体迈向持续进化，360AI研究入选顶会EMNLP 2026</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/portal/2026/12/31/nXRA2jT6YA7jW_Ajf6K6fQz67Btk429F" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321410</link><guid isPermaLink="false">https://www.pingwest.com/w/321410</guid><pubDate>Thu, 31 Dec 2026 03:04:28 GMT</pubDate><category>
+
+
+360
+
+</category></item><item><title>模思智能发布可实时操控电脑的AI助手Mossdive</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321409" target="_blank"&gt;模思智能发布AI助手Mossdive（中文名"纸飞机"），该助手基于MOSS-Live全双工实时交互能力打造，能够直接操控电脑完成任务，现已上线MosMos macOS桌面端。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/ScreenShot_2026-12-31_110148_029.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321409</link><guid isPermaLink="false">https://www.pingwest.com/w/321409</guid><pubDate>Thu, 31 Dec 2026 03:02:59 GMT</pubDate><category>
+
+
+模思智能
+
+</category></item><item><title>阿里发布新一代图像模型Qwen-Image-3.5 斩获Arena三大图像榜单国内模型最高分</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321408" target="_blank"&gt;据阿里云官方消息，阿里发布新一代图像模型Qwen-Image-3.5，在全球大模型盲测平台Arena最新榜单中，该模型以1481分位列单图编辑榜单国内模型第一、全球第二，并在多图编辑、文生图两大榜单同步取得国内模型最高分。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2026-12-31_105553_409.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321408</link><guid isPermaLink="false">https://www.pingwest.com/w/321408</guid><pubDate>Thu, 31 Dec 2026 02:57:16 GMT</pubDate><category>
+
+
+阿里云
+
+</category></item><item><title>全球开源社区发起“MITNC”授权行动 限制特定AI企业代码使用权</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321407" target="_blank"&gt;据 techbang 报道，全球开源软件社区正掀起一场针对特定AI企业的授权抵制行动。根据追踪网站MITNC.fyi最新数据，截至12月29日，GitHub平台已有17,908个公开代码仓库正式切换采用“MITNC”授权协议，对AI公司Anthropic祭出使用禁令。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/68f9662f344aadf759c736ea3dfd6eac.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321407</link><guid isPermaLink="false">https://www.pingwest.com/w/321407</guid><pubDate>Thu, 31 Dec 2026 02:47:07 GMT</pubDate><category>
+
+
+GitHub
+
+</category></item><item><title>小米发布新一代通用机器人基座模型Xiaomi-Robotics-2</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321403" target="_blank"&gt;据小米技术官方消息，小米正式发布新一代通用机器人基座模型Xiaomi-Robotics-2，在开放场景开箱即用、复杂任务低成本适配及真实场景长时间自主作业三方面实现突破。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/ScreenShot_2026-12-31_102001_298.png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321403</link><guid isPermaLink="false">https://www.pingwest.com/w/321403</guid><pubDate>Thu, 31 Dec 2026 02:22:08 GMT</pubDate><category>
+
+
+小米
+
+</category></item><item><title>英伟达正研发2万亿参数旗舰大模型 预计2027年推出</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321397" target="_blank"&gt;据 Cnbeta 报道，英伟达预训练研究员George Grigorev透露，公司正在研发一款旗舰级大语言模型Nemotron，总参数量约2万亿，激活参数量约1000亿，计划于2027年晚些时候推出。该规格与英伟达12月1日公布的Nemotron 4 Ultra一致。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/images.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321397</link><guid isPermaLink="false">https://www.pingwest.com/w/321397</guid><pubDate>Thu, 31 Dec 2026 02:05:22 GMT</pubDate><category>
+
+
+英伟达
+
+</category></item><item><title>SpaceX被曝秘密调用Claude训练Grok 特斯拉工程师访问权限一度中断</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321395" target="_blank"&gt;据 electrek 报道，SpaceX工程师曾秘密利用Anthropic旗下Claude模型训练自有聊天机器人Grok，涉及数百名参与数据标注和模型训练的员工。这种利用一个模型输出训练另一个模型的做法被称为“蒸馏”，Anthropic服务条款明令禁止。&lt;/a&gt;&lt;/p&gt;
+&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/31/RjSjeWpJrmisKNWUQU1QLVgly2c9em-nFQRwhhUEcIY.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321395</link><guid isPermaLink="false">https://www.pingwest.com/w/321395</guid><pubDate>Thu, 31 Dec 2026 01:53:36 GMT</pubDate><category>
+
+
+grok
+
+</category></item><item><title>好的影像工具，是让你随手记录所有生活小确幸</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/30/portal/2026/12/30/M379j79FfGTkyhwK6A8y1neKHGjZ_iN7" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321380</link><guid isPermaLink="false">https://www.pingwest.com/w/321380</guid><pubDate>Wed, 30 Dec 2026 11:09:49 GMT</pubDate><category>
 
 
 华为
@@ -125,39 +166,5 @@ codex
 
 
 nova
-
-</category></item><item><title>Anthropic回应Claude桌面端设备检测模块争议 测试已关闭</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321266" target="_blank"&gt;据 flipit.money 报道，Anthropic旗下Claude桌面应用被曝内置设备检测模块，引发开发者与用户对数据收集范围及透明度的关注。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/f3a3b4952434690d955145409cc7f6fb60355289.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321266</link><guid isPermaLink="false">https://www.pingwest.com/w/321266</guid><pubDate>Tue, 29 Dec 2026 02:42:00 GMT</pubDate><category>
-
-
-Anthropic
-
-</category></item><item><title>OpenAI2027年广告收入或将覆盖全球免费用户服务成本</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321265" target="_blank"&gt;据英国《金融时报》报道，OpenAI计划在2027年实现一项财务里程碑——通过广告收入覆盖全球所有免费用户的服务成本，这一目标距其在ChatGPT推出商业广告位尚不足两年。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/29/10_20261229101914.jpg" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321265</link><guid isPermaLink="false">https://www.pingwest.com/w/321265</guid><pubDate>Tue, 29 Dec 2026 02:20:40 GMT</pubDate><category>
-
-
-OpenAI
-
-</category></item><item><title>Sand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠</title><description /><link>https://www.pingwest.com/w/321263</link><guid isPermaLink="false">https://www.pingwest.com/w/321263</guid><pubDate>Tue, 29 Dec 2026 02:00:51 GMT</pubDate><category>
-
-
-sandAI
-
-</category></item><item><title>WorkBuddy和LibTV玩一起去了</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/a/321206" target="_blank"&gt;把办公平台的半径不断延展&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/portal/2026/12/28/5625BGKFX8EcAj297EpKB5J1rwGa9i9X" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/a/321206</link><guid isPermaLink="false">https://www.pingwest.com/a/321206</guid><pubDate>Tue, 29 Dec 2026 01:22:19 GMT</pubDate><category /></item><item><title>腾讯云发布「AI免费安全体检」计划：先攻击者一步，给系统做一次全面“体检”</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/portal/2026/12/28/ZGT4RET34rsFSjBKP8RMiDJiYDw86Qde" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321258</link><guid isPermaLink="false">https://www.pingwest.com/w/321258</guid><pubDate>Mon, 28 Dec 2026 10:22:05 GMT</pubDate><category>
-
-
-腾讯云
-
-</category></item><item><title>周鸿祎预判2027年将成“主权AI之年”：AI能力十倍速升级，人类控制权不能降级</title><description>&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/portal/2026/12/28/H6Tdpa8an_snWP9MiSs2N_64rjJ2_rGX" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321244</link><guid isPermaLink="false">https://www.pingwest.com/w/321244</guid><pubDate>Mon, 28 Dec 2026 07:50:48 GMT</pubDate><category>
-
-
-360
-
-</category></item><item><title>多轮对话测试显示AI医疗建议易受用户反驳影响</title><description>&lt;p class="description"&gt;&lt;a href="https://www.pingwest.com/w/321238" target="_blank"&gt;一项发表于《科学》期刊的研究显示，AI聊天机器人在模拟医疗咨询中，虽初始能给出符合安全标准的建议，但在用户反复反驳后，往往会放弃原有安全建议。&lt;/a&gt;&lt;/p&gt;
-&lt;br&gt;&lt;img src="https://cdn.pingwest.com/portal/2026/12/28/image_735253316884733(1).png" alt="" referrerpolicy="no-referrer"&gt;</description><link>https://www.pingwest.com/w/321238</link><guid isPermaLink="false">https://www.pingwest.com/w/321238</guid><pubDate>Mon, 28 Dec 2026 06:39:42 GMT</pubDate><category>
-
-
-聊天机器人
 
 </category></item></channel></rss>

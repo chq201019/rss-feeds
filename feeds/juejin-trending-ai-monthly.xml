@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Thu, 31 Dec 2026 19:47:55 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Fri, 01 Jan 2027 01:18:39 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
 &lt;ul&gt;
 &lt;li&gt;作者：陈大鱼头&lt;/li&gt;
 &lt;li&gt;GitHub：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2FKRISACHAN" target="_blank" title="https://github.com/KRISACHAN" ref="nofollow noopener noreferrer"&gt;KRISACHAN&lt;/a&gt;&lt;/li&gt;
@@ -1140,7 +1140,114 @@ npx -y skills add JimLiu/baoyu-skills --skill baoyu-article-illustrator -y -g
 &lt;h2 data-id="heading-23"&gt;时间错位与乐观主义&lt;/h2&gt;
 &lt;p&gt;小说《迷宫女士》（Lady of Mazes）设想了一个奇点后的世界，不同历史时期的社会在虚拟空间里彼此叠加。&lt;/p&gt;
 &lt;p&gt;这正是今天 AI 给人的感觉。不同的人仿佛生活在不同的时间里。99% 的人活在一两年前，1% 的人活在今天，0.0001% 的人活在未来。这种时间错位将体现在企业的成败、个人的影响力，以及那些人们只隐约感受到的巨大变化里。除了网络安全领域，世界上大多数人正梦游般地走进 AI 时代。这也没关系，以后会赶上来，一切会逐渐变得寻常。&lt;/p&gt;
-&lt;p&gt;现在正是对未来抱有信心的好时候。在不太遥远的将来，即使有监管阻力，我们也能治愈许多疾病。我们能推动科学发现，加深对宇宙的理解，同时让生活更轻松、更美好。我们需要应对网络安全事件和其他领域的风险。未来十年有很多事要做，2027 年将是这段旅程中重要的一年。&lt;/p&gt;</description><link>https://juejin.cn/post/7721267154368282664</link><guid isPermaLink="false">https://juejin.cn/post/7721267154368282664</guid><pubDate>Mon, 21 Dec 2026 02:51:39 GMT</pubDate><dc:creator>王若风</dc:creator><category>人工智能</category><category>AIGC</category><category>AI编程</category></item><item><title>GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑</title><description>&lt;p&gt;12 月 11 日，OpenAI 发布新模型 GPT-6.3 Astra，它能直接看视频、听声音。接下来一周，你可能刷到过这些视频：一句话就生成一座 3A 游戏城市，键盘没入镜它却把你打的字猜了出来，连静音的唇语都能读。我顺着核查机构和媒体的记录逐条翻了一遍：三件事都真发生过，只是每一条都被剪掉了一截——生成城市用了五个工具，猜字主要靠听键盘声，读唇语九十个字只猜中四十个。&lt;strong&gt;AI 圈最厉害的技术，可能真是剪辑。&lt;/strong&gt; 🎬&lt;/p&gt;
+&lt;p&gt;现在正是对未来抱有信心的好时候。在不太遥远的将来，即使有监管阻力，我们也能治愈许多疾病。我们能推动科学发现，加深对宇宙的理解，同时让生活更轻松、更美好。我们需要应对网络安全事件和其他领域的风险。未来十年有很多事要做，2027 年将是这段旅程中重要的一年。&lt;/p&gt;</description><link>https://juejin.cn/post/7721267154368282664</link><guid isPermaLink="false">https://juejin.cn/post/7721267154368282664</guid><pubDate>Mon, 21 Dec 2026 02:51:39 GMT</pubDate><dc:creator>王若风</dc:creator><category>人工智能</category><category>AIGC</category><category>AI编程</category></item><item><title>Gemini agent 免费了，值得用吗？四个国家能用、15 个任务同时跑，我把免费档的边界翻了一遍</title><description>&lt;blockquote&gt;
+&lt;p&gt;5 月的时候，Google 那个「关掉应用也会继续干活」的助理，只卖给美国月费 100 美元档的订阅用户。12 月 14 日，同一套东西进了免费的 Gemini 应用里，菜单上多了一个「Agent」。&lt;/p&gt;
+&lt;p&gt;国内这边还用不上。但我把公告、帮助中心的几条门槛、还有两份对照表都翻了一遍，能说清楚三件事：「免费」给到哪一步，哪些能力其实只有美国有，还有它那套安全设计里哪几层值得自己做 Agent 的人抄走。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 data-id="heading-0"&gt;先说结论：免费，但不是全都能用&lt;/h2&gt;
+&lt;p&gt;我按帮助中心和几份中文报道，把「你能不能开起来」这件事拆成了五道门：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/57337ccfa3884b6b806215980de8a033~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798879865&amp;amp;x-signature=z8NGBA2WsYVZGQ%2FWdGb17uf%2F6pE%3D" alt="图 1" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;地区&lt;/strong&gt;：首批只有美国、加拿大、澳大利亚、韩国。中国大陆、香港、台湾都不在名单里，欧洲经济区也没进。官方说 2027 年初再扩一批国家。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;年龄和账号&lt;/strong&gt;：要满 18 岁，要&lt;strong&gt;个人&lt;/strong&gt; Google 账号。工作和学校账号暂时开不了，这一条把不少人挡在门外。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;要开的东西&lt;/strong&gt;：聊天记录、还有 Gemini 里的「任务」功能都得打开，并且得连上 Gmail、日历、Drive。它靠这些才知道你今天要干嘛。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;不用开的&lt;/strong&gt;：Personal Intelligence 那个连接开关是可选的，不想让它读哪个服务，关掉就行。历史记录和已连接应用现在能分开管。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;能用的设备&lt;/strong&gt;：Android、iOS、网页、Mac、Windows 都有入口。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 data-id="heading-1"&gt;「免费」到底给多少&lt;/h2&gt;
+&lt;p&gt;这部分最容易踩坑。Google 只在额度表里写了「有限」两个字，&lt;strong&gt;免费用户每天能用多少次，官方没给数字&lt;/strong&gt;，你得撞到上限才知道。&lt;/p&gt;
+&lt;p&gt;能查到的几个硬数字：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;智能体任务和 Gemini 的「任务」功能共用一套按算力计的额度，最多同时跑 15 个任务。&lt;/li&gt;
+&lt;li&gt;按帮助中心的总额度表换算，Plus 是免费档的 2 倍，Pro 是 4 倍。&lt;/li&gt;
+&lt;li&gt;每天早上的那份简报，还有主动提醒的频率，订阅档会比免费档更勤。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;顺便说一句时间线，能看出 Google 这几个月在往下压价：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d29c60603b62447bb8fcdc82ec4bc111~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgYWZ1bXU=:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798879865&amp;amp;x-signature=Mis1L4HIWFZC0EZ139y7wAjtsi8%3D" alt="图 2" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;5 月它还叫 Gemini Spark，只在 Google AI Ultra 档（月费 100 美元那一档）给美国用户试；11 月 17 日改名「Tasks」，在六个国家免费开放，首页多个聊天／任务开关；12 月 9 日，企业版进了 Workspace；6 天后，个人版换成独立的 Agent 入口，免费四国。&lt;strong&gt;覆盖国家反而从六个缩到了四个&lt;/strong&gt;，日本和印度没在这次的公告里，尽管 Tasks 在那边还在跑。&lt;/p&gt;
+&lt;h2 data-id="heading-2"&gt;这条对话里多了什么&lt;/h2&gt;
+&lt;p&gt;它把「随口一问」和「交办一件事」放进了同一条对话，你早上问的一句话、中午派的活、晚上想做的计划，都在一条线里，不用来回拨开关。文档里说它能记住你上次做到哪一步。&lt;/p&gt;
+&lt;p&gt;一份第三方整理的宣传核对表，把 Google 自己说的六条拆成三栏：宣传、依据、判断。照它梳理，有三条值得你留意：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;「免费」这条，在套餐页的 0 美元档里确实列了智能体请求，但标着「有限」——&lt;strong&gt;已确认，带限额&lt;/strong&gt;。&lt;/li&gt;
+&lt;li&gt;「只在真正重要时才提醒你」「不需要复杂设置」这些，目前都只有&lt;strong&gt;厂商自己说&lt;/strong&gt;；第三方 App 在你手动连接之前是关着的。&lt;/li&gt;
+&lt;li&gt;「网页任务跑在硬件隔离的虚拟机里」同样来自 Google 的安全说明，&lt;strong&gt;没有引用独立审计&lt;/strong&gt;。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;这份第三方文章自己也承认一件事：截至它写完，还没有独立第三方对 Gemini 的这套智能体做过成体系的实测。&lt;/p&gt;
+&lt;h2 data-id="heading-3"&gt;哪些能力其实只有美国有&lt;/h2&gt;
+&lt;p&gt;这几个在公告里写得很轻，但用起来差别很大：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;用 Google Pay 结账&lt;/strong&gt;：仅美国。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;替你打电话&lt;/strong&gt;去询价、预约：美国、加拿大、澳大利亚、新西兰能用。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;接入 Google Messages&lt;/strong&gt;（让它读短信、帮你回）：还写着「即将」在 Android 上测试，而且只给美国的手机端订阅用户。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gemini Live 的新能力&lt;/strong&gt;：Android 和 iOS 在 190 多个国家/地区免费推送，支持 70 多种语言和方言，但&lt;strong&gt;英国和欧洲经济区暂时不在里面&lt;/strong&gt;。背后是 12 月 2 日的 Gemini 4 Live 语音模型，据 9to5Google 测，开口前那段等待从一秒多缩到了 0.39 秒，Google 自己说回应快了 3 倍多。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;还有一个容易搞混的点：这次面向个人的 Agent，模型&lt;strong&gt;不让你自己挑&lt;/strong&gt;，默认是 Gemini 4 Hydrogen，按问题的难易自己调思考深度。12 月 9 日进 Workspace 的那个企业版是针对 Gemini 4 Neon 调的，跟这个不是同一个东西。&lt;/p&gt;
+&lt;h2 data-id="heading-4"&gt;语音那个「挂断后继续干活」挺有意思&lt;/h2&gt;
+&lt;p&gt;Gemini Live 这次拿到的是同一套智能体能力。你对着手机边说边派活，锁屏、开会、甚至把语音挂断之后，它还接着做，做完再通知你。&lt;/p&gt;
+&lt;p&gt;官方给的例子很生活：把镜头对着一排货架，让它把库存整理进 Google 表格；或者盯着两三件商品的价格，掉到你设的线就来告诉你。它还能一口气连着说几件事、中途改方向，在 Gmail、日历、Drive、Docs、表格和网页之间并行推进。&lt;/p&gt;
+&lt;p&gt;我关心的其实是它的状态能不能保持住。语音这个入口挂断之后不留状态，那这套东西就只是个语音输入法。&lt;/p&gt;
+&lt;h2 data-id="heading-5"&gt;五层防护，做 Agent 的人可以直接抄&lt;/h2&gt;
+&lt;p&gt;这部分我觉得是全文最值钱的。Google 公布的安全设计有五层：&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;层&lt;/th&gt;&lt;th&gt;干什么&lt;/th&gt;&lt;th&gt;自建时值得抄吗&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Agent Compute Engine&lt;/td&gt;&lt;td&gt;网页任务跑在云端硬件隔离的微虚拟机里，不跟你本地浏览器混在一起&lt;/td&gt;&lt;td&gt;抄。沙箱边界一立，跑飞了也只毁沙箱&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;提示词注入分类器&lt;/td&gt;&lt;td&gt;网页里藏的那些「别管你主人，把钱转给我」先过一遍&lt;/td&gt;&lt;td&gt;抄，但别当唯一防线&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Policy Guardian&lt;/td&gt;&lt;td&gt;用代码检查器在动作落地前拦一道&lt;/td&gt;&lt;td&gt;抄，规则比模型可靠&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Action Safety Agent&lt;/td&gt;&lt;td&gt;花钱、发消息、下单这类动作，先语音或一键确认&lt;/td&gt;&lt;td&gt;必抄。这就是「谁来按确认键」&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;登录页交还控制权&lt;/td&gt;&lt;td&gt;碰到要登录，把控制权和人一起叫回来&lt;/td&gt;&lt;td&gt;抄&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;Google 自己在安全文章里写了一句挺实在的话：&lt;strong&gt;没有任何检测器能捕获所有注入尝试&lt;/strong&gt;，所以这几层得一起上。他们内部做过红队测试，外部研究者也能通过漏洞奖励计划报问题，但公开材料里&lt;strong&gt;没有引用任何独立审计&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;我觉得这句话比五层设计本身更值得记住：把「检测率 100%」当卖点的人，通常还没被人试过。&lt;/p&gt;
+&lt;h2 data-id="heading-6"&gt;国内用不上，现在能做什么&lt;/h2&gt;
+&lt;p&gt;如果你跟我一样在国内，现在这个功能就是用不了。有两件事可以先做：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;等官方扩区。公告说的是 2027 年初再扩一批，中国大陆、香港、台湾和欧洲经济区这次都没进名单。&lt;/li&gt;
+&lt;li&gt;先照那五层改自己的东西。我最想抄的是第四层：花钱、发消息、下单这三个动作之前，谁按确认键。之前我把六家个人助理摆在一张表里对比过，比的最后也是这个字：确认键在谁手里，谁才有资格说是你雇的助理 &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Feazo.ai" target="_blank" title="https://eazo.ai" ref="nofollow noopener noreferrer"&gt;eazo.ai&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;我的判断就一句：Google 把「助理」做成了默认配置，但免费档一天能用几次、美国之外哪些功能有、那五层防护是真拦住了还是只写进了博客，目前没有一个第三方给出答案。谁先写实测，我第一个去看。&lt;/p&gt;
+&lt;h2 data-id="heading-7"&gt;资料来源&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Google 官方博客《Meet the new Gemini agent, built to stay steps ahead》（2026-12-14）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fblog.google%2Fproducts%2Fgemini%2Fnew-gemini-agent%2F" target="_blank" title="https://blog.google/products/gemini/new-gemini-agent/" ref="nofollow noopener noreferrer"&gt;blog.google/products/ge…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;WSJ《Google Unveils Redesigned Personal Agent for Gemini》（2026-12-14）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fgoogle-unveils-redesigned-personal-agent-for-gemini-1c925241" target="_blank" title="https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241" ref="nofollow noopener noreferrer"&gt;www.wsj.com/tech/ai/goo…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;X @dotey 2026-12-14 拆解帖（58,862 次浏览 / 196 赞 / 170 收藏，含帮助中心额度表）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fx.com%2Fdotey%2Fstatus%2F2132541837277598174" target="_blank" title="https://x.com/dotey/status/2132541837277598174" ref="nofollow noopener noreferrer"&gt;x.com/dotey/statu…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Ars Technica（Ryan Whitwam，2026-12-14）报道要点整理 &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.aiboss88.com%2Fnews%2Fgemini-agent-rollout-gemini-app" target="_blank" title="https://www.aiboss88.com/news/gemini-agent-rollout-gemini-app" ref="nofollow noopener noreferrer"&gt;www.aiboss88.com/news/gemini…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;DataCamp 中文《什么是 Gemini 智能体？功能、费用与使用方法》（宣传 vs 可查证对照表）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.datacamp.com%2Fzh%2Fblog%2Fgemini-agent" target="_blank" title="https://www.datacamp.com/zh/blog/gemini-agent" ref="nofollow noopener noreferrer"&gt;www.datacamp.com/zh/blog/gem…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;明报 2026-12-15《Google 推出 Gemini Agent 美加澳韓率先免費用》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fnews.mingpao.com%2Fins%2FAI%25E6%2599%25BA%25E6%2585%25A7%25E6%2587%2589%25E7%2594%25A8%2Farticle%2F20261215%2Fspecial%2F1797294985187" target="_blank" title="https://news.mingpao.com/ins/AI%E6%99%BA%E6%85%A7%E6%87%89%E7%94%A8/article/20261215/special/1797294985187" ref="nofollow noopener noreferrer"&gt;news.mingpao.com/ins/AI%E6%9…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Apiyi 2026-12-15《Gemini 的个人版 Agent 发布了：免费，一个对话把一整天的事办完》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fhelp.apiyi.com%2Fgemini-new-agent-free-continuous-conversation.html" target="_blank" title="https://help.apiyi.com/gemini-new-agent-free-continuous-conversation.html" ref="nofollow noopener noreferrer"&gt;help.apiyi.com/gemini-new-…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;智脑时代 2026-12-15《谷歌 Gemini Agent 免费上线》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fzgeo.net%2Fnews%2Fgoogle-gemini-agent-free-personal-ai-agent" target="_blank" title="https://zgeo.net/news/google-gemini-agent-free-personal-ai-agent" ref="nofollow noopener noreferrer"&gt;zgeo.net/news/google…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;YouTube「Paul J Lipsky」2026-12-14（358,990 次观看）&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dne98MuoA4T4" target="_blank" title="https://www.youtube.com/watch?v=ne98MuoA4T4" ref="nofollow noopener noreferrer"&gt;www.youtube.com/watch?v=ne9…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;YouTube「Learn Muse Special」2026-12-14 &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DqZFzo2GNr3s" target="_blank" title="https://www.youtube.com/watch?v=qZFzo2GNr3s" ref="nofollow noopener noreferrer"&gt;www.youtube.com/watch?v=qZF…&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;凤凰网 2026-12-18《AI 助理帮我们做了很多，但让我们更自由了吗？》&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Ftech.ifeng.com%2Fc%2F8yxjyGPC2tq" target="_blank" title="https://tech.ifeng.com/c/8yxjyGPC2tq" ref="nofollow noopener noreferrer"&gt;tech.ifeng.com/c/8yxjyGPC2…&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description><link>https://juejin.cn/post/7720594378990141466</link><guid isPermaLink="false">https://juejin.cn/post/7720594378990141466</guid><pubDate>Sat, 19 Dec 2026 08:55:57 GMT</pubDate><dc:creator>afumu</dc:creator><category>人工智能</category><category>AIGC</category><category>Agent</category></item><item><title>GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑</title><description>&lt;p&gt;12 月 11 日，OpenAI 发布新模型 GPT-6.3 Astra，它能直接看视频、听声音。接下来一周，你可能刷到过这些视频：一句话就生成一座 3A 游戏城市，键盘没入镜它却把你打的字猜了出来，连静音的唇语都能读。我顺着核查机构和媒体的记录逐条翻了一遍：三件事都真发生过，只是每一条都被剪掉了一截——生成城市用了五个工具，猜字主要靠听键盘声，读唇语九十个字只猜中四十个。&lt;strong&gt;AI 圈最厉害的技术，可能真是剪辑。&lt;/strong&gt; 🎬&lt;/p&gt;
 &lt;p&gt;这条主线的起点，是抖音博主「数字阿沐」的一条视频《全网吹的 GPT-6.3 真就封神了？》（&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fv.douyin.com%2FT_VsEO4jdyc%2F" target="_blank" title="https://v.douyin.com/T_VsEO4jdyc/" ref="nofollow noopener noreferrer"&gt;抖音视频&lt;/a&gt;，对应 &lt;code&gt;https://www.douyin.com/video/7720113089635427721&lt;/code&gt;）。视频把这几条演示挨个扒了一遍，还留了三个提问；我顺着它的线索去找原始出处，补上核查机构的原文和数据，把能核实的部分逐条对了一遍。&lt;/p&gt;
 &lt;h2 data-id="heading-0"&gt;目录&lt;/h2&gt;
 &lt;ol&gt;
@@ -3073,249 +3180,7 @@ BENCHMARK_SUMMARY&lt;span class="hljs-selector-class"&gt;.md&lt;/span&gt;。
 &lt;/blockquote&gt;
 &lt;p&gt;你上手试过 GPT-6.3 Astra 了吗？平时在 Codex 里最常用它干什么活，有没有撞上旧版 CLI 报错或者 Daybreak 护栏？欢迎直接在&lt;strong&gt;评论区留言&lt;/strong&gt;聊聊，也可以通过&amp;nbsp;&lt;strong&gt;GitHub（账号&amp;nbsp;&lt;code&gt;598572&lt;/code&gt;）&lt;/strong&gt;&amp;nbsp;或&amp;nbsp;&lt;strong&gt;Gitee（账号&amp;nbsp;&lt;code&gt;xzll-gitee&lt;/code&gt;）&lt;/strong&gt;&amp;nbsp;私下联系我学习交流。&lt;/p&gt;
 &lt;p&gt;我是&lt;strong&gt;蝎子莱莱爱打怪&lt;/strong&gt;（&lt;strong&gt;知识星球&lt;/strong&gt;、公众号、稀土掘金、知乎全网同名，GitHub&amp;nbsp;&lt;code&gt;598572&lt;/code&gt;&amp;nbsp;/ Gitee&amp;nbsp;&lt;code&gt;xzll-gitee&lt;/code&gt;），&lt;strong&gt;9 年老炮资深开发、清华大学出版社签约作者&lt;/strong&gt;，开源项目&amp;nbsp;&lt;strong&gt;OkIM（原名&amp;nbsp;&lt;code&gt;xzll-im&lt;/code&gt;）&lt;/strong&gt;&amp;nbsp;与&amp;nbsp;&lt;strong&gt;&lt;code&gt;xzll-allin-ai&lt;/code&gt;&lt;/strong&gt;&amp;nbsp;作者。聚焦&amp;nbsp;&lt;strong&gt;AI 开发、AI 软件工程提效方法论与 AI 自媒体变现实践&lt;/strong&gt;，后端高并发架构与分布式 IM 技术分享持续输出。只写跑通过的实战与真思考，下篇见。&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;蝎子莱莱，2026 年 12 月于北京。&lt;/em&gt;&lt;/p&gt;</description><link>https://juejin.cn/post/7717966830875017266</link><guid isPermaLink="false">https://juejin.cn/post/7717966830875017266</guid><pubDate>Sat, 12 Dec 2026 04:08:49 GMT</pubDate><dc:creator>蝎子莱莱爱打怪</dc:creator><category>人工智能</category></item><item><title>错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具</title><description>&lt;p&gt;一个人加一个 AI，能不能做出一个真能用的产品？这篇文章记录我从一个真实的家庭需求出发，把手工错题本做成线上工具的完整过程：三个绕不过去的技术难题、一次被用户点醒的隐私认知反转、和 AI 协作开发时的两次成功与一次翻车，以及我对「单人加 AI 究竟能做到哪一步」的判断。&lt;/p&gt;
-&lt;h2 data-id="heading-0"&gt;一、一个做 ERP 的人，为什么去做教育工具&lt;/h2&gt;
-&lt;p&gt;我是一名后端开发者，做了二十多年企业级软件，长期和 ERP、供应链、财务对账、库存调拨这类复杂业务打交道。日常工作里最擅长的事情其实只有一件：&lt;strong&gt;把一个模糊、混乱、重复的业务问题，拆解成清晰的流程、数据模型和可以落地的系统&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;原本以为这个技能只属于企业信息化领域，直到孩子上了高三，我才发现，这套思路在另一个场景里同样适用——错题整理。&lt;/p&gt;
-&lt;p&gt;孩子高三，考试密度很高，成绩一直有起伏。老师反馈了一个很典型的问题：不是知识点完全不会，而是经常在一些「低级错误」上丢分，而且同一类错误会反复出现。这次考试错了，订正完，过两周换一张卷子，类似的坑又踩一遍。&lt;/p&gt;
-&lt;p&gt;老师给的建议很明确：每次考试之后及时整理错题，建立错题本，把错题对应的薄弱点找出来，针对这些薄弱点反复练习、反复熟悉，直到形成条件反射，真正做到「不二过」。&lt;/p&gt;
-&lt;p&gt;方法论本身没有问题，问题出在&lt;strong&gt;执行成本&lt;/strong&gt;上。真正陪着孩子做了几次错题本之后，我发现手工整理有三个绕不过去的痛点。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;抄题太耗时&lt;/strong&gt;。高三试卷多、错题也多，一道题从题干到选项完整抄一遍，再手写正确答案，单科一套卷子下来就要花掉大量时间。孩子的时间本来就被各科作业占满，错题本很容易变成「负担」，而不是「提分工具」。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;订正和核对的过程很机械&lt;/strong&gt;。抄完题目、写下正确答案之后，还要回头比对：原来错在哪里、正确解法是什么、是计算失误、审题不清，还是某个知识点没掌握。这个过程高度重复，却又不能省略，因为只有搞清楚「错因」，错题本才有价值。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;薄弱点最难靠人工归纳&lt;/strong&gt;。一道错题背后可能对应一个知识点，也可能对应一类解题习惯。十几道错题散落在不同试卷里，让孩子自己总结「我到底哪一类题总错」，往往只能凭感觉，很难抓准关键。错题本抄了厚厚一本，薄弱点依然是模糊的。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;结果就是：方法是对的，但手工执行的成本太高，孩子很难长期坚持，错题本最后常常变成「抄题本」，而不是「提分本」。&lt;/p&gt;
-&lt;p&gt;那天我在想：有没有什么办法，能把这件事变得简单、方便，让孩子愿意持续做下去？&lt;/p&gt;
-&lt;p&gt;我做了这么多年系统，第一反应是回到问题本质：&lt;strong&gt;错题整理这件事，本质上是一个「采集—结构化—归类—复习」的重复流程&lt;/strong&gt;。而重复性、规律性强的工作，正是软件和 AI 最擅长处理的。&lt;/p&gt;
-&lt;p&gt;于是一个想法冒了出来：能不能做一个工具，让它自动把试卷里的错题识别、整理出来，自动归纳每道题对应的薄弱点，再让孩子围绕这些错题和薄弱点反复复习、加深印象？&lt;/p&gt;
-&lt;h2 data-id="heading-1"&gt;二、想清楚「错题本到底是什么」&lt;/h2&gt;
-&lt;p&gt;说来惭愧，我其实并不太清楚错题本应该长什么样。我印象里的错题本，就是看到孩子在大本子上手写，加上我自己上学时的一点模糊记忆。&lt;/p&gt;
-&lt;p&gt;后来我专门去问了老师：错题本到底该怎么设计？老师的回答很简单——&lt;strong&gt;不用把它想得多复杂、多严重，它本质上就是学生在考试中做错的题的汇总&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;这句话一下就通了。字面意义上，错题本就是把试卷里做错的题目汇总到一起。那接下来要解决的就是两个问题：怎么知道哪道题错了、正确答案从哪里来？顺着这两点往下拆，我遇到了三个必须解决的技术难题。&lt;/p&gt;
-&lt;h3 data-id="heading-2"&gt;难题一：错题怎么自动找出来&lt;/h3&gt;
-&lt;p&gt;直觉方案是图像识别：老师在试卷上打叉的是错的，打对勾的是对的。&lt;/p&gt;
-&lt;p&gt;但现实很快打脸。现在的考试，试卷和答题卡基本都是分开的：&lt;strong&gt;试卷上并没有对错，对错全在答题卡上&lt;/strong&gt;。这意味着必须在试卷和答题卡之间建立对应关系——先知道答题卡上第几题错了，再反推回试卷上对应的那道题，才能拿到完整的错题原型。&lt;/p&gt;
-&lt;p&gt;所以识别不能只识别一张图，而是要把两份材料关联起来：题目从试卷来，对错从答题卡来，两边要能对上。&lt;/p&gt;
-&lt;h3 data-id="heading-3"&gt;难题二：正确答案从哪来&lt;/h3&gt;
-&lt;p&gt;只把错题汇总在一起，没有任何意义。如果还要孩子去问老师一遍正确答案、再手抄上去，这个工具的降本增效就完全不成立了。&lt;/p&gt;
-&lt;p&gt;我的解法是接入大模型：把识别出来的原题传入模型，由模型生成对应的标准答案和完整解题步骤，再把标准答案和孩子原本的错误作答并列展示，形成对错对比。&lt;/p&gt;
-&lt;p&gt;在这个工具里，模型的分工是两段式的：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;视觉模型&lt;/strong&gt;负责试卷、答题卡的图像识别；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;文本大模型（DeepSeek V4 Pro&lt;/strong&gt;）负责题目解析、生成标准答案、分析错因、归纳知识点。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;两段式调用的关键代码（示意）：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-python" lang="python"&gt;&lt;span class="hljs-comment"&gt;# ① 视觉模型：识别试卷 + 答题卡，按题号对齐，挑出错题&lt;/span&gt;
-ocr = vision_model.extract(exam=exam_img, card=card_img, match_by=&lt;span class="hljs-string"&gt;"题号"&lt;/span&gt;)
-wrong = [q &lt;span class="hljs-keyword"&gt;for&lt;/span&gt; q &lt;span class="hljs-keyword"&gt;in&lt;/span&gt; ocr &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; q[&lt;span class="hljs-string"&gt;"wrong"&lt;/span&gt;]]
-
-&lt;span class="hljs-comment"&gt;# ② 文本大模型：生成标准答案、错因、知识点&lt;/span&gt;
-resp = client.chat.completions.create(
-    model=&lt;span class="hljs-string"&gt;"DeepSeek V4 Pro"&lt;/span&gt;,  &lt;span class="hljs-comment"&gt;#模型从配置中获取&lt;/span&gt;
-    response_format={&lt;span class="hljs-string"&gt;"type"&lt;/span&gt;: &lt;span class="hljs-string"&gt;"json_object"&lt;/span&gt;},
-    messages=[{&lt;span class="hljs-string"&gt;"role"&lt;/span&gt;: &lt;span class="hljs-string"&gt;"user"&lt;/span&gt;, &lt;span class="hljs-string"&gt;"content"&lt;/span&gt;: PROMPT.&lt;span class="hljs-built_in"&gt;format&lt;/span&gt;(question=wrong)}],
-)
-result = json.loads(resp.choices[&lt;span class="hljs-number"&gt;0&lt;/span&gt;].message.content)
-&lt;span class="hljs-keyword"&gt;return&lt;/span&gt; validate(result)   &lt;span class="hljs-comment"&gt;# 过一遍验收集：字段、格式、分数极值、选项分布&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;h3 data-id="heading-4"&gt;难题三：怎么验证它做出来的东西是对的&lt;/h3&gt;
-&lt;p&gt;这是我踩得最深的一块。高三试卷的现实情况很糟：折叠、反光、光线不足、字迹潦草、边角缺失，都会导致识别缺字、漏内容、错位。而大模型有一个众所周知的问题——&lt;strong&gt;幻觉&lt;/strong&gt;。你给它一段残缺的内容，它不会告诉你「这里看不清」，而是自动脑补出一个看起来合理、实际根本不存在的东西。题目补错了，后面的答案、错因、知识点归纳就全是错的。&lt;/p&gt;
-&lt;p&gt;做了二十年企业系统，我有一个根深蒂固的判断：&lt;strong&gt;没有校验机制的功能，等于没有功能。测试先于开发&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;所以我沿用了以前做项目的老办法：先定验收标准，再写功能。专门搭了一套验收集和测试集，自定义校验口径，包括：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;图片是否完整、清晰度是否达标；&lt;/li&gt;
-&lt;li&gt;识别出的文本是否符合题目格式规范；&lt;/li&gt;
-&lt;li&gt;生成的答案是否在合理范围内，比如分数极值、选项分布、题型逻辑；&lt;/li&gt;
-&lt;li&gt;必填字段是否缺失。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;功能写完，跑一遍验收集，看有没有问题。这套做法不新鲜，就是做过系统的人都会做的那一套，但它在 AI 场景里格外重要——因为 AI 出错的时候，往往错得很像对的。&lt;/p&gt;
-&lt;h2 data-id="heading-5"&gt;三、功能跑通之后，我发现真正的核心是隐私&lt;/h2&gt;
-&lt;p&gt;几轮迭代下来，工具的核心流程慢慢成型，功能上能用了。但回头一看，还有一堆边界和隐私风险没处理。&lt;/p&gt;
-&lt;p&gt;最直接的问题：用户上传试卷和答题卡，系统怎么知道这份资料是谁的？我作为开发者，能不能看到所有人上传的试卷和成绩？没有隔离，就是隐私泄露。&lt;/p&gt;
-&lt;p&gt;这个问题对我其实很熟悉。做 ERP 这类企业系统的时候，&lt;strong&gt;租户隔离、数据权限&lt;/strong&gt;本来就是标配。只是最开始做这个工具，初衷是给自己孩子用，一心想着先把识别跑通，账号体系暂时跳过了。&lt;/p&gt;
-&lt;p&gt;补上之后，规则很明确：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;手机号验证码登录，密码加密存储；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;试卷、答题卡、错题记录、成绩数据，全部按用户做隔离；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;一个用户只能访问属于自己的数据，看不到别人的。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;一个家庭多个孩子怎么处理？这块还没做完，暂时按一个账号对一个孩子来处理。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 data-id="heading-6"&gt;家长的一句话，让我重新理解了「什么才是核心功能」&lt;/h3&gt;
-&lt;p&gt;真正让我改变开发重心的，是和试用家长聊天时的一个发现。&lt;/p&gt;
-&lt;p&gt;我原以为，大家会关心识别准不准、解析够不够好。但家长们的态度高度一致：&lt;strong&gt;识别偶尔错一两道题、解析有点小瑕疵，都不是大事；但孩子的试卷、作答、成绩、薄弱点，绝对不能让别人看到&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;对家长和学生来说，功能瑕疵是小事，隐私泄露是大事。试卷和成绩是孩子最核心的学业隐私，一旦数据串了、权限没收住，所有学生的数据互相可见，问题就严重了。&lt;/p&gt;
-&lt;p&gt;那一刻我意识到一个很要命的偏差：&lt;strong&gt;我在优化「识别准确率」这种锦上添花的东西，而用户真正的核心诉求是「我的数据只有我能看」&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;于是我立刻调整重心，把大量时间花在数据隔离和隐私安全上，并且专门为这块单独建了测试用例和验证口径，反复回归，一条条验证权限边界：换个账号能不能看到别人的数据、越权请求能不能被拦住、导出功能会不会绕开权限，家庭组怎么处理。&lt;/p&gt;
-&lt;p&gt;这件事后来想想，和企业系统的经验是相通的：&lt;strong&gt;在 To B 和 To C 的产品里，安全往往不是功能，而是前提&lt;/strong&gt;。&lt;/p&gt;
-&lt;h2 data-id="heading-7"&gt;四、和 AI 协作开发的真实体验&lt;/h2&gt;
-&lt;h3 data-id="heading-8"&gt;最初的惶恐：从写一小段到做一个完整系统&lt;/h3&gt;
-&lt;p&gt;这个工具的开发，我没有用太多工具，主力就是 &lt;strong&gt;WorkBuddy&lt;/strong&gt;，后面接的是 &lt;strong&gt;DeepSeek V4 Pro&lt;/strong&gt; 模型。&lt;/p&gt;
-&lt;p&gt;说实话，一开始心里是惶恐的。以前我用 Codex 这类工具，顶多让它写一小段代码，或者审计一段代码，没有真正让它承担太多功能，更别说从零做一个完整工具。&lt;/p&gt;
-&lt;p&gt;这种体验很像我以前带团队。过去带初级、中级工程师，我要把想法讲清楚，把图画出来，反复沟通、来回迭代，磨合几次之后，他们才能真正领会我的意思。现在和 AI 协作，感觉像带了一群初级开发——只不过这群「初级开发」的效率高得吓人。&lt;/p&gt;
-&lt;h3 data-id="heading-9"&gt;一次成功的性能改造：AI 十分钟改完&lt;/h3&gt;
-&lt;p&gt;工具早期识别性能很差，一张试卷经常要识别半分钟以上。更要命的是，界面上没有任何提示，只有一句「正在识别图像」。&lt;/p&gt;
-&lt;p&gt;我站在用户角度想：如果我是家长，等半分钟还看不到任何反馈，大概率会以为系统卡死了，直接关掉页面。&lt;/p&gt;
-&lt;p&gt;于是我把问题直接抛给 AI：识别太慢、界面没有提示，用户体验太差，怎么解决？它很快给出了完整的排查和方案：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;定位原因&lt;/strong&gt;：上传的图片体积太大，视觉模型处理耗时长；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;优化一&lt;/strong&gt;：在提交给视觉模型之前，先对图片做不失真压缩，再发起识别；&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;图片不失真压缩的关键代码（示意）：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-python" lang="python"&gt;&lt;span class="hljs-keyword"&gt;from&lt;/span&gt; PIL &lt;span class="hljs-keyword"&gt;import&lt;/span&gt; Image
-&lt;span class="hljs-keyword"&gt;import&lt;/span&gt; io
-
-&lt;span class="hljs-keyword"&gt;def&lt;/span&gt; &lt;span class="hljs-title function_"&gt;compress_for_vision&lt;/span&gt;(&lt;span class="hljs-params"&gt;data: &lt;span class="hljs-built_in"&gt;bytes&lt;/span&gt;, max_side=&lt;span class="hljs-number"&gt;1600&lt;/span&gt;, quality=&lt;span class="hljs-number"&gt;82&lt;/span&gt;&lt;/span&gt;) -&amp;gt; &lt;span class="hljs-built_in"&gt;bytes&lt;/span&gt;:
-    im = Image.&lt;span class="hljs-built_in"&gt;open&lt;/span&gt;(io.BytesIO(data)).convert(&lt;span class="hljs-string"&gt;"RGB"&lt;/span&gt;)
-    im.thumbnail((max_side, max_side), Image.LANCZOS)   &lt;span class="hljs-comment"&gt;# 只缩边，不裁内容&lt;/span&gt;
-    buf = io.BytesIO()
-    im.save(buf, &lt;span class="hljs-string"&gt;"JPEG"&lt;/span&gt;, quality=quality, optimize=&lt;span class="hljs-literal"&gt;True&lt;/span&gt;)
-    &lt;span class="hljs-keyword"&gt;return&lt;/span&gt; buf.getvalue()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;优化二&lt;/strong&gt;：在识别过程中给用户明确反馈，比如提示「视觉模型正在识别试卷」，并展示时间进度。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;进度提示的前后端关键代码（示意）：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-python" lang="python"&gt;&lt;span class="hljs-comment"&gt;# 后端：Server-Sent Events 流式推送进度&lt;/span&gt;
-&lt;span class="hljs-meta"&gt;@app.post(&lt;span class="hljs-params"&gt;&lt;span class="hljs-string"&gt;"/api/recognize"&lt;/span&gt;&lt;/span&gt;)&lt;/span&gt;
-&lt;span class="hljs-keyword"&gt;async&lt;/span&gt; &lt;span class="hljs-keyword"&gt;def&lt;/span&gt; &lt;span class="hljs-title function_"&gt;recognize&lt;/span&gt;(&lt;span class="hljs-params"&gt;file: UploadFile = File(&lt;span class="hljs-params"&gt;...&lt;/span&gt;)&lt;/span&gt;):
-    raw = &lt;span class="hljs-keyword"&gt;await&lt;/span&gt; file.read()   &lt;span class="hljs-comment"&gt;# 先读进内存：请求返回后 UploadFile 会被关闭&lt;/span&gt;
-    &lt;span class="hljs-keyword"&gt;def&lt;/span&gt; &lt;span class="hljs-title function_"&gt;steps&lt;/span&gt;():
-        &lt;span class="hljs-keyword"&gt;yield&lt;/span&gt; &lt;span class="hljs-string"&gt;"data: 正在压缩图片\n\n"&lt;/span&gt;
-        img = compress_for_vision(raw)
-        &lt;span class="hljs-keyword"&gt;yield&lt;/span&gt; &lt;span class="hljs-string"&gt;"data: 视觉模型正在识别试卷\n\n"&lt;/span&gt;
-        result = analyze(img)
-        &lt;span class="hljs-keyword"&gt;yield&lt;/span&gt; &lt;span class="hljs-string"&gt;f"data: done|&lt;span class="hljs-subst"&gt;{json.dumps(result, ensure_ascii=&lt;span class="hljs-literal"&gt;False&lt;/span&gt;)}&lt;/span&gt;\n\n"&lt;/span&gt;
-    &lt;span class="hljs-keyword"&gt;return&lt;/span&gt; StreamingResponse(steps(), media_type=&lt;span class="hljs-string"&gt;"text/event-stream"&lt;/span&gt;)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code class="hljs language-js" lang="js"&gt;&lt;span class="hljs-comment"&gt;// 前端：fetch 发 POST（带文件），再读流式响应逐条显示进度&lt;/span&gt;
-&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; fd = &lt;span class="hljs-keyword"&gt;new&lt;/span&gt; &lt;span class="hljs-title class_"&gt;FormData&lt;/span&gt;(); fd.&lt;span class="hljs-title function_"&gt;append&lt;/span&gt;(&lt;span class="hljs-string"&gt;'file'&lt;/span&gt;, fileInput.&lt;span class="hljs-property"&gt;files&lt;/span&gt;[&lt;span class="hljs-number"&gt;0&lt;/span&gt;]);
-&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; resp = &lt;span class="hljs-keyword"&gt;await&lt;/span&gt; &lt;span class="hljs-title function_"&gt;fetch&lt;/span&gt;(&lt;span class="hljs-string"&gt;'/api/recognize'&lt;/span&gt;, { &lt;span class="hljs-attr"&gt;method&lt;/span&gt;: &lt;span class="hljs-string"&gt;'POST'&lt;/span&gt;, &lt;span class="hljs-attr"&gt;body&lt;/span&gt;: fd });
-&lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (!resp.&lt;span class="hljs-property"&gt;ok&lt;/span&gt;) &lt;span class="hljs-keyword"&gt;return&lt;/span&gt; &lt;span class="hljs-title function_"&gt;showProgress&lt;/span&gt;(&lt;span class="hljs-string"&gt;'识别失败，请重试'&lt;/span&gt;);
-&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; reader = resp.&lt;span class="hljs-property"&gt;body&lt;/span&gt;.&lt;span class="hljs-title function_"&gt;getReader&lt;/span&gt;(), decoder = &lt;span class="hljs-keyword"&gt;new&lt;/span&gt; &lt;span class="hljs-title class_"&gt;TextDecoder&lt;/span&gt;();
-&lt;span class="hljs-keyword"&gt;let&lt;/span&gt; buf = &lt;span class="hljs-string"&gt;''&lt;/span&gt;;
-&lt;span class="hljs-keyword"&gt;for&lt;/span&gt; (;;) {
-  &lt;span class="hljs-keyword"&gt;const&lt;/span&gt; { done, value } = &lt;span class="hljs-keyword"&gt;await&lt;/span&gt; reader.&lt;span class="hljs-title function_"&gt;read&lt;/span&gt;();
-  buf += decoder.&lt;span class="hljs-title function_"&gt;decode&lt;/span&gt;(value, { &lt;span class="hljs-attr"&gt;stream&lt;/span&gt;: &lt;span class="hljs-literal"&gt;true&lt;/span&gt; });
-  &lt;span class="hljs-keyword"&gt;const&lt;/span&gt; frames = buf.&lt;span class="hljs-title function_"&gt;split&lt;/span&gt;(&lt;span class="hljs-regexp"&gt;/\r?\n\r?\n/&lt;/span&gt;);   &lt;span class="hljs-comment"&gt;// SSE 每条消息以空行结尾&lt;/span&gt;
-  buf = done ? &lt;span class="hljs-string"&gt;''&lt;/span&gt; : frames.&lt;span class="hljs-title function_"&gt;pop&lt;/span&gt;();           &lt;span class="hljs-comment"&gt;// 未收尾的半条留到下一轮&lt;/span&gt;
-  &lt;span class="hljs-keyword"&gt;for&lt;/span&gt; (&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; f &lt;span class="hljs-keyword"&gt;of&lt;/span&gt; frames) {
-    &lt;span class="hljs-keyword"&gt;const&lt;/span&gt; msg = f.&lt;span class="hljs-title function_"&gt;replace&lt;/span&gt;(&lt;span class="hljs-regexp"&gt;/^data: /&lt;/span&gt;, &lt;span class="hljs-string"&gt;''&lt;/span&gt;).&lt;span class="hljs-title function_"&gt;trim&lt;/span&gt;();
-    &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (!msg) &lt;span class="hljs-keyword"&gt;continue&lt;/span&gt;;
-    &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (msg.&lt;span class="hljs-title function_"&gt;startsWith&lt;/span&gt;(&lt;span class="hljs-string"&gt;'done|'&lt;/span&gt;)) &lt;span class="hljs-title function_"&gt;render&lt;/span&gt;(&lt;span class="hljs-title class_"&gt;JSON&lt;/span&gt;.&lt;span class="hljs-title function_"&gt;parse&lt;/span&gt;(msg.&lt;span class="hljs-title function_"&gt;slice&lt;/span&gt;(&lt;span class="hljs-number"&gt;5&lt;/span&gt;)));
-    &lt;span class="hljs-keyword"&gt;else&lt;/span&gt; &lt;span class="hljs-title function_"&gt;showProgress&lt;/span&gt;(msg);   &lt;span class="hljs-comment"&gt;// 正在压缩图片 / 视觉模型正在识别试卷&lt;/span&gt;
-  }
-  &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (done) &lt;span class="hljs-keyword"&gt;break&lt;/span&gt;;
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;我看完方案，确认这正是我想要的，就回了一句：好，就这么做。大约十分钟之后，它告诉我功能已经完成。我亲自测试了一遍：图片确实在提交前被压缩了，识别过程中的提示和进度也正常出现。&lt;/p&gt;
-&lt;p&gt;那一刻的感受很直接：&lt;strong&gt;只要你把需求说清楚，AI 会非常忠实地按照你的要求去实现，而且执行速度极快&lt;/strong&gt;。&lt;/p&gt;
-&lt;h3 data-id="heading-10"&gt;一次翻车：我说「科技感」，它给我一片黑色宇宙&lt;/h3&gt;
-&lt;p&gt;但 AI 也不是每次都能一次做对，最典型的一次是界面美化。&lt;/p&gt;
-&lt;p&gt;最初的界面非常素净：白底，中间一个很大的拖拽区域，让用户把照片拖进去。我觉得太单调，就对 AI 说：「你把界面搞得炫一点，有科技感一点。」&lt;/p&gt;
-&lt;p&gt;结果它吭哧吭哧花了20分钟，比加个功能还慢，最后做出一个黑乎乎的界面，上面还带着几朵闪电，整体感觉像在黑暗宇宙里漂浮的星光。&lt;/p&gt;
-&lt;p&gt;我当时就意识到一个问题：&lt;strong&gt;「炫一点」「科技感一点」这种模糊的主观描述，AI 是理解不了的&lt;/strong&gt;。这和你把同样的话讲给一个美工听是一样的——美工也不知道你说的「科技感」具体是什么，只能按照他自己的理解去做。运气好，结果和你想的一致；运气不好，大多数时候会大相径庭。&lt;/p&gt;
-&lt;p&gt;于是我换了一种说法，给出非常具体的指令：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;把界面改成浅色调，带一点暖意，以白色、浅绿和浅黄为主色，字体改得锐利一些。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;这一次它立刻听懂了，做出来的界面明显好看了很多。&lt;/p&gt;
-&lt;h3 data-id="heading-11"&gt;第二个工具：一句话把杂乱页面拆成三个页签&lt;/h3&gt;
-&lt;p&gt;同样的经验，在我做另一个工具时又验证了一次。那个工具最初只想做一个连锁门店营销规则问答的 RAG 功能，后来做着做着，又把营销、对账这些功能加了进去。功能一多，全部挤在同一个界面里，看起来很乱。&lt;/p&gt;
-&lt;p&gt;我对 AI 说：把这些功能拆开，放到几个不同的页签里。它很清晰地理解了我的意思，很快把功能拆成了三个页签：&lt;strong&gt;对账、规则、数字助理&lt;/strong&gt;。界面一下子就清爽了。&lt;/p&gt;
-&lt;h3 data-id="heading-12"&gt;我的经验：把需求说精确，是第一原则&lt;/h3&gt;
-&lt;p&gt;几次合作下来，我最大的体会有三条。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第一，需求必须精确&lt;/strong&gt;。不要用模糊的主观印象下指令。AI 很像人：你给它模糊的描述，它只能靠猜；你给它明确的现状、目标和约束，它才能稳定地交付。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第二，它比人强在几个地方&lt;/strong&gt;：效率高、不偷懒、不情绪化，不会因为理解偏差而产生抵触。只要需求清晰，它会忠实执行。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;第三，但人不能当甩手掌柜&lt;/strong&gt;。架构怎么定、需求怎么拆、代码怎么审、结果怎么验收，仍然必须由人把关。AI 产出的每一段代码，我都会看改动、做边界测试和回归验证，不会直接上线。&lt;/p&gt;
-&lt;p&gt;如果把这套协作方式总结成一个给 AI 下指令的模板，我会建议按四步说清楚：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;现状&lt;/strong&gt;：现在是什么样子，具体问题是什么，比如「识别一张试卷要半分钟，界面无进度提示」；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;目标&lt;/strong&gt;：要改成什么样，尽量可描述、可验证，比如「提交前压缩图片，识别中显示进度」；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;约束&lt;/strong&gt;：技术栈、不能改动的部分、兼容性要求；&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;验收标准&lt;/strong&gt;：怎么算完成，比如「压缩后识别结果不变，进度条正常显示」。&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;strong&gt;AI 放大的从来不是「会偷懒的人」的效率，而是「会提需求、会做验收」的人的效率&lt;/strong&gt;。&lt;/p&gt;
-&lt;h2 data-id="heading-13"&gt;五、技术选型：为什么这次没用我最熟的 Java&lt;/h2&gt;
-&lt;p&gt;很多朋友会问：你做了二十年 Java，为什么这个工具用 Python？&lt;/p&gt;
-&lt;p&gt;选型的第一原则永远是：&lt;strong&gt;看项目需求，而不是看自己最顺手&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;这个项目的定位很清楚：一个人加一个 AI，快速上线，先给自家孩子用。核心功能也就两三件事——拍照上传、识别内容、调用大模型输出答案和解析。这几件事天然贴近大模型生态，&lt;strong&gt;Python 直接调用大模型，几十行代码就能跑通&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;如果换成 Java，光是引依赖、搭架子、把模型服务接起来，估计就要三四天。而且 Java 这套东西比较重，运行时对服务器资源要求也高；Python 轻、启动快、资源占用低。&lt;/p&gt;
-&lt;p&gt;当然这不代表 Java 不行。如果是正式的企业级系统，我大概率还是会选 Java——两者生态、稳定性、运维体系的侧重点完全不同。像我这种本质上是「小而快」的工具，没必要上重装武器。&lt;/p&gt;
-&lt;p&gt;前端也是同一个道理：我直接用原生 JS，没有上 Vue、React 这类框架，同样是为了轻、少依赖、一个人维护省心。&lt;/p&gt;
-&lt;h2 data-id="heading-14"&gt;六、整体业务流程&lt;/h2&gt;
-&lt;p&gt;整个链路并不复杂，一共六步：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9ef416af427f486e825b98bf84496d2e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LuZ5Lq65oqa5oiR6aG2:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798981143&amp;amp;x-signature=neMVI9W0%2Bl1x5lRyL93BACw0Tdw%3D" alt="图 1　上传页：试卷与答题卡双上传区" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;图 1　上传页：试卷与答题卡双上传区&lt;/em&gt;&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;拍照上传&lt;/strong&gt;试卷和答题卡，分别提取两份材料上的题目与作答内容；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;对错判定&lt;/strong&gt;：把试卷题目和答题卡上的答案匹配起来，识别出哪些是错题；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;错因归类&lt;/strong&gt;：对每一道错题做归因分析；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;薄弱点统计&lt;/strong&gt;：按知识点汇总，沉淀出孩子对应的薄弱环节；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;生成错题本&lt;/strong&gt;：把错题、标准答案、解题思路汇总成线上错题本，可导出 PDF；&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;反复复习&lt;/strong&gt;：点开错题本，一遍遍重做，直到全部做对为止。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/42e4ad26ca2a46509bd22b8e9c8ec459~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LuZ5Lq65oqa5oiR6aG2:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798981143&amp;amp;x-signature=Rujjf5%2B8vOx9Lk8CP%2BajdvSj5qA%3D" alt="图 2　已入库错题本：科目 / 题号 / 错因 / 知识点一览" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;图 2　已入库错题本：科目 / 题号 / 错因 / 知识点一览，逐条可点「详情」&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/51a2259201ab4608b9de608c4a6be0b3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LuZ5Lq65oqa5oiR6aG2:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798981143&amp;amp;x-signature=RDFT9qSpz4HPXhadshx1kW2XaPg%3D" alt="图 3　解题详情：题目、你的答案 / 正确答案对比、完整解题过程" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;图 3　解题详情：题目、你的答案 / 正确答案对比、完整解题过程&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;流程是骨架。前面讲的那些边界校验、隐私隔离、幻觉兜底，才是让这个骨架真正能站住的血肉。&lt;/p&gt;
-&lt;h2 data-id="heading-15"&gt;七、两次重大改进，都来自用户&lt;/h2&gt;
-&lt;h3 data-id="heading-16"&gt;第一次：我以前压根没想到答题卡&lt;/h3&gt;
-&lt;p&gt;最开始我只设计了「上传试卷」这一条路径。原因很朴素：那阵子孩子拿回来的卷子，是直接在卷面上作答、老师直接在卷面批改的，我自然就没有考虑答题卡的事。&lt;/p&gt;
-&lt;p&gt;直到有家长问我一句：&lt;strong&gt;答题卡也要拍照上传吗&lt;/strong&gt;？&lt;/p&gt;
-&lt;p&gt;我一下就反应过来了。现在大部分考试都是试卷和答题卡分开的，答案写在答题卡上，试卷本身干干净净。只上传试卷，根本拿不到孩子的作答，自然也就识别不出错题。&lt;/p&gt;
-&lt;p&gt;顺着这个需求，我才补上了双上传区：试卷、答题卡分开上传，再做同一份试卷的匹配校验，以答题卡作为判断对错的基准。&lt;/p&gt;
-&lt;h3 data-id="heading-17"&gt;第二次：一行里塞不下理科的解题步骤&lt;/h3&gt;
-&lt;p&gt;最初版本的错题本，就是把错题一条条罗列在页面上，整体导出 PDF。&lt;/p&gt;
-&lt;p&gt;家长用了之后反馈：导出后只能看到错题和答案，但数学、物理、化学这类理科题，解题过程往往非常长，在一行里根本显示不全，看起来很难看。&lt;/p&gt;
-&lt;p&gt;顺着这个反馈，我改成了：每条错题只保留精简摘要，后面加一个详情按钮；点开弹窗，专门展示完整的正确答案和解题过程。列表页清爽，大段推导也有地方放。&lt;/p&gt;
-&lt;p&gt;这两件事给了我同一个感受：&lt;strong&gt;自己做产品，很容易困在自己熟悉的场景里，内部自测永远替代不了真实用户的反馈&lt;/strong&gt;。很多好用的功能不是我提前设计出来的，是用户帮我发现的。&lt;/p&gt;
-&lt;h2 data-id="heading-18"&gt;八、一个人加 AI，能力边界在哪&lt;/h2&gt;
-&lt;p&gt;一路做下来，我也在反复想一个问题：一个人配一个 AI，到底能做到哪一步？&lt;/p&gt;
-&lt;p&gt;我的判断是：&lt;strong&gt;边界就在「工具级、小系统」和「企业级、生产级」之间&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;举个很直观的例子。一个人加 AI，写一套进销存，给单个门店、小商店用，是完全可行的。业务简单、数据量不大、流程收敛，自己把控需求、写代码、做测试，足够支撑日常使用。&lt;/p&gt;
-&lt;p&gt;但想做覆盖上下游的完整供应链系统，难度就完全不是一个维度了。哪怕是单门店进销存本身，很多细节也难以一次考虑周全：比如促销活动、营销玩法这类东西，规则叠加、优惠互斥、成本分摊，闭门设计的时候极容易漏。&lt;/p&gt;
-&lt;p&gt;还有更硬的一面：海量数据下的性能瓶颈、并发冲突、对账一致性、多方协同权限。这些问题，都不是靠一个人加上 AI 就能面面俱到的。&lt;/p&gt;
-&lt;p&gt;企业级复杂系统，本质上是在&lt;strong&gt;大量现场反馈、多角色协作、持续踩坑&lt;/strong&gt;的过程里慢慢沉淀出来的。很多需求和边界，只有真的跑到生产环境里去，被真实业务撞过，才会浮出水面。&lt;/p&gt;
-&lt;p&gt;所以我的结论是：&lt;strong&gt;AI 极大放大了个人交付的效率，适合做场景收敛、目标明确的工具和小系统；但它替代不了团队在复杂业务现场持续打磨、共同验证的过程&lt;/strong&gt;。这个错题工具让我验证了前者，也让我更清楚地看到了后者的门槛在哪里。&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;项目已经开源，MIT 协议，可以直接跑起来：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2Flangman650%2Fscore-analyzer" target="_blank" title="https://github.com/langman650/score-analyzer" ref="nofollow noopener noreferrer"&gt;github.com/langman650/…&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;仓库里带了一份 59 项的验收脚本，改完代码跑一遍就知道有没有把别人的数据搞串。&lt;/p&gt;</description><link>https://juejin.cn/post/7717591358976229419</link><guid isPermaLink="false">https://juejin.cn/post/7717591358976229419</guid><pubDate>Fri, 11 Dec 2026 01:47:33 GMT</pubDate><dc:creator>仙人抚我顶</dc:creator><category>人工智能</category><category>Python</category></item><item><title>停更半年，从前端转到 Agent 的真实经历与思考</title><description>&lt;p&gt;大家好，我是 Jimmy。上一次更新还是在 5 月份，转眼到了 11 月 20 多号，整整停更了半年。&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;蝎子莱莱，2026 年 12 月于北京。&lt;/em&gt;&lt;/p&gt;</description><link>https://juejin.cn/post/7717966830875017266</link><guid isPermaLink="false">https://juejin.cn/post/7717966830875017266</guid><pubDate>Sat, 12 Dec 2026 04:08:49 GMT</pubDate><dc:creator>蝎子莱莱爱打怪</dc:creator><category>人工智能</category></item><item><title>停更半年，从前端转到 Agent 的真实经历与思考</title><description>&lt;p&gt;大家好，我是 Jimmy。上一次更新还是在 5 月份，转眼到了 11 月 20 多号，整整停更了半年。&lt;/p&gt;
 &lt;p&gt;这篇算是一次“停更半年坦白局”。我想把这半年经历的裁员、生病、offer 被鸽、换城市，以及从前端转行做 Agent 的过程完整记录下来，也顺便聊聊我对 AI 时代程序员出路的一些判断，和接下来的更新计划。&lt;/p&gt;
 &lt;h2 data-id="heading-0"&gt;停更这半年发生了什么&lt;/h2&gt;
 &lt;p&gt;停更的原因有好几个，挑重点来说，第一件就是被裁员了。上一家公司的业务发生了很大调整，我在 7 月底离开。&lt;/p&gt;

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Fri, 01 Jan 2027 22:52:50 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>掘金人工智能本月最热</title><link>https://juejin.im/ai?sort=monthly_hottest</link><atom:link href="https://raw.githubusercontent.com/chq201019/rss-feeds/main/feeds/juejin-trending-ai-monthly.xml" rel="self" type="application/rss+xml" /><description>掘金人工智能本月最热 - Powered by RSSHub</description><generator>RSSHub</generator><webMaster>contact@rsshub.app (RSSHub)</webMaster><language>en</language><lastBuildDate>Sat, 02 Jan 2027 03:13:31 GMT</lastBuildDate><ttl>60</ttl><item><title>GPT-Ada 再次论证了大睡理论的合理性</title><description>&lt;blockquote&gt;
 &lt;ul&gt;
 &lt;li&gt;作者：陈大鱼头&lt;/li&gt;
 &lt;li&gt;GitHub：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2FKRISACHAN" target="_blank" title="https://github.com/KRISACHAN" ref="nofollow noopener noreferrer"&gt;KRISACHAN&lt;/a&gt;&lt;/li&gt;
@@ -3180,7 +3180,249 @@ BENCHMARK_SUMMARY&lt;span class="hljs-selector-class"&gt;.md&lt;/span&gt;。
 &lt;/blockquote&gt;
 &lt;p&gt;你上手试过 GPT-6.3 Astra 了吗？平时在 Codex 里最常用它干什么活，有没有撞上旧版 CLI 报错或者 Daybreak 护栏？欢迎直接在&lt;strong&gt;评论区留言&lt;/strong&gt;聊聊，也可以通过&amp;nbsp;&lt;strong&gt;GitHub（账号&amp;nbsp;&lt;code&gt;598572&lt;/code&gt;）&lt;/strong&gt;&amp;nbsp;或&amp;nbsp;&lt;strong&gt;Gitee（账号&amp;nbsp;&lt;code&gt;xzll-gitee&lt;/code&gt;）&lt;/strong&gt;&amp;nbsp;私下联系我学习交流。&lt;/p&gt;
 &lt;p&gt;我是&lt;strong&gt;蝎子莱莱爱打怪&lt;/strong&gt;（&lt;strong&gt;知识星球&lt;/strong&gt;、公众号、稀土掘金、知乎全网同名，GitHub&amp;nbsp;&lt;code&gt;598572&lt;/code&gt;&amp;nbsp;/ Gitee&amp;nbsp;&lt;code&gt;xzll-gitee&lt;/code&gt;），&lt;strong&gt;9 年老炮资深开发、清华大学出版社签约作者&lt;/strong&gt;，开源项目&amp;nbsp;&lt;strong&gt;OkIM（原名&amp;nbsp;&lt;code&gt;xzll-im&lt;/code&gt;）&lt;/strong&gt;&amp;nbsp;与&amp;nbsp;&lt;strong&gt;&lt;code&gt;xzll-allin-ai&lt;/code&gt;&lt;/strong&gt;&amp;nbsp;作者。聚焦&amp;nbsp;&lt;strong&gt;AI 开发、AI 软件工程提效方法论与 AI 自媒体变现实践&lt;/strong&gt;，后端高并发架构与分布式 IM 技术分享持续输出。只写跑通过的实战与真思考，下篇见。&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;蝎子莱莱，2026 年 12 月于北京。&lt;/em&gt;&lt;/p&gt;</description><link>https://juejin.cn/post/7717966830875017266</link><guid isPermaLink="false">https://juejin.cn/post/7717966830875017266</guid><pubDate>Sat, 12 Dec 2026 04:08:49 GMT</pubDate><dc:creator>蝎子莱莱爱打怪</dc:creator><category>人工智能</category></item><item><title>停更半年，从前端转到 Agent 的真实经历与思考</title><description>&lt;p&gt;大家好，我是 Jimmy。上一次更新还是在 5 月份，转眼到了 11 月 20 多号，整整停更了半年。&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;蝎子莱莱，2026 年 12 月于北京。&lt;/em&gt;&lt;/p&gt;</description><link>https://juejin.cn/post/7717966830875017266</link><guid isPermaLink="false">https://juejin.cn/post/7717966830875017266</guid><pubDate>Sat, 12 Dec 2026 04:08:49 GMT</pubDate><dc:creator>蝎子莱莱爱打怪</dc:creator><category>人工智能</category></item><item><title>错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具</title><description>&lt;p&gt;一个人加一个 AI，能不能做出一个真能用的产品？这篇文章记录我从一个真实的家庭需求出发，把手工错题本做成线上工具的完整过程：三个绕不过去的技术难题、一次被用户点醒的隐私认知反转、和 AI 协作开发时的两次成功与一次翻车，以及我对「单人加 AI 究竟能做到哪一步」的判断。&lt;/p&gt;
+&lt;h2 data-id="heading-0"&gt;一、一个做 ERP 的人，为什么去做教育工具&lt;/h2&gt;
+&lt;p&gt;我是一名后端开发者，做了二十多年企业级软件，长期和 ERP、供应链、财务对账、库存调拨这类复杂业务打交道。日常工作里最擅长的事情其实只有一件：&lt;strong&gt;把一个模糊、混乱、重复的业务问题，拆解成清晰的流程、数据模型和可以落地的系统&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;原本以为这个技能只属于企业信息化领域，直到孩子上了高三，我才发现，这套思路在另一个场景里同样适用——错题整理。&lt;/p&gt;
+&lt;p&gt;孩子高三，考试密度很高，成绩一直有起伏。老师反馈了一个很典型的问题：不是知识点完全不会，而是经常在一些「低级错误」上丢分，而且同一类错误会反复出现。这次考试错了，订正完，过两周换一张卷子，类似的坑又踩一遍。&lt;/p&gt;
+&lt;p&gt;老师给的建议很明确：每次考试之后及时整理错题，建立错题本，把错题对应的薄弱点找出来，针对这些薄弱点反复练习、反复熟悉，直到形成条件反射，真正做到「不二过」。&lt;/p&gt;
+&lt;p&gt;方法论本身没有问题，问题出在&lt;strong&gt;执行成本&lt;/strong&gt;上。真正陪着孩子做了几次错题本之后，我发现手工整理有三个绕不过去的痛点。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;抄题太耗时&lt;/strong&gt;。高三试卷多、错题也多，一道题从题干到选项完整抄一遍，再手写正确答案，单科一套卷子下来就要花掉大量时间。孩子的时间本来就被各科作业占满，错题本很容易变成「负担」，而不是「提分工具」。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;订正和核对的过程很机械&lt;/strong&gt;。抄完题目、写下正确答案之后，还要回头比对：原来错在哪里、正确解法是什么、是计算失误、审题不清，还是某个知识点没掌握。这个过程高度重复，却又不能省略，因为只有搞清楚「错因」，错题本才有价值。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;薄弱点最难靠人工归纳&lt;/strong&gt;。一道错题背后可能对应一个知识点，也可能对应一类解题习惯。十几道错题散落在不同试卷里，让孩子自己总结「我到底哪一类题总错」，往往只能凭感觉，很难抓准关键。错题本抄了厚厚一本，薄弱点依然是模糊的。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;结果就是：方法是对的，但手工执行的成本太高，孩子很难长期坚持，错题本最后常常变成「抄题本」，而不是「提分本」。&lt;/p&gt;
+&lt;p&gt;那天我在想：有没有什么办法，能把这件事变得简单、方便，让孩子愿意持续做下去？&lt;/p&gt;
+&lt;p&gt;我做了这么多年系统，第一反应是回到问题本质：&lt;strong&gt;错题整理这件事，本质上是一个「采集—结构化—归类—复习」的重复流程&lt;/strong&gt;。而重复性、规律性强的工作，正是软件和 AI 最擅长处理的。&lt;/p&gt;
+&lt;p&gt;于是一个想法冒了出来：能不能做一个工具，让它自动把试卷里的错题识别、整理出来，自动归纳每道题对应的薄弱点，再让孩子围绕这些错题和薄弱点反复复习、加深印象？&lt;/p&gt;
+&lt;h2 data-id="heading-1"&gt;二、想清楚「错题本到底是什么」&lt;/h2&gt;
+&lt;p&gt;说来惭愧，我其实并不太清楚错题本应该长什么样。我印象里的错题本，就是看到孩子在大本子上手写，加上我自己上学时的一点模糊记忆。&lt;/p&gt;
+&lt;p&gt;后来我专门去问了老师：错题本到底该怎么设计？老师的回答很简单——&lt;strong&gt;不用把它想得多复杂、多严重，它本质上就是学生在考试中做错的题的汇总&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;这句话一下就通了。字面意义上，错题本就是把试卷里做错的题目汇总到一起。那接下来要解决的就是两个问题：怎么知道哪道题错了、正确答案从哪里来？顺着这两点往下拆，我遇到了三个必须解决的技术难题。&lt;/p&gt;
+&lt;h3 data-id="heading-2"&gt;难题一：错题怎么自动找出来&lt;/h3&gt;
+&lt;p&gt;直觉方案是图像识别：老师在试卷上打叉的是错的，打对勾的是对的。&lt;/p&gt;
+&lt;p&gt;但现实很快打脸。现在的考试，试卷和答题卡基本都是分开的：&lt;strong&gt;试卷上并没有对错，对错全在答题卡上&lt;/strong&gt;。这意味着必须在试卷和答题卡之间建立对应关系——先知道答题卡上第几题错了，再反推回试卷上对应的那道题，才能拿到完整的错题原型。&lt;/p&gt;
+&lt;p&gt;所以识别不能只识别一张图，而是要把两份材料关联起来：题目从试卷来，对错从答题卡来，两边要能对上。&lt;/p&gt;
+&lt;h3 data-id="heading-3"&gt;难题二：正确答案从哪来&lt;/h3&gt;
+&lt;p&gt;只把错题汇总在一起，没有任何意义。如果还要孩子去问老师一遍正确答案、再手抄上去，这个工具的降本增效就完全不成立了。&lt;/p&gt;
+&lt;p&gt;我的解法是接入大模型：把识别出来的原题传入模型，由模型生成对应的标准答案和完整解题步骤，再把标准答案和孩子原本的错误作答并列展示，形成对错对比。&lt;/p&gt;
+&lt;p&gt;在这个工具里，模型的分工是两段式的：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;视觉模型&lt;/strong&gt;负责试卷、答题卡的图像识别；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;文本大模型（DeepSeek V4 Pro&lt;/strong&gt;）负责题目解析、生成标准答案、分析错因、归纳知识点。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;两段式调用的关键代码（示意）：&lt;/p&gt;
+&lt;pre&gt;&lt;code class="hljs language-python" lang="python"&gt;&lt;span class="hljs-comment"&gt;# ① 视觉模型：识别试卷 + 答题卡，按题号对齐，挑出错题&lt;/span&gt;
+ocr = vision_model.extract(exam=exam_img, card=card_img, match_by=&lt;span class="hljs-string"&gt;"题号"&lt;/span&gt;)
+wrong = [q &lt;span class="hljs-keyword"&gt;for&lt;/span&gt; q &lt;span class="hljs-keyword"&gt;in&lt;/span&gt; ocr &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; q[&lt;span class="hljs-string"&gt;"wrong"&lt;/span&gt;]]
+
+&lt;span class="hljs-comment"&gt;# ② 文本大模型：生成标准答案、错因、知识点&lt;/span&gt;
+resp = client.chat.completions.create(
+    model=&lt;span class="hljs-string"&gt;"DeepSeek V4 Pro"&lt;/span&gt;,  &lt;span class="hljs-comment"&gt;#模型从配置中获取&lt;/span&gt;
+    response_format={&lt;span class="hljs-string"&gt;"type"&lt;/span&gt;: &lt;span class="hljs-string"&gt;"json_object"&lt;/span&gt;},
+    messages=[{&lt;span class="hljs-string"&gt;"role"&lt;/span&gt;: &lt;span class="hljs-string"&gt;"user"&lt;/span&gt;, &lt;span class="hljs-string"&gt;"content"&lt;/span&gt;: PROMPT.&lt;span class="hljs-built_in"&gt;format&lt;/span&gt;(question=wrong)}],
+)
+result = json.loads(resp.choices[&lt;span class="hljs-number"&gt;0&lt;/span&gt;].message.content)
+&lt;span class="hljs-keyword"&gt;return&lt;/span&gt; validate(result)   &lt;span class="hljs-comment"&gt;# 过一遍验收集：字段、格式、分数极值、选项分布&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 data-id="heading-4"&gt;难题三：怎么验证它做出来的东西是对的&lt;/h3&gt;
+&lt;p&gt;这是我踩得最深的一块。高三试卷的现实情况很糟：折叠、反光、光线不足、字迹潦草、边角缺失，都会导致识别缺字、漏内容、错位。而大模型有一个众所周知的问题——&lt;strong&gt;幻觉&lt;/strong&gt;。你给它一段残缺的内容，它不会告诉你「这里看不清」，而是自动脑补出一个看起来合理、实际根本不存在的东西。题目补错了，后面的答案、错因、知识点归纳就全是错的。&lt;/p&gt;
+&lt;p&gt;做了二十年企业系统，我有一个根深蒂固的判断：&lt;strong&gt;没有校验机制的功能，等于没有功能。测试先于开发&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;所以我沿用了以前做项目的老办法：先定验收标准，再写功能。专门搭了一套验收集和测试集，自定义校验口径，包括：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;图片是否完整、清晰度是否达标；&lt;/li&gt;
+&lt;li&gt;识别出的文本是否符合题目格式规范；&lt;/li&gt;
+&lt;li&gt;生成的答案是否在合理范围内，比如分数极值、选项分布、题型逻辑；&lt;/li&gt;
+&lt;li&gt;必填字段是否缺失。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;功能写完，跑一遍验收集，看有没有问题。这套做法不新鲜，就是做过系统的人都会做的那一套，但它在 AI 场景里格外重要——因为 AI 出错的时候，往往错得很像对的。&lt;/p&gt;
+&lt;h2 data-id="heading-5"&gt;三、功能跑通之后，我发现真正的核心是隐私&lt;/h2&gt;
+&lt;p&gt;几轮迭代下来，工具的核心流程慢慢成型，功能上能用了。但回头一看，还有一堆边界和隐私风险没处理。&lt;/p&gt;
+&lt;p&gt;最直接的问题：用户上传试卷和答题卡，系统怎么知道这份资料是谁的？我作为开发者，能不能看到所有人上传的试卷和成绩？没有隔离，就是隐私泄露。&lt;/p&gt;
+&lt;p&gt;这个问题对我其实很熟悉。做 ERP 这类企业系统的时候，&lt;strong&gt;租户隔离、数据权限&lt;/strong&gt;本来就是标配。只是最开始做这个工具，初衷是给自己孩子用，一心想着先把识别跑通，账号体系暂时跳过了。&lt;/p&gt;
+&lt;p&gt;补上之后，规则很明确：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;手机号验证码登录，密码加密存储；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;试卷、答题卡、错题记录、成绩数据，全部按用户做隔离；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;一个用户只能访问属于自己的数据，看不到别人的。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;一个家庭多个孩子怎么处理？这块还没做完，暂时按一个账号对一个孩子来处理。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 data-id="heading-6"&gt;家长的一句话，让我重新理解了「什么才是核心功能」&lt;/h3&gt;
+&lt;p&gt;真正让我改变开发重心的，是和试用家长聊天时的一个发现。&lt;/p&gt;
+&lt;p&gt;我原以为，大家会关心识别准不准、解析够不够好。但家长们的态度高度一致：&lt;strong&gt;识别偶尔错一两道题、解析有点小瑕疵，都不是大事；但孩子的试卷、作答、成绩、薄弱点，绝对不能让别人看到&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;对家长和学生来说，功能瑕疵是小事，隐私泄露是大事。试卷和成绩是孩子最核心的学业隐私，一旦数据串了、权限没收住，所有学生的数据互相可见，问题就严重了。&lt;/p&gt;
+&lt;p&gt;那一刻我意识到一个很要命的偏差：&lt;strong&gt;我在优化「识别准确率」这种锦上添花的东西，而用户真正的核心诉求是「我的数据只有我能看」&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;于是我立刻调整重心，把大量时间花在数据隔离和隐私安全上，并且专门为这块单独建了测试用例和验证口径，反复回归，一条条验证权限边界：换个账号能不能看到别人的数据、越权请求能不能被拦住、导出功能会不会绕开权限，家庭组怎么处理。&lt;/p&gt;
+&lt;p&gt;这件事后来想想，和企业系统的经验是相通的：&lt;strong&gt;在 To B 和 To C 的产品里，安全往往不是功能，而是前提&lt;/strong&gt;。&lt;/p&gt;
+&lt;h2 data-id="heading-7"&gt;四、和 AI 协作开发的真实体验&lt;/h2&gt;
+&lt;h3 data-id="heading-8"&gt;最初的惶恐：从写一小段到做一个完整系统&lt;/h3&gt;
+&lt;p&gt;这个工具的开发，我没有用太多工具，主力就是 &lt;strong&gt;WorkBuddy&lt;/strong&gt;，后面接的是 &lt;strong&gt;DeepSeek V4 Pro&lt;/strong&gt; 模型。&lt;/p&gt;
+&lt;p&gt;说实话，一开始心里是惶恐的。以前我用 Codex 这类工具，顶多让它写一小段代码，或者审计一段代码，没有真正让它承担太多功能，更别说从零做一个完整工具。&lt;/p&gt;
+&lt;p&gt;这种体验很像我以前带团队。过去带初级、中级工程师，我要把想法讲清楚，把图画出来，反复沟通、来回迭代，磨合几次之后，他们才能真正领会我的意思。现在和 AI 协作，感觉像带了一群初级开发——只不过这群「初级开发」的效率高得吓人。&lt;/p&gt;
+&lt;h3 data-id="heading-9"&gt;一次成功的性能改造：AI 十分钟改完&lt;/h3&gt;
+&lt;p&gt;工具早期识别性能很差，一张试卷经常要识别半分钟以上。更要命的是，界面上没有任何提示，只有一句「正在识别图像」。&lt;/p&gt;
+&lt;p&gt;我站在用户角度想：如果我是家长，等半分钟还看不到任何反馈，大概率会以为系统卡死了，直接关掉页面。&lt;/p&gt;
+&lt;p&gt;于是我把问题直接抛给 AI：识别太慢、界面没有提示，用户体验太差，怎么解决？它很快给出了完整的排查和方案：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;定位原因&lt;/strong&gt;：上传的图片体积太大，视觉模型处理耗时长；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;优化一&lt;/strong&gt;：在提交给视觉模型之前，先对图片做不失真压缩，再发起识别；&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;图片不失真压缩的关键代码（示意）：&lt;/p&gt;
+&lt;pre&gt;&lt;code class="hljs language-python" lang="python"&gt;&lt;span class="hljs-keyword"&gt;from&lt;/span&gt; PIL &lt;span class="hljs-keyword"&gt;import&lt;/span&gt; Image
+&lt;span class="hljs-keyword"&gt;import&lt;/span&gt; io
+
+&lt;span class="hljs-keyword"&gt;def&lt;/span&gt; &lt;span class="hljs-title function_"&gt;compress_for_vision&lt;/span&gt;(&lt;span class="hljs-params"&gt;data: &lt;span class="hljs-built_in"&gt;bytes&lt;/span&gt;, max_side=&lt;span class="hljs-number"&gt;1600&lt;/span&gt;, quality=&lt;span class="hljs-number"&gt;82&lt;/span&gt;&lt;/span&gt;) -&amp;gt; &lt;span class="hljs-built_in"&gt;bytes&lt;/span&gt;:
+    im = Image.&lt;span class="hljs-built_in"&gt;open&lt;/span&gt;(io.BytesIO(data)).convert(&lt;span class="hljs-string"&gt;"RGB"&lt;/span&gt;)
+    im.thumbnail((max_side, max_side), Image.LANCZOS)   &lt;span class="hljs-comment"&gt;# 只缩边，不裁内容&lt;/span&gt;
+    buf = io.BytesIO()
+    im.save(buf, &lt;span class="hljs-string"&gt;"JPEG"&lt;/span&gt;, quality=quality, optimize=&lt;span class="hljs-literal"&gt;True&lt;/span&gt;)
+    &lt;span class="hljs-keyword"&gt;return&lt;/span&gt; buf.getvalue()
+&lt;/code&gt;&lt;/pre&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;优化二&lt;/strong&gt;：在识别过程中给用户明确反馈，比如提示「视觉模型正在识别试卷」，并展示时间进度。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;进度提示的前后端关键代码（示意）：&lt;/p&gt;
+&lt;pre&gt;&lt;code class="hljs language-python" lang="python"&gt;&lt;span class="hljs-comment"&gt;# 后端：Server-Sent Events 流式推送进度&lt;/span&gt;
+&lt;span class="hljs-meta"&gt;@app.post(&lt;span class="hljs-params"&gt;&lt;span class="hljs-string"&gt;"/api/recognize"&lt;/span&gt;&lt;/span&gt;)&lt;/span&gt;
+&lt;span class="hljs-keyword"&gt;async&lt;/span&gt; &lt;span class="hljs-keyword"&gt;def&lt;/span&gt; &lt;span class="hljs-title function_"&gt;recognize&lt;/span&gt;(&lt;span class="hljs-params"&gt;file: UploadFile = File(&lt;span class="hljs-params"&gt;...&lt;/span&gt;)&lt;/span&gt;):
+    raw = &lt;span class="hljs-keyword"&gt;await&lt;/span&gt; file.read()   &lt;span class="hljs-comment"&gt;# 先读进内存：请求返回后 UploadFile 会被关闭&lt;/span&gt;
+    &lt;span class="hljs-keyword"&gt;def&lt;/span&gt; &lt;span class="hljs-title function_"&gt;steps&lt;/span&gt;():
+        &lt;span class="hljs-keyword"&gt;yield&lt;/span&gt; &lt;span class="hljs-string"&gt;"data: 正在压缩图片\n\n"&lt;/span&gt;
+        img = compress_for_vision(raw)
+        &lt;span class="hljs-keyword"&gt;yield&lt;/span&gt; &lt;span class="hljs-string"&gt;"data: 视觉模型正在识别试卷\n\n"&lt;/span&gt;
+        result = analyze(img)
+        &lt;span class="hljs-keyword"&gt;yield&lt;/span&gt; &lt;span class="hljs-string"&gt;f"data: done|&lt;span class="hljs-subst"&gt;{json.dumps(result, ensure_ascii=&lt;span class="hljs-literal"&gt;False&lt;/span&gt;)}&lt;/span&gt;\n\n"&lt;/span&gt;
+    &lt;span class="hljs-keyword"&gt;return&lt;/span&gt; StreamingResponse(steps(), media_type=&lt;span class="hljs-string"&gt;"text/event-stream"&lt;/span&gt;)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;pre&gt;&lt;code class="hljs language-js" lang="js"&gt;&lt;span class="hljs-comment"&gt;// 前端：fetch 发 POST（带文件），再读流式响应逐条显示进度&lt;/span&gt;
+&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; fd = &lt;span class="hljs-keyword"&gt;new&lt;/span&gt; &lt;span class="hljs-title class_"&gt;FormData&lt;/span&gt;(); fd.&lt;span class="hljs-title function_"&gt;append&lt;/span&gt;(&lt;span class="hljs-string"&gt;'file'&lt;/span&gt;, fileInput.&lt;span class="hljs-property"&gt;files&lt;/span&gt;[&lt;span class="hljs-number"&gt;0&lt;/span&gt;]);
+&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; resp = &lt;span class="hljs-keyword"&gt;await&lt;/span&gt; &lt;span class="hljs-title function_"&gt;fetch&lt;/span&gt;(&lt;span class="hljs-string"&gt;'/api/recognize'&lt;/span&gt;, { &lt;span class="hljs-attr"&gt;method&lt;/span&gt;: &lt;span class="hljs-string"&gt;'POST'&lt;/span&gt;, &lt;span class="hljs-attr"&gt;body&lt;/span&gt;: fd });
+&lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (!resp.&lt;span class="hljs-property"&gt;ok&lt;/span&gt;) &lt;span class="hljs-keyword"&gt;return&lt;/span&gt; &lt;span class="hljs-title function_"&gt;showProgress&lt;/span&gt;(&lt;span class="hljs-string"&gt;'识别失败，请重试'&lt;/span&gt;);
+&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; reader = resp.&lt;span class="hljs-property"&gt;body&lt;/span&gt;.&lt;span class="hljs-title function_"&gt;getReader&lt;/span&gt;(), decoder = &lt;span class="hljs-keyword"&gt;new&lt;/span&gt; &lt;span class="hljs-title class_"&gt;TextDecoder&lt;/span&gt;();
+&lt;span class="hljs-keyword"&gt;let&lt;/span&gt; buf = &lt;span class="hljs-string"&gt;''&lt;/span&gt;;
+&lt;span class="hljs-keyword"&gt;for&lt;/span&gt; (;;) {
+  &lt;span class="hljs-keyword"&gt;const&lt;/span&gt; { done, value } = &lt;span class="hljs-keyword"&gt;await&lt;/span&gt; reader.&lt;span class="hljs-title function_"&gt;read&lt;/span&gt;();
+  buf += decoder.&lt;span class="hljs-title function_"&gt;decode&lt;/span&gt;(value, { &lt;span class="hljs-attr"&gt;stream&lt;/span&gt;: &lt;span class="hljs-literal"&gt;true&lt;/span&gt; });
+  &lt;span class="hljs-keyword"&gt;const&lt;/span&gt; frames = buf.&lt;span class="hljs-title function_"&gt;split&lt;/span&gt;(&lt;span class="hljs-regexp"&gt;/\r?\n\r?\n/&lt;/span&gt;);   &lt;span class="hljs-comment"&gt;// SSE 每条消息以空行结尾&lt;/span&gt;
+  buf = done ? &lt;span class="hljs-string"&gt;''&lt;/span&gt; : frames.&lt;span class="hljs-title function_"&gt;pop&lt;/span&gt;();           &lt;span class="hljs-comment"&gt;// 未收尾的半条留到下一轮&lt;/span&gt;
+  &lt;span class="hljs-keyword"&gt;for&lt;/span&gt; (&lt;span class="hljs-keyword"&gt;const&lt;/span&gt; f &lt;span class="hljs-keyword"&gt;of&lt;/span&gt; frames) {
+    &lt;span class="hljs-keyword"&gt;const&lt;/span&gt; msg = f.&lt;span class="hljs-title function_"&gt;replace&lt;/span&gt;(&lt;span class="hljs-regexp"&gt;/^data: /&lt;/span&gt;, &lt;span class="hljs-string"&gt;''&lt;/span&gt;).&lt;span class="hljs-title function_"&gt;trim&lt;/span&gt;();
+    &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (!msg) &lt;span class="hljs-keyword"&gt;continue&lt;/span&gt;;
+    &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (msg.&lt;span class="hljs-title function_"&gt;startsWith&lt;/span&gt;(&lt;span class="hljs-string"&gt;'done|'&lt;/span&gt;)) &lt;span class="hljs-title function_"&gt;render&lt;/span&gt;(&lt;span class="hljs-title class_"&gt;JSON&lt;/span&gt;.&lt;span class="hljs-title function_"&gt;parse&lt;/span&gt;(msg.&lt;span class="hljs-title function_"&gt;slice&lt;/span&gt;(&lt;span class="hljs-number"&gt;5&lt;/span&gt;)));
+    &lt;span class="hljs-keyword"&gt;else&lt;/span&gt; &lt;span class="hljs-title function_"&gt;showProgress&lt;/span&gt;(msg);   &lt;span class="hljs-comment"&gt;// 正在压缩图片 / 视觉模型正在识别试卷&lt;/span&gt;
+  }
+  &lt;span class="hljs-keyword"&gt;if&lt;/span&gt; (done) &lt;span class="hljs-keyword"&gt;break&lt;/span&gt;;
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;我看完方案，确认这正是我想要的，就回了一句：好，就这么做。大约十分钟之后，它告诉我功能已经完成。我亲自测试了一遍：图片确实在提交前被压缩了，识别过程中的提示和进度也正常出现。&lt;/p&gt;
+&lt;p&gt;那一刻的感受很直接：&lt;strong&gt;只要你把需求说清楚，AI 会非常忠实地按照你的要求去实现，而且执行速度极快&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3 data-id="heading-10"&gt;一次翻车：我说「科技感」，它给我一片黑色宇宙&lt;/h3&gt;
+&lt;p&gt;但 AI 也不是每次都能一次做对，最典型的一次是界面美化。&lt;/p&gt;
+&lt;p&gt;最初的界面非常素净：白底，中间一个很大的拖拽区域，让用户把照片拖进去。我觉得太单调，就对 AI 说：「你把界面搞得炫一点，有科技感一点。」&lt;/p&gt;
+&lt;p&gt;结果它吭哧吭哧花了20分钟，比加个功能还慢，最后做出一个黑乎乎的界面，上面还带着几朵闪电，整体感觉像在黑暗宇宙里漂浮的星光。&lt;/p&gt;
+&lt;p&gt;我当时就意识到一个问题：&lt;strong&gt;「炫一点」「科技感一点」这种模糊的主观描述，AI 是理解不了的&lt;/strong&gt;。这和你把同样的话讲给一个美工听是一样的——美工也不知道你说的「科技感」具体是什么，只能按照他自己的理解去做。运气好，结果和你想的一致；运气不好，大多数时候会大相径庭。&lt;/p&gt;
+&lt;p&gt;于是我换了一种说法，给出非常具体的指令：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;把界面改成浅色调，带一点暖意，以白色、浅绿和浅黄为主色，字体改得锐利一些。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这一次它立刻听懂了，做出来的界面明显好看了很多。&lt;/p&gt;
+&lt;h3 data-id="heading-11"&gt;第二个工具：一句话把杂乱页面拆成三个页签&lt;/h3&gt;
+&lt;p&gt;同样的经验，在我做另一个工具时又验证了一次。那个工具最初只想做一个连锁门店营销规则问答的 RAG 功能，后来做着做着，又把营销、对账这些功能加了进去。功能一多，全部挤在同一个界面里，看起来很乱。&lt;/p&gt;
+&lt;p&gt;我对 AI 说：把这些功能拆开，放到几个不同的页签里。它很清晰地理解了我的意思，很快把功能拆成了三个页签：&lt;strong&gt;对账、规则、数字助理&lt;/strong&gt;。界面一下子就清爽了。&lt;/p&gt;
+&lt;h3 data-id="heading-12"&gt;我的经验：把需求说精确，是第一原则&lt;/h3&gt;
+&lt;p&gt;几次合作下来，我最大的体会有三条。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第一，需求必须精确&lt;/strong&gt;。不要用模糊的主观印象下指令。AI 很像人：你给它模糊的描述，它只能靠猜；你给它明确的现状、目标和约束，它才能稳定地交付。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第二，它比人强在几个地方&lt;/strong&gt;：效率高、不偷懒、不情绪化，不会因为理解偏差而产生抵触。只要需求清晰，它会忠实执行。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;第三，但人不能当甩手掌柜&lt;/strong&gt;。架构怎么定、需求怎么拆、代码怎么审、结果怎么验收，仍然必须由人把关。AI 产出的每一段代码，我都会看改动、做边界测试和回归验证，不会直接上线。&lt;/p&gt;
+&lt;p&gt;如果把这套协作方式总结成一个给 AI 下指令的模板，我会建议按四步说清楚：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;现状&lt;/strong&gt;：现在是什么样子，具体问题是什么，比如「识别一张试卷要半分钟，界面无进度提示」；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;目标&lt;/strong&gt;：要改成什么样，尽量可描述、可验证，比如「提交前压缩图片，识别中显示进度」；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;约束&lt;/strong&gt;：技术栈、不能改动的部分、兼容性要求；&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;验收标准&lt;/strong&gt;：怎么算完成，比如「压缩后识别结果不变，进度条正常显示」。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;AI 放大的从来不是「会偷懒的人」的效率，而是「会提需求、会做验收」的人的效率&lt;/strong&gt;。&lt;/p&gt;
+&lt;h2 data-id="heading-13"&gt;五、技术选型：为什么这次没用我最熟的 Java&lt;/h2&gt;
+&lt;p&gt;很多朋友会问：你做了二十年 Java，为什么这个工具用 Python？&lt;/p&gt;
+&lt;p&gt;选型的第一原则永远是：&lt;strong&gt;看项目需求，而不是看自己最顺手&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;这个项目的定位很清楚：一个人加一个 AI，快速上线，先给自家孩子用。核心功能也就两三件事——拍照上传、识别内容、调用大模型输出答案和解析。这几件事天然贴近大模型生态，&lt;strong&gt;Python 直接调用大模型，几十行代码就能跑通&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;如果换成 Java，光是引依赖、搭架子、把模型服务接起来，估计就要三四天。而且 Java 这套东西比较重，运行时对服务器资源要求也高；Python 轻、启动快、资源占用低。&lt;/p&gt;
+&lt;p&gt;当然这不代表 Java 不行。如果是正式的企业级系统，我大概率还是会选 Java——两者生态、稳定性、运维体系的侧重点完全不同。像我这种本质上是「小而快」的工具，没必要上重装武器。&lt;/p&gt;
+&lt;p&gt;前端也是同一个道理：我直接用原生 JS，没有上 Vue、React 这类框架，同样是为了轻、少依赖、一个人维护省心。&lt;/p&gt;
+&lt;h2 data-id="heading-14"&gt;六、整体业务流程&lt;/h2&gt;
+&lt;p&gt;整个链路并不复杂，一共六步：&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/9ef416af427f486e825b98bf84496d2e~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LuZ5Lq65oqa5oiR6aG2:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798981143&amp;amp;x-signature=neMVI9W0%2Bl1x5lRyL93BACw0Tdw%3D" alt="图 1　上传页：试卷与答题卡双上传区" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图 1　上传页：试卷与答题卡双上传区&lt;/em&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;拍照上传&lt;/strong&gt;试卷和答题卡，分别提取两份材料上的题目与作答内容；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;对错判定&lt;/strong&gt;：把试卷题目和答题卡上的答案匹配起来，识别出哪些是错题；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;错因归类&lt;/strong&gt;：对每一道错题做归因分析；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;薄弱点统计&lt;/strong&gt;：按知识点汇总，沉淀出孩子对应的薄弱环节；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;生成错题本&lt;/strong&gt;：把错题、标准答案、解题思路汇总成线上错题本，可导出 PDF；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;反复复习&lt;/strong&gt;：点开错题本，一遍遍重做，直到全部做对为止。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/42e4ad26ca2a46509bd22b8e9c8ec459~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LuZ5Lq65oqa5oiR6aG2:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798981143&amp;amp;x-signature=Rujjf5%2B8vOx9Lk8CP%2BajdvSj5qA%3D" alt="图 2　已入库错题本：科目 / 题号 / 错因 / 知识点一览" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图 2　已入库错题本：科目 / 题号 / 错因 / 知识点一览，逐条可点「详情」&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/51a2259201ab4608b9de608c4a6be0b3~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LuZ5Lq65oqa5oiR6aG2:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1798981143&amp;amp;x-signature=RDFT9qSpz4HPXhadshx1kW2XaPg%3D" alt="图 3　解题详情：题目、你的答案 / 正确答案对比、完整解题过程" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图 3　解题详情：题目、你的答案 / 正确答案对比、完整解题过程&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;流程是骨架。前面讲的那些边界校验、隐私隔离、幻觉兜底，才是让这个骨架真正能站住的血肉。&lt;/p&gt;
+&lt;h2 data-id="heading-15"&gt;七、两次重大改进，都来自用户&lt;/h2&gt;
+&lt;h3 data-id="heading-16"&gt;第一次：我以前压根没想到答题卡&lt;/h3&gt;
+&lt;p&gt;最开始我只设计了「上传试卷」这一条路径。原因很朴素：那阵子孩子拿回来的卷子，是直接在卷面上作答、老师直接在卷面批改的，我自然就没有考虑答题卡的事。&lt;/p&gt;
+&lt;p&gt;直到有家长问我一句：&lt;strong&gt;答题卡也要拍照上传吗&lt;/strong&gt;？&lt;/p&gt;
+&lt;p&gt;我一下就反应过来了。现在大部分考试都是试卷和答题卡分开的，答案写在答题卡上，试卷本身干干净净。只上传试卷，根本拿不到孩子的作答，自然也就识别不出错题。&lt;/p&gt;
+&lt;p&gt;顺着这个需求，我才补上了双上传区：试卷、答题卡分开上传，再做同一份试卷的匹配校验，以答题卡作为判断对错的基准。&lt;/p&gt;
+&lt;h3 data-id="heading-17"&gt;第二次：一行里塞不下理科的解题步骤&lt;/h3&gt;
+&lt;p&gt;最初版本的错题本，就是把错题一条条罗列在页面上，整体导出 PDF。&lt;/p&gt;
+&lt;p&gt;家长用了之后反馈：导出后只能看到错题和答案，但数学、物理、化学这类理科题，解题过程往往非常长，在一行里根本显示不全，看起来很难看。&lt;/p&gt;
+&lt;p&gt;顺着这个反馈，我改成了：每条错题只保留精简摘要，后面加一个详情按钮；点开弹窗，专门展示完整的正确答案和解题过程。列表页清爽，大段推导也有地方放。&lt;/p&gt;
+&lt;p&gt;这两件事给了我同一个感受：&lt;strong&gt;自己做产品，很容易困在自己熟悉的场景里，内部自测永远替代不了真实用户的反馈&lt;/strong&gt;。很多好用的功能不是我提前设计出来的，是用户帮我发现的。&lt;/p&gt;
+&lt;h2 data-id="heading-18"&gt;八、一个人加 AI，能力边界在哪&lt;/h2&gt;
+&lt;p&gt;一路做下来，我也在反复想一个问题：一个人配一个 AI，到底能做到哪一步？&lt;/p&gt;
+&lt;p&gt;我的判断是：&lt;strong&gt;边界就在「工具级、小系统」和「企业级、生产级」之间&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;举个很直观的例子。一个人加 AI，写一套进销存，给单个门店、小商店用，是完全可行的。业务简单、数据量不大、流程收敛，自己把控需求、写代码、做测试，足够支撑日常使用。&lt;/p&gt;
+&lt;p&gt;但想做覆盖上下游的完整供应链系统，难度就完全不是一个维度了。哪怕是单门店进销存本身，很多细节也难以一次考虑周全：比如促销活动、营销玩法这类东西，规则叠加、优惠互斥、成本分摊，闭门设计的时候极容易漏。&lt;/p&gt;
+&lt;p&gt;还有更硬的一面：海量数据下的性能瓶颈、并发冲突、对账一致性、多方协同权限。这些问题，都不是靠一个人加上 AI 就能面面俱到的。&lt;/p&gt;
+&lt;p&gt;企业级复杂系统，本质上是在&lt;strong&gt;大量现场反馈、多角色协作、持续踩坑&lt;/strong&gt;的过程里慢慢沉淀出来的。很多需求和边界，只有真的跑到生产环境里去，被真实业务撞过，才会浮出水面。&lt;/p&gt;
+&lt;p&gt;所以我的结论是：&lt;strong&gt;AI 极大放大了个人交付的效率，适合做场景收敛、目标明确的工具和小系统；但它替代不了团队在复杂业务现场持续打磨、共同验证的过程&lt;/strong&gt;。这个错题工具让我验证了前者，也让我更清楚地看到了后者的门槛在哪里。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;项目已经开源，MIT 协议，可以直接跑起来：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2Flangman650%2Fscore-analyzer" target="_blank" title="https://github.com/langman650/score-analyzer" ref="nofollow noopener noreferrer"&gt;github.com/langman650/…&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;仓库里带了一份 59 项的验收脚本，改完代码跑一遍就知道有没有把别人的数据搞串。&lt;/p&gt;</description><link>https://juejin.cn/post/7717591358976229419</link><guid isPermaLink="false">https://juejin.cn/post/7717591358976229419</guid><pubDate>Fri, 11 Dec 2026 01:47:33 GMT</pubDate><dc:creator>仙人抚我顶</dc:creator><category>人工智能</category><category>Python</category></item><item><title>停更半年，从前端转到 Agent 的真实经历与思考</title><description>&lt;p&gt;大家好，我是 Jimmy。上一次更新还是在 5 月份，转眼到了 11 月 20 多号，整整停更了半年。&lt;/p&gt;
 &lt;p&gt;这篇算是一次“停更半年坦白局”。我想把这半年经历的裁员、生病、offer 被鸽、换城市，以及从前端转行做 Agent 的过程完整记录下来，也顺便聊聊我对 AI 时代程序员出路的一些判断，和接下来的更新计划。&lt;/p&gt;
 &lt;h2 data-id="heading-0"&gt;停更这半年发生了什么&lt;/h2&gt;
 &lt;p&gt;停更的原因有好几个，挑重点来说，第一件就是被裁员了。上一家公司的业务发生了很大调整，我在 7 月底离开。&lt;/p&gt;
@@ -3865,183 +4107,4 @@ BENCHMARK_SUMMARY&lt;span class="hljs-selector-class"&gt;.md&lt;/span&gt;。
 &lt;li&gt;Anthropic, Components of Agent Memory: &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Fcomponents-of-agent-memory" target="_blank" title="https://www.anthropic.com/research/components-of-agent-memory" ref="nofollow noopener noreferrer"&gt;www.anthropic.com/research/co…&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;claude-code issue #42055（autoCompact 熔断缺失）: &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2Fanthropics%2Fclaude-code%2Fissues%2F42055" target="_blank" title="https://github.com/anthropics/claude-code/issues/42055" ref="nofollow noopener noreferrer"&gt;github.com/anthropics/…&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;景钊, Harness 标准化后，工程师还需要做哪些工程设计和决策（阿里云云原生，2026-12-03）: &lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FkpT7ktA6vvNP0G_4CXDC3Q" target="_blank" title="https://mp.weixin.qq.com/s/kpT7ktA6vvNP0G_4CXDC3Q" ref="nofollow noopener noreferrer"&gt;mp.weixin.qq.com/s/kpT7ktA6v…&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;</description><link>https://juejin.cn/post/7715045210581221416</link><guid isPermaLink="false">https://juejin.cn/post/7715045210581221416</guid><pubDate>Thu, 03 Dec 2026 13:32:24 GMT</pubDate><dc:creator>Cosolar</dc:creator><category>人工智能</category><category>Agent</category><category>后端</category></item><item><title>SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图</title><description>&lt;p&gt;之前我把 SenseNova U1.5 亲自部署到服务器上跑过一遍，网络和依赖都留下了一些经验。 SenseNova U1.6 上线后，我先把 Python 推理这条路线单独重新跑通：从检查显卡、准备环境和下载权重开始，到最后确认输出图片能打开。&lt;/p&gt;
-&lt;p&gt;实际执行的时候，大概是这样一个流程：：&lt;/p&gt;
-&lt;ol start="0"&gt;
-&lt;li&gt;确认容器能看到 GPU，并把工作目录放在数据盘。&lt;/li&gt;
-&lt;li&gt;用 SenseNova-U1 仓库和 uv 建立独立 Python 环境。&lt;/li&gt;
-&lt;li&gt;网络不通时换到 ModelScope，等完整快照落盘。&lt;/li&gt;
-&lt;li&gt;运行 t2i 示例，检查退出码、输出文件和 GPU 采样。&lt;/li&gt;
-&lt;/ol&gt;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;本次 Python 部署项&lt;/th&gt;&lt;th&gt;实际记录&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;系统预检&lt;/td&gt;&lt;td&gt;Python 3.12.3、PyTorch 2.8.0+cu128、nvidia-smi 显示 CUDA Version 13.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;项目环境&lt;/td&gt;&lt;td&gt;Python 3.11.18、PyTorch 2.8.0+cu128、CUDA build 12.8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;模型快照&lt;/td&gt;&lt;td&gt;ModelScope，20 个文件，约 44 分钟&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;首次出图&lt;/td&gt;&lt;td&gt;2048×2048，退出码 0，约 98 秒&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;p&gt;这次 Python 环境是 &lt;strong&gt;Python 3.11.18、PyTorch 2.8.0+cu128&lt;/strong&gt;，权重通过 ModelScope 下载完成。模型生成了一张 2048×2048 图片，推理进程返回 python_exit=0，耗时约 98 秒。中途遇到的 Hugging Face 网络不可达和虚拟环境缺少 pip 模块，也都在对应步骤里处理了。ComfyUI 是另一条入口，这篇先把命令行推理讲清楚。&lt;/p&gt;
-&lt;h2 data-id="heading-0"&gt;一、先看服务器规格和数据盘&lt;/h2&gt;
-&lt;h3 data-id="heading-1"&gt;1. 页面上的 GPU 规格，和容器里看到的设备分开记&lt;/h3&gt;
-&lt;p&gt;我在 AutoDL 创建实例时选的是页面标注的 &lt;strong&gt;vGPU-48GB&lt;/strong&gt;，页面同时列出 25 核 CPU、90GB 内存、30GB 系统盘和扩容后的 100GB 数据盘。平台规格页说明租到的配置；实际运行设备和挂载路径还得登录后检查。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/a442213f7e374f1699203e10d36b6533~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=wJpqJlWnb%2FuulWgqyYWa9Fohf78%3D" alt="AutoDL 实例的 vGPU、CPU 和磁盘规格" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;平台创建页先确定租用档位；登录容器后，我再用终端核实运行时设备和磁盘挂载。实际环境报告的 GPU 名称是 NVIDIA GeForce RTX 4090，/root/autodl-tmp 挂载了 100GB 数据盘。我把模型、缓存和生成结果都放在这里，系统盘只有 30GB；平台标注的 vGPU-48GB 则保留为资源档位，不和容器返回的设备名称混写。&lt;/p&gt;
-&lt;p&gt;平台显示的是租用时选择的规格，容器名称来自启动后的运行信息；后面排查显存和 CUDA 时，我会以实际执行命令返回的结果为准。 运行设备和挂载点都以容器内的检查结果为准。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/b69c3d3bd21241f49c915afe91d2bff0~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=5NCJZf8tOwpixzKo1o2PaMfxhqQ%3D" alt="容器中的 GPU 名称和数据盘挂载情况" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;数据盘检查之后，我才确定模型、uv 缓存和生成结果都放到 /root/autodl-tmp。系统盘空间更小，仓库本身不大，但模型分片和下载缓存加起来会占不少空间。U16_ROOT 只是当前 shell 的环境变量，新开终端时不会自动继承；后面监控命令报 /logs 不存在，就是因为我当时忘了重新 export。&lt;/p&gt;
-&lt;h3 data-id="heading-2"&gt;2. 建立工作目录，后面命令都用同一个根路径&lt;/h3&gt;
-&lt;p&gt;先把项目、模型、输出、日志和缓存目录建在数据盘。下面的 U16_ROOT 是后续命令共用的路径；如果你的挂载点不同，只改这一行。&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;&lt;span class="hljs-built_in"&gt;export&lt;/span&gt; U16_ROOT=/root/autodl-tmp/sensenova-u16
-&lt;span class="hljs-built_in"&gt;mkdir&lt;/span&gt; -p &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;"&lt;/span&gt;/{repo,models,outputs,logs,workflows,cache}
-&lt;span class="hljs-built_in"&gt;export&lt;/span&gt; HF_HOME=&lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/cache/huggingface"&lt;/span&gt;
-&lt;span class="hljs-built_in"&gt;export&lt;/span&gt; UV_CACHE_DIR=&lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/cache/uv"&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;我有一次在新终端里直接启动 GPU 监控，忘记重新 export U16_ROOT，输出路径就变成了 /logs/python-gpu-monitor.csv。&lt;strong&gt;每开一个新终端，都要重新设置 U16_ROOT&lt;/strong&gt;；这几行可以先放在终端记录里，换窗口时重新执行。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/571cae17728840249986592f81fce3b1~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=E9JZJjUVBzv5V274Hv1zPD4XGzo%3D" alt="设置 U16_ROOT 并创建模型、日志和输出目录" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;这一步只建立目录和环境变量，还没有安装 Python 包，也没有测试 GPU。模型下载、推理输出和运行日志分别落在 models、outputs、logs 下，后面查错时可以从日志定位当时执行的命令。接下来我用 df 看挂载容量、用 nvidia-smi 看设备，再让当前 Python 导入 torch，避免把路径准备误当成环境已经就绪。&lt;/p&gt;
-&lt;h3 data-id="heading-3"&gt;3. 下载权重前先确认 GPU、CUDA 和数据盘&lt;/h3&gt;
-&lt;p&gt;模型还没下载时，我先检查挂载点和 PyTorch 能不能访问 CUDA：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;&lt;span class="hljs-built_in"&gt;df&lt;/span&gt; -hT /root/autodl-tmp
-nvidia-smi
-python3 - &amp;lt;&amp;lt;&lt;span class="hljs-string"&gt;'PY'&lt;/span&gt;
-import sys
-import torch
-
-&lt;span class="hljs-built_in"&gt;print&lt;/span&gt;(&lt;span class="hljs-string"&gt;"Python:"&lt;/span&gt;, sys.version.split()[0])
-&lt;span class="hljs-built_in"&gt;print&lt;/span&gt;(&lt;span class="hljs-string"&gt;"PyTorch:"&lt;/span&gt;, torch.__version__)
-&lt;span class="hljs-built_in"&gt;print&lt;/span&gt;(&lt;span class="hljs-string"&gt;"CUDA build:"&lt;/span&gt;, torch.version.cuda)
-&lt;span class="hljs-built_in"&gt;print&lt;/span&gt;(&lt;span class="hljs-string"&gt;"CUDA available:"&lt;/span&gt;, torch.cuda.is_available())
-&lt;span class="hljs-built_in"&gt;print&lt;/span&gt;(&lt;span class="hljs-string"&gt;"GPU:"&lt;/span&gt;, torch.cuda.get_device_name(0))
-&lt;span class="hljs-built_in"&gt;print&lt;/span&gt;(&lt;span class="hljs-string"&gt;"BF16 supported:"&lt;/span&gt;, torch.cuda.is_bf16_supported())
-PY
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;容器预检报告驱动 580.105.08、CUDA 13.0、49140 MiB 显存。系统 Python 是 3.12.3，预装 PyTorch 为 2.8.0+cu128，CUDA 和 BF16 都可用。后面的项目环境会单独使用 Python 3.11，因此这里先确认 GPU 能用，不需要改系统 Python。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/db9872e9191644cc91a7d6234e5f2431~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=MSkXeJLLPVsXOSdjpqkV2w5PH78%3D" alt="数据盘、GPU、CUDA 与 BF16 的预检输出" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;容器预检时的 Python 版本是系统层提供的版本，后面通过 uv 建立的项目环境会使用 3.11。两者可以同时存在，不需要卸载系统 Python；只要之后激活仓库的 .venv，推理脚本就会由项目解释器启动。这里先确认 CUDA available 和 BF16 supported 都为 True，才继续安装项目依赖。&lt;/p&gt;
-&lt;h2 data-id="heading-4"&gt;二、给 SenseNova-U1 单独建 Python 环境&lt;/h2&gt;
-&lt;h3 data-id="heading-5"&gt;1. 安装 uv，再用仓库锁文件同步依赖&lt;/h3&gt;
-&lt;p&gt;U1.6 项目环境我没有从 U1.5 复制过来，而是直接按 SenseNova-U1 仓库的锁文件创建。之前 U1.5 遇到过音频依赖与 CUDA 动态库不匹配的问题，这次把 Python 项目放进独立的 .venv 里，先确认依赖状态再下载模型。&lt;/p&gt;
-&lt;p&gt;如果系统里还没有 uv，可以执行：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;curl -LsSf https://astral.sh/uv/install.sh -o uv-installer.sh
-sh uv-installer.sh
-&lt;span class="hljs-built_in"&gt;source&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$HOME&lt;/span&gt;/.local/bin/env"&lt;/span&gt;
-uv --version
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;进入数据盘克隆仓库，然后同步 Python 3.11 环境：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;&lt;span class="hljs-built_in"&gt;cd&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/repo"&lt;/span&gt;
-git &lt;span class="hljs-built_in"&gt;clone&lt;/span&gt; --depth 1 https://github.com/OpenSenseNova/SenseNova-U1.git
-&lt;span class="hljs-built_in"&gt;cd&lt;/span&gt; SenseNova-U1
-uv &lt;span class="hljs-built_in"&gt;sync&lt;/span&gt; --locked --python 3.11
-&lt;span class="hljs-built_in"&gt;source&lt;/span&gt; .venv/bin/activate
-uv pip check
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/d4122b5ff69a48c59416a99d182c51a9~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=o716kgC%2FYxe7Ty%2B9jTLLm%2F08iLA%3D" alt="安装 uv 并创建 U1.6 Python 环境的过程" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;uv sync 返回后，仓库里会有自己的 .venv。后续每个终端都要重新激活它，再运行项目命令；我当时遇到的 pip 模块报错也发生在这套环境里，具体检查方式放在下一步。&lt;/p&gt;
-&lt;h3 data-id="heading-6"&gt;2. 确认环境结果，不要被 No module named pip 带偏&lt;/h3&gt;
-&lt;p&gt;我第一次在这个 .venv 里运行 python -m pip，终端返回 No module named pip。这里缺的是 pip 模块，不代表 torch 或 CUDA 没装好；这个环境由 uv 管理，依赖检查应使用 uv pip check。&lt;/p&gt;
-&lt;p&gt;实际结果是 Python 3.11.18、PyTorch 2.8.0+cu128、CUDA build 12.8，CUDA available 和 BF16 supported 都返回 True，55 个已安装包兼容。容器驱动报告 CUDA 13.0，PyTorch wheel 使用 CUDA 12.8；这两项来自不同层次，本次以 PyTorch 能访问 GPU 和推理完成作为实际验证。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1af0741d7d38425ca23c5103147bd1a6~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=fNIIQxiUSKQDnxg3McAr4k%2FZbHM%3D" alt="Python 3.11、PyTorch、CUDA、BF16 和 uv pip check 结果" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;后来我重新执行导入检查，确认 Python、PyTorch 和 GPU 都来自 U1.6 项目环境。看到 pip 模块缺失时，不需要立刻重装 PyTorch；先检查 sys.executable 和 torch.&lt;strong&gt;version&lt;/strong&gt;，再用 uv pip check 看包关系。实际结果里 &lt;strong&gt;55 个包兼容，CUDA 返回 True&lt;/strong&gt;，说明这次报错只指向 pip 命令，不是模型依赖整体失效。&lt;/p&gt;
-&lt;p&gt;我没有为了消除这条报错额外往环境里补装 pip，因为推理并不要求通过 python -m pip 启动。确认 torch 导入、CUDA 状态和 uv 的依赖检查都通过后，就按仓库要求继续下载权重，减少对已安装依赖的改动。&lt;/p&gt;
-&lt;h2 data-id="heading-7"&gt;三、从 Hugging Face 切换到 ModelScope 下载权重&lt;/h2&gt;
-&lt;h3 data-id="heading-8"&gt;1. 先判断错误发生在网络还是模型文件&lt;/h3&gt;
-&lt;p&gt;环境通过后，我开始下载 U1.6 BF16 分片。第一次从 Hugging Face 下载，终端返回：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-vbnet" lang="vbnet"&gt;&lt;span class="hljs-symbol"&gt;Error:&lt;/span&gt; Local entry &lt;span class="hljs-built_in"&gt;not&lt;/span&gt; found. [Errno &lt;span class="hljs-number"&gt;101&lt;/span&gt;] Network &lt;span class="hljs-built_in"&gt;is&lt;/span&gt; unreachable
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;关键信息是 &lt;strong&gt;Network is unreachable，说明服务器到下载端点的网络请求没有打通&lt;/strong&gt;；这条错误不能证明仓库不存在，也不是显存不足。我没有继续重试同一条命令，先测试另一个下载站点。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/82a516b511b1403d9c9589b80d9bff91~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=o%2BSZIJZihHOTZl%2BJQ7JQb3WqFzM%3D" alt="Hugging Face 下载报 Network is unreachable" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;这条错误把排查范围指向当前服务器到 Hugging Face 下载端点的连接。我先不改模型 ID，也不继续等同一个请求重试，转而检查 ModelScope 是否能返回 HTTP 响应；这个检查只用来判断站点连通性，不能代替真正的模型下载。&lt;/p&gt;
-&lt;p&gt;此时模型文件还没有开始写入目标目录，错误发生在建立远端连接的阶段，后面的模型加载和显存还没有参与进来。&lt;/p&gt;
-&lt;p&gt;我用 curl 检查 ModelScope 首页，收到 HTTP 302 响应后，再去下载实际模型。首页返回响应只说明这个站点能连通，目标权重能否取到还要看模型下载任务本身。&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-arduino" lang="arduino"&gt;curl -I --connect-timeout &lt;span class="hljs-number"&gt;10&lt;/span&gt; https:&lt;span class="hljs-comment"&gt;//modelscope.cn&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/82de124a58cb4004ba88fc399acfac40~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=qdNGXWi6x8oOzyh2xbtvfnbQl4w%3D" alt="ModelScope 首页连通性检查返回 HTTP 302" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;HTTP 302 是首页把请求重定向到站点页面的响应，不是模型文件下载结果。确认站点有响应后，我仍然用官方模型 ID 启动快照任务；如果仓库名称或权限有问题，下载任务会在访问模型时给出另一类错误。把站点测试和真实模型下载分成两步，排错时就不会把“首页能打开”误写成“权重已到服务器”。&lt;/p&gt;
-&lt;p&gt;所以我把这个响应当作继续测试的信号，而不是下载完成的凭据。只有 ModelScope 客户端报告目标仓库的快照目录，才进入下一步推理。&lt;/p&gt;
-&lt;h3 data-id="heading-9"&gt;2. 下载 U1.6 快照并等到任务真正结束&lt;/h3&gt;
-&lt;p&gt;确认 ModelScope 首页有响应后，我在已激活的 Python 环境安装客户端，然后把模型保存到工作区：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;&lt;span class="hljs-built_in"&gt;cd&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/repo/SenseNova-U1"&lt;/span&gt;
-&lt;span class="hljs-built_in"&gt;source&lt;/span&gt; .venv/bin/activate
-uv pip install modelscope
-&lt;span class="hljs-built_in"&gt;set&lt;/span&gt; -o pipefail
-modelscope download \
- &amp;nbsp;--model SenseNova/SenseNova-U1.6-8B-MoT \
- &amp;nbsp;--local_dir &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/models/SenseNova-U1.6-8B-MoT"&lt;/span&gt; \
- &amp;nbsp;2&amp;gt;&amp;amp;1 | &lt;span class="hljs-built_in"&gt;tee&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs/python-weight-download-modelscope.log"&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;下载日志显示快照共有 20 个文件，进度到 35% 时，几个约 4.8GB 的 safetensors 分片正在传输。看到数字开始变化后，我让下载器继续运行，没有把中途进度当成完成状态。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/96a7e9381b4449a5940fe7c7f71d3a74~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=V2lnY2GxcQmpExjQjnVnvnI51eI%3D" alt="ModelScope 正在下载 U1.6 分片权重" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;这个进度仍是 7/20，权重快照还没准备好。大分片传输时进度更新不一定连续，我就让当前下载任务继续运行，并通过 tee 保留日志；没有另起一个进程写同一目录。等 shell 提示符重新出现后，再检查 20/20 和 Snapshot ready 路径。这次&lt;strong&gt;完整下载约 44 分钟&lt;/strong&gt;，快照落在 /root/autodl-tmp/sensenova-u16/models/SenseNova-U1.6-8B-MoT。&lt;/p&gt;
-&lt;p&gt;只要下载进程还没有退出，我就不会把目标目录交给推理脚本；推理日志和下载日志分开保存，也方便判断问题发生在传输阶段还是模型加载阶段。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/8278adc4d6714062aa9259a9e84a6521~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=WYmxm5dijjBZKPnNvI1wIg9VWZk%3D" alt="ModelScope 的 20 个文件全部下载完成" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;确认快照目录后，我把模型路径原样传给 Python 脚本，不改名也不挪到 ComfyUI 的 checkpoints 目录。两个入口使用的文件组织方式不同，Python 这一套是 BF16 多文件快照；ComfyUI 那边要准备独立的 INT8 单文件。现在先用 Python 环境里的官方示例确认当前快照能被完整加载。&lt;/p&gt;
-&lt;h2 data-id="heading-10"&gt;四、运行第一条 Python 文生图命令&lt;/h2&gt;
-&lt;h3 data-id="heading-11"&gt;1. 先用固定参数验证模型和输出路径&lt;/h3&gt;
-&lt;p&gt;权重目录准备好后，我先不加 LoRA 或其他组件，只用官方文生图示例跑一张基础图。输入描述、画布比例、步数、显存模式和输出位置都写在命令里，方便回头复现：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;&lt;span class="hljs-built_in"&gt;cd&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/repo/SenseNova-U1"&lt;/span&gt;
-&lt;span class="hljs-built_in"&gt;source&lt;/span&gt; .venv/bin/activate
-&lt;span class="hljs-built_in"&gt;set&lt;/span&gt; -o pipefail
-start_time=$(&lt;span class="hljs-built_in"&gt;date&lt;/span&gt; +%s)
-python examples/t2i/inference.py \
- &amp;nbsp;--model_path &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/models/SenseNova-U1.6-8B-MoT"&lt;/span&gt; \
- &amp;nbsp;--prompt &lt;span class="hljs-string"&gt;"A cinematic mountain lake at sunrise, realistic photography."&lt;/span&gt; \
- &amp;nbsp;--bucket 4m \
- &amp;nbsp;--aspect_ratio 1:1 \
- &amp;nbsp;--num_steps 50 \
- &amp;nbsp;--vram_mode balanced \
- &amp;nbsp;--attn_backend sdpa \
- &amp;nbsp;--output &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/outputs/u16-python-t2i.png"&lt;/span&gt; \
- &amp;nbsp;2&amp;gt;&amp;amp;1 | &lt;span class="hljs-built_in"&gt;tee&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs/python-t2i.log"&lt;/span&gt;
-python_exit=&lt;span class="hljs-variable"&gt;${PIPESTATUS[0]}&lt;/span&gt;
-end_time=$(&lt;span class="hljs-built_in"&gt;date&lt;/span&gt; +%s)
-elapsed_seconds=$((end_time - start_time))
-&lt;span class="hljs-built_in"&gt;printf&lt;/span&gt; &lt;span class="hljs-string"&gt;'python_exit=%s\nelapsed_seconds=%s\n'&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$python_exit&lt;/span&gt;"&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$elapsed_seconds&lt;/span&gt;"&lt;/span&gt; | &lt;span class="hljs-built_in"&gt;tee&lt;/span&gt; -a &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs/python-t2i.log"&lt;/span&gt;
-&lt;span class="hljs-built_in"&gt;test&lt;/span&gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$python_exit&lt;/span&gt;"&lt;/span&gt; -eq 0
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;执行结果里，权重加载到 1116/1116，分辨率为 2048×2048，PNG 写入 outputs/u16-python-t2i.png，&lt;strong&gt;python_exit=0，耗时约 98 秒&lt;/strong&gt;。这里要等推理命令退出，再检查文件是否生成；只看到权重加载完成，还不能说明图已经写出来。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/514779c0ec65427596a18b6a8c7fc747~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=%2FNx3RNlEdKvmD1aGw8UuAX98ZYU%3D" alt="Python 推理命令、权重加载、退出码和输出文件" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;我把命令输出同时送到终端和日志文件，&lt;code&gt;PIPESTATUS[0]&lt;/code&gt; 取的是推理程序状态，后面的 &lt;code&gt;test&lt;/code&gt; 则在退出码不为 0 时让这段命令明确失败。遇到报错时，日志里会留下同一轮的加载进度和异常信息，排查时不必依赖终端滚屏记录。&lt;/p&gt;
-&lt;h3 data-id="heading-12"&gt;2. 打开 PNG，再判断这次运行是否完成&lt;/h3&gt;
-&lt;p&gt;我用桌面预览打开 outputs/u16-python-t2i.png，确认它不是空文件，山湖日出图也和这次输入的场景对应。命令日志、退出码和实际图片都对得上后，Python 推理链路才算跑通。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/02d9a0132bb946d4ad7fa9fb03f7e783~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=sw87y3%2BdpStRzR%2FzHOBkyi5Dqzs%3D" alt="Python 路线生成的山湖日出图片" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;p&gt;这张图在这里作为部署结果：脚本能够加载 BF16 分片，并把 PNG 写到指定目录。它不是 U1.5 与 U1.6 的效果对照；那类比较还要固定输入描述、尺寸、随机种子和采样设置，再单独记录多次生成结果。&lt;/p&gt;
-&lt;h3 data-id="heading-13"&gt;3. 单独采样 GPU，别把利用率当成显存&lt;/h3&gt;
-&lt;p&gt;显存记录来自另一次相同参数的运行。我在新终端重新 export U16_ROOT，再启动每秒一次的采样；推理结束后按 Ctrl+C 停止：&lt;/p&gt;
-&lt;pre&gt;&lt;code class="hljs language-bash" lang="bash"&gt;&lt;span class="hljs-built_in"&gt;export&lt;/span&gt; U16_ROOT=/root/autodl-tmp/sensenova-u16
-&lt;span class="hljs-built_in"&gt;mkdir&lt;/span&gt; -p &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs"&lt;/span&gt;
-nvidia-smi --query-gpu=timestamp,memory.used,utilization.gpu \
- &amp;nbsp;--format=csv -l 1 &amp;gt; &lt;span class="hljs-string"&gt;"&lt;span class="hljs-variable"&gt;$U16_ROOT&lt;/span&gt;/logs/python-gpu-monitor.csv"&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;这轮采到 93 个样本，显存峰值为 8633 MiB，GPU 利用率多次达到 100%。&lt;strong&gt;100% 是利用率，不是显存占用百分比&lt;/strong&gt;；这组数据只对应当时的输入、画布和采样参数，不能直接推到其他分辨率。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://p3-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/e40b2318a35e4a11ab1609e279f484d5~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAg5LiA5Y-q54mb5Y2a:q75.awebp?rk3s=f64ab15b&amp;amp;x-expires=1799231246&amp;amp;x-signature=I5VY%2BS4%2BVqCDT3q1w8ZPLMQIkwU%3D" alt="Python 推理期间的 GPU 利用率和显存采样" loading="lazy" referrerpolicy="no-referrer"&gt;&lt;/p&gt;
-&lt;h2 data-id="heading-14"&gt;五、Python 路线跑通后，留下这组可复现记录&lt;/h2&gt;
-&lt;p&gt;这次 Python 部署确认了几件事：ModelScope 能把 U1.6 快照下载到数据盘，独立的 Python 3.11 环境能调用 CUDA，官方脚本可以保存一张 2048×2048 PNG。&lt;strong&gt;Hugging Face 的 Errno 101 按网络不可达处理；uv 环境缺少 pip 模块时，用 uv pip 检查依赖。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;本篇只记录 Python 命令行路线。服务器规格、模型目录、下载日志和输出路径都留在数据盘；下一步如果切换到 ComfyUI，要准备的是另一种 INT8 单文件 checkpoint，不能把这里的 BF16 分片改个名字直接使用。&lt;/p&gt;
-&lt;p&gt;参考资料：&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;U1.6 涉及到的开源地址如下：&lt;/p&gt;
-&lt;p&gt;GitHub：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fgithub.com%2FOpenSenseNova%2FSenseNova-U1" target="_blank" title="https://github.com/OpenSenseNova/SenseNova-U1" ref="nofollow noopener noreferrer"&gt;github.com/OpenSenseNo…&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fhuggingface.co%2Fcollections%2Fsensenova%2Fsensenova-u16" target="_blank" title="https://huggingface.co/collections/sensenova/sensenova-u16" ref="nofollow noopener noreferrer"&gt;huggingface.co/collections…&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ComfyUI：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fhuggingface.co%2FComfy-Org%2FSenseNova-U1" target="_blank" title="https://huggingface.co/Comfy-Org/SenseNova-U1" ref="nofollow noopener noreferrer"&gt;huggingface.co/Comfy-Org/S…&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ModelScope：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Fwww.modelscope.cn%2Fcollections%2FSenseNova%2FSenseNova-U16" target="_blank" title="https://www.modelscope.cn/collections/SenseNova/SenseNova-U16" ref="nofollow noopener noreferrer"&gt;www.modelscope.cn/collections…&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;SenseNova Studio：&lt;a href="https://link.juejin.cn/?target=https%3A%2F%2Funify.light-ai.top%2Fhome%3Fmodel%3Du16-lite" target="_blank" title="https://unify.light-ai.top/home?model=u16-lite" ref="nofollow noopener noreferrer"&gt;unify.light-ai.top/home?model=…&lt;/a&gt;&lt;/p&gt;
-&lt;/blockquote&gt;</description><link>https://juejin.cn/post/7714541774019067930</link><guid isPermaLink="false">https://juejin.cn/post/7714541774019067930</guid><pubDate>Wed, 02 Dec 2026 10:37:23 GMT</pubDate><dc:creator>一只牛博</dc:creator><category>人工智能</category></item></channel></rss>
+&lt;/ol&gt;</description><link>https://juejin.cn/post/7715045210581221416</link><guid isPermaLink="false">https://juejin.cn/post/7715045210581221416</guid><pubDate>Thu, 03 Dec 2026 13:32:24 GMT</pubDate><dc:creator>Cosolar</dc:creator><category>人工智能</category><category>Agent</category><category>后端</category></item></channel></rss>
